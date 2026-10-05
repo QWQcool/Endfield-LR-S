@@ -77,18 +77,23 @@ fn receiveRequest(io: Io, options: IoOptions, server: *Server) !Server.Request {
         .undetermined => unreachable,
         .unavailable => try server.receiveHead(),
         .available => {
-            var receive = try io.concurrent(Server.receiveHead, .{server});
-            errdefer _ = receive.cancel(io) catch {};
+            const Event = union(enum) {
+                receive: anyerror!Server.Request,
+                sleep: Io.Cancelable!void,
+            };
 
-            var sleep = try io.concurrent(Io.sleep, .{ io, request_timeout, options.preferred_clock });
-            defer sleep.cancel(io) catch {};
+            var select: Io.Select(Event) = .init(io, &.{});
+            defer select.cancelDiscard();
 
-            return switch (try io.select(.{
-                .receive = &receive,
-                .sleep = &sleep,
-            })) {
-                .sleep => try receive.cancel(io),
-                .receive => |request| request,
+            try select.concurrent(.receive, Server.receiveHead, .{server});
+            try select.concurrent(.sleep, Io.sleep, .{ io, request_timeout, options.preferred_clock });
+
+            return switch (try select.await()) {
+                .receive => |result| try result,
+                .sleep => |result| {
+                    try result;
+                    return error.Timeout;
+                },
             };
         },
     };

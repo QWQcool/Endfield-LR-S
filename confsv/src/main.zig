@@ -16,22 +16,22 @@ const Options = struct {
     listen_address: []const u8 = "127.0.0.1:10001",
 };
 
-fn start(init: Init.Minimal, io: Io, gpa: Allocator) u8 {
-    const args = common.args.parseOrPrintUsageAlloc(Options, gpa, init.args) orelse return 1;
+fn start(init: Init.Minimal, io: Io, gpa: Allocator) void {
+    const args = common.args.parseOrPrintUsageAlloc(Options, gpa, init.args) orelse return;
     defer args.deinit();
 
     std.debug.print(
         \\    __    ____       _____
         \\   / /   / __ \     / ___/
-        \\  / /   / /_/ /_____\__ \ 
-        \\ / /___/ _, _/_____/__/ / 
-        \\/_____/_/ |_|     /____/  
+        \\  / /   / /_/ /_____\__ \
+        \\ / /___/ _, _/_____/__/ /
+        \\/_____/_/ |_|     /____/
         \\
     , .{});
 
     const listen_address = net.IpAddress.parseLiteral(args.options.listen_address) catch {
         log.err("Invalid listen address specified.", .{});
-        return 1;
+        return;
     };
 
     var server = listen_address.listen(io, .{ .reuse_address = true }) catch |err| switch (err) {
@@ -40,11 +40,11 @@ fn start(init: Init.Minimal, io: Io, gpa: Allocator) u8 {
                 "Address '{f}' is in use. Another instance of this server might be already running.",
                 .{listen_address},
             );
-            return 1;
+            return;
         },
         else => |e| {
             log.err("Failed to listen at '{f}': {t}", .{ listen_address, e });
-            return 1;
+            return;
         },
     };
 
@@ -98,18 +98,26 @@ fn start(init: Init.Minimal, io: Io, gpa: Allocator) u8 {
             },
         }
     }
-
-    return 0;
 }
 
-pub fn main(init: Init.Minimal) u8 {
+pub fn main(init: Init.Minimal) void {
     var debug_allocator: std.heap.DebugAllocator(.{}) = .init;
     defer assert(.ok == debug_allocator.deinit());
     const gpa = debug_allocator.allocator();
 
-    var poll: common.io.Poll(.{}) = .init(gpa);
-    defer poll.deinit();
-    const io = poll.io();
+    // TODO: Switch to an evented Io implementation
+    var threaded: Io.Threaded = .init(gpa, .{});
+    defer threaded.deinit();
+    const io = threaded.io();
 
-    return start(init, io, gpa);
+    var app_future = io.concurrent(start, .{init, io, gpa}) catch |err| switch (err) {
+        error.ConcurrencyUnavailable => {
+            start(init, io, gpa);
+
+            return;
+        }
+    };
+
+    common.Shutdown.wait(io) catch {};
+    app_future.cancel(io);
 }

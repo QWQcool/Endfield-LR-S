@@ -2,7 +2,6 @@ const std = @import("std");
 const common = @import("common");
 const Session = @import("Session.zig");
 const Assets = @import("Assets.zig");
-const Shutdown = @import("Shutdown.zig");
 
 const Io = std.Io;
 const Init = std.process.Init;
@@ -137,6 +136,6 @@ pub fn main(init: Init.Minimal) void {
         }
     };
 
-    Shutdown.wait(io) catch {};
+    common.Shutdown.wait(io) catch {};
     app_future.cancel(io);
 }
