@@ -3,12 +3,12 @@ const std = @import("std");
 const Allocator = std.mem.Allocator;
 
 pub const default_unlocked_systems: []const SystemType = blk: {
-    const fields = @typeInfo(SystemType).@"enum".fields;
+    const fields = @typeInfo(SystemType).@"enum".field_names;
     var list: []const SystemType = &.{};
 
-    for (fields) |field| {
-        if (field.value != @intFromEnum(SystemType.none)) {
-            list = list ++ .{@field(SystemType, field.name)};
+    for (fields, 0..) |field, i| {
+        if (@typeInfo(SystemType).@"enum".field_values[i] != @intFromEnum(SystemType.none)) {
+            list = list ++ .{@field(SystemType, field)};
         }
     }
 

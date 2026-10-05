@@ -53,14 +53,14 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
     var str_to_num_dicts: IndexDictionaries.StrToNum = undefined;
     var num_to_str_dicts: IndexDictionaries.NumToStr = undefined;
 
-    inline for (@typeInfo(IdGroup).@"enum".fields) |field| {
-        @field(str_to_num_dicts, field.name) = owned_tables.tables.str_to_num.getPtr(field.name) orelse {
-            log.err("missing str-to-num dictionary: " ++ field.name, .{});
+    inline for (@typeInfo(IdGroup).@"enum".field_names) |field| {
+        @field(str_to_num_dicts, field) = owned_tables.tables.str_to_num.getPtr(field) orelse {
+            log.err("missing str-to-num dictionary: " ++ field, .{});
             return error.MissingData;
         };
 
-        @field(num_to_str_dicts, field.name) = owned_tables.tables.num_to_str.getPtr(field.name) orelse {
-            log.err("missing num-to-str dictionary: " ++ field.name, .{});
+        @field(num_to_str_dicts, field) = owned_tables.tables.num_to_str.getPtr(field) orelse {
+            log.err("missing num-to-str dictionary: " ++ field, .{});
             return error.MissingData;
         };
     }

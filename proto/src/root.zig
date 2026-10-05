@@ -45,9 +45,9 @@ pub fn messageId(comptime Message: type) MsgIDEnum(Message) {
 pub fn encodeMessage(w: *Io.Writer, message: anytype) !void {
     const Message = @TypeOf(message);
 
-    inline for (@typeInfo(Message).@"struct".fields) |field| {
-        if (comptime oneofUnion(field.type)) |_| {
-            if (@field(message, field.name)) |oneof| {
+    inline for (@typeInfo(Message).@"struct".field_names, @typeInfo(Message).@"struct".field_types) |field_name, field_type| {
+        if (comptime oneofUnion(field_type)) |_| {
+            if (@field(message, field_name)) |oneof| {
                 switch (oneof) {
                     inline else => |value, tag| {
                         try encodeField(w, value, @field(Message, @tagName(tag) ++ "_field_desc").number);
@@ -55,8 +55,8 @@ pub fn encodeMessage(w: *Io.Writer, message: anytype) !void {
                 }
             }
         } else {
-            if (shouldEncodeField(@field(message, field.name)))
-                try encodeField(w, @field(message, field.name), @field(Message, field.name ++ "_field_desc").number);
+            if (shouldEncodeField(@field(message, field_name)))
+                try encodeField(w, @field(message, field_name), @field(Message, field_name ++ "_field_desc").number);
         }
     }
 }
@@ -156,19 +156,20 @@ fn writeVarInt(w: *Io.Writer, value: anytype) !void {
 pub fn decodeMessage(r: *Io.Reader, allocator: Allocator, comptime Message: type) !Message {
     @setEvalBranchQuota(100_000);
 
-    const fields = @typeInfo(Message).@"struct".fields;
+    const fields = @typeInfo(Message).@"struct".field_names;
+    const field_types = @typeInfo(Message).@"struct".field_types;
     comptime var field_names: []const []const u8 = &.{};
     comptime var oneof_names: []const []const u8 = &.{};
     comptime var oneof_types: []const type = &.{};
 
-    inline for (fields) |field| {
-        if (@hasDecl(Message, field.name ++ "_field_desc")) {
-            field_names = field_names ++ .{field.name};
-        } else if (comptime oneofUnion(field.type)) |oneof| {
-            oneof_names = oneof_names ++ .{field.name};
-            oneof_types = oneof_types ++ .{field.type};
-            inline for (oneof.fields) |oneof_field| {
-                field_names = field_names ++ .{oneof_field.name};
+    inline for (fields, field_types) |field_name, field_type| {
+        if (@hasDecl(Message, field_name ++ "_field_desc")) {
+            field_names = field_names ++ .{field_name};
+        } else if (comptime oneofUnion(field_type)) |oneof| {
+            oneof_names = oneof_names ++ .{field_name};
+            oneof_types = oneof_types ++ .{field_type};
+            inline for (oneof.field_names) |oneof_field| {
+                field_names = field_names ++ .{oneof_field};
             }
         }
     }
@@ -203,23 +204,24 @@ pub fn decodeMessage(r: *Io.Reader, allocator: Allocator, comptime Message: type
                 const field_name = @tagName(variant);
                 if (@hasField(Message, field_name) and comptime oneofUnion(@FieldType(Message, field_name)) == null) {
                     const field = fields[@intFromEnum(comptime std.meta.stringToEnum(MessageField, field_name).?)];
+                    const field_type = field_types[@intFromEnum(comptime std.meta.stringToEnum(MessageField, field_name).?)];
 
-                    if (Repeated(field.type)) |Item| {
+                    if (Repeated(field_type)) |Item| {
                         if ((comptime WireType.of(Item) != .length_prefixed) and wire_type == .length_prefixed) {
                             const length = try readVarInt(r, usize); // packed list of scalar values
                             var reader = Io.Reader.fixed(try r.take(length));
                             while (decodeField(&reader, allocator, Item, .of(Item)) catch null) |value|
-                                try @field(message, field.name).append(allocator, value);
+                                try @field(message, field).append(allocator, value);
                         } else {
                             const item = try decodeField(r, allocator, Item, wire_type);
-                            try @field(message, field.name).append(allocator, item);
+                            try @field(message, field).append(allocator, item);
                         }
                     } else {
-                        @field(message, field.name) = try decodeField(r, allocator, field.type, wire_type);
+                        @field(message, field) = try decodeField(r, allocator, field_type, wire_type);
                     }
-                } else inline for (oneof_names, oneof_types) |oneof_name, Oneof| inline for (@typeInfo(std.meta.Child(Oneof)).@"union".fields) |oneof_field| {
-                    if (comptime std.mem.eql(u8, oneof_field.name, field_name)) {
-                        @field(message, oneof_name) = @unionInit(std.meta.Child(Oneof), field_name, try decodeField(r, allocator, oneof_field.type, wire_type));
+                } else inline for (oneof_names, oneof_types) |oneof_name, Oneof| inline for (@typeInfo(std.meta.Child(Oneof)).@"union".field_names, @typeInfo(std.meta.Child(Oneof)).@"union".field_types) |oneof_field, oneof_field_type| {
+                    if (comptime std.mem.eql(u8, oneof_field, field_name)) {
+                        @field(message, oneof_name) = @unionInit(std.meta.Child(Oneof), field_name, try decodeField(r, allocator, oneof_field_type, wire_type));
                         break;
                     }
                 };

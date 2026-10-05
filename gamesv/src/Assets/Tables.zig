@@ -46,12 +46,12 @@ pub const LoadError = error{
 const LoadResults = blk: {
     var field_names: []const []const u8 = &.{};
 
-    for (@typeInfo(Tables).@"struct".fields) |field| {
-        field_names = field_names ++ .{field.name};
+    for (@typeInfo(Tables).@"struct".field_names) |field| {
+        field_names = field_names ++ .{field};
     }
 
     var field_types: [field_names.len]type = undefined;
-    var field_attrs: [field_names.len]std.builtin.Type.StructField.Attributes = undefined;
+    var field_attrs: [field_names.len]std.builtin.Type.Struct.FieldAttributes = undefined;
 
     for (field_names, 0..) |name, i| {
         field_types[i] = LoadError!@FieldType(Tables, name);
@@ -65,7 +65,7 @@ const LoadResults = blk: {
 
 pub const Owned = struct {
     tables: Tables,
-    arenas: [@typeInfo(Tables).@"struct".fields.len]?ArenaAllocator,
+    arenas: [@typeInfo(Tables).@"struct".field_names.len]?ArenaAllocator,
 
     pub fn deinit(owned: Owned) void {
         for (owned.arenas) |maybe_arena| if (maybe_arena) |arena| {
@@ -86,13 +86,13 @@ pub fn load(io: Io, gpa: Allocator) (error{LoadFailed} || Io.Cancelable)!Owned {
     defer loaders.cancel(io);
 
     var results: LoadResults = .{};
-    inline for (@typeInfo(Tables).@"struct".fields, 0..) |field, i| {
+    inline for (@typeInfo(Tables).@"struct".field_names, @typeInfo(Tables).@"struct".field_types, 0..) |field_name, field_type, i| {
         owned.arenas[i] = .init(gpa);
 
         loaders.async(
             io,
-            Loader(field.type).startLoading,
-            .{ &@field(results, field.name), io, owned.arenas[i].?.allocator() },
+            Loader(field_type).startLoading,
+            .{ &@field(results, field_name), io, owned.arenas[i].?.allocator() },
         );
     }
 
@@ -100,14 +100,14 @@ pub fn load(io: Io, gpa: Allocator) (error{LoadFailed} || Io.Cancelable)!Owned {
 
     var has_errors = false;
 
-    inline for (@typeInfo(Tables).@"struct".fields) |field| {
-        if (@field(results, field.name)) |table| {
-            @field(owned.tables, field.name) = table;
+    inline for (@typeInfo(Tables).@"struct".field_names) |field| {
+        if (@field(results, field)) |table| {
+            @field(owned.tables, field) = table;
         } else |err| switch (err) {
             error.Canceled => return error.Canceled,
             else => |e| {
                 has_errors = true;
-                log.err("failed to load table '{s}': {t}", .{ field.name, e });
+                log.err("failed to load table '{s}': {t}", .{ field, e });
             },
         }
     }

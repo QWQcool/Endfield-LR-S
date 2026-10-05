@@ -31,15 +31,15 @@ const MsgID = blk: {
     var msg_types: []const type = &.{};
 
     for (namespaces) |namespace| {
-        for (@typeInfo(namespace).@"struct".decls) |decl_info| {
-            const decl = @field(namespace, decl_info.name);
+        for (@typeInfo(namespace).@"struct".decl_names) |decl_name| {
+            const decl = @field(namespace, decl_name);
             const fn_info = switch (@typeInfo(@TypeOf(decl))) {
                 .@"fn" => |info| info,
                 else => continue,
             };
 
-            if (fn_info.params.len == 0) continue;
-            const Param = fn_info.params[0].type.?;
+            if (fn_info.param_types.len == 0) continue;
+            const Param = fn_info.param_types[0].?;
             if (!@hasDecl(Param, "CSMessage")) continue;
 
             msg_types = msg_types ++ .{Param.CSMessage};
@@ -70,15 +70,15 @@ pub fn process(
     switch (recv_msg_id) {
         inline else => |msg_id| {
             handler_lookup: inline for (namespaces) |namespace| {
-                inline for (@typeInfo(namespace).@"struct".decls) |decl_info| {
-                    const decl = @field(namespace, decl_info.name);
+                inline for (@typeInfo(namespace).@"struct".decl_names) |decl_name| {
+                    const decl = @field(namespace, decl_name);
                     const fn_info = switch (@typeInfo(@TypeOf(decl))) {
                         .@"fn" => |info| info,
                         else => continue,
                     };
 
-                    if (fn_info.params.len == 0) continue;
-                    const Param = fn_info.params[0].type.?;
+                    if (fn_info.param_types.len == 0) continue;
+                    const Param = fn_info.param_types[0].?;
                     if (!@hasDecl(Param, "CSMessage")) continue;
 
                     if (comptime !std.mem.eql(u8, @tagName(msg_id), Param.CSMessage.message_name))
@@ -99,8 +99,8 @@ pub fn process(
                         .session = world.session,
                     };
 
-                    inline for (fn_info.params[1..], 1..) |param, i| {
-                        handler_args[i] = logic.queries.resolve(param.type.?, world, &queue, gpa, arena.allocator()) catch {
+                    inline for (fn_info.param_types[1..], 1..) |param_type, i| {
+                        handler_args[i] = logic.queries.resolve(param_type.?, world, &queue, gpa, arena.allocator()) catch {
                             log.err("message handler for '{s}' requires an optional component", .{@typeName(Param.CSMessage)});
                             return;
                         };

@@ -41,7 +41,7 @@ pub fn syncCharBag(
 
         sync_char_bag.team_info.appendAssumeCapacity(.{
             .team_name = name.view(),
-            .char_team = .{ .items = char_team.items },
+            .char_team = char_team,
             .leaderid = leader_index.objectId(),
         });
     }

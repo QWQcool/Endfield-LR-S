@@ -4,11 +4,11 @@ const std = @import("std");
 const Allocator = std.mem.Allocator;
 
 pub const max_value = 576;
-const Set = std.bit_set.ArrayBitSet(u64, max_value);
+const Set = std.bit_set.Array(u64, max_value);
 
 pub const init: Bitset = .{};
 
-sets: [Type.count]Set = @splat(.initEmpty()),
+sets: [Type.count]Set = @splat(.empty),
 
 pub fn set(b: *Bitset, t: Type, value: u64) error{ValueOutOfRange}!void {
     if (value > max_value) return error.ValueOutOfRange;

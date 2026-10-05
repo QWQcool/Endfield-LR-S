@@ -10,7 +10,7 @@ pub fn Receiver(comptime kind: meta.Tag(Kind)) type {
         pub const rx_event_kind = kind;
         pub const Event = @field(
             kinds,
-            @typeInfo(kinds).@"struct".decls[@intFromEnum(kind)].name,
+            @typeInfo(kinds).@"struct".decl_names[@intFromEnum(kind)],
         );
 
         payload: Event,
@@ -23,7 +23,7 @@ pub fn Sender(comptime kind: meta.Tag(Kind)) type {
         pub const tx_event_kind = kind;
         pub const Event = @field(
             kinds,
-            @typeInfo(kinds).@"struct".decls[@intFromEnum(kind)].name,
+            @typeInfo(kinds).@"struct".decl_names[@intFromEnum(kind)],
         );
 
         event_queue: *Queue,
@@ -52,13 +52,13 @@ pub const Kind = blk: {
     var indices: []const u16 = &.{};
     var names: []const []const u8 = &.{};
 
-    for (@typeInfo(kinds).@"struct".decls, 0..) |decl, i| {
-        const declaration = @field(kinds, decl.name);
+    for (@typeInfo(kinds).@"struct".decl_names, 0..) |decl, i| {
+        const declaration = @field(kinds, decl);
         if (@TypeOf(declaration) != type) continue;
         if (meta.activeTag(@typeInfo(declaration)) == .@"struct") {
             indices = indices ++ .{@as(u16, @intCast(i))};
-            types = types ++ .{@field(kinds, decl.name)};
-            names = names ++ .{toSnakeCase(decl.name)};
+            types = types ++ .{@field(kinds, decl)};
+            names = names ++ .{toSnakeCase(decl)};
         }
     }
 

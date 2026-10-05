@@ -35,7 +35,7 @@ pub fn parseOrPrintUsageAlloc(comptime Args: type, gpa: std.mem.Allocator, args:
 }
 
 pub fn parse(comptime Args: type, args: []const [:0]const u8) ?Args {
-    const fields = @typeInfo(Args).@"struct".fields;
+    const fields = @typeInfo(Args).@"struct".field_names;
     const ArgField = comptime meta.FieldEnum(Args);
     const Flag = comptime blk: {
         const field_names = meta.fieldNames(ArgField);
@@ -73,14 +73,14 @@ pub fn parse(comptime Args: type, args: []const [:0]const u8) ?Args {
 pub fn printUsage(comptime Args: type, program_name: []const u8) void {
     const usage_string = comptime blk: {
         var fmt: []const u8 = "Usage: {s} [-";
-        for (@typeInfo(Args).@"struct".fields) |field| {
-            fmt = fmt ++ .{field.name[0]};
+        for (@typeInfo(Args).@"struct".field_names) |field| {
+            fmt = fmt ++ .{field[0]};
         }
 
         fmt = fmt ++ "] ";
 
-        for (@typeInfo(Args).@"struct".fields) |field| {
-            fmt = fmt ++ "[" ++ field.name ++ "] ";
+        for (@typeInfo(Args).@"struct".field_names) |field| {
+            fmt = fmt ++ "[" ++ field ++ "] ";
         }
 
         break :blk fmt ++ "\n";

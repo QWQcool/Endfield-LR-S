@@ -19,7 +19,7 @@ pub fn syncAllBitset(
     for (&bitset.data.sets, 1..) |*set, i| {
         sync_all_bitset.bitset.appendAssumeCapacity(.{
             .type = @intCast(i),
-            .value = .{ .items = @constCast(&set.masks) },
+            .value = .{ .items = @constCast(&set.masks), .capacity = set.masks.len, .pointer_stability = .{} },
         });
     }
 

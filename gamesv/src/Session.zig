@@ -136,6 +136,10 @@ pub fn process(
         error.ReadFailed,
         error.EndOfStream,
         => {},
+        error.Timeout => log.warn(
+            "client from '{f}' timed out",
+            .{stream.socket.address},
+        ),
         error.HeadDecodeError,
         error.ChecksumMismatch,
         error.InvalidMessageId,
@@ -190,7 +194,7 @@ fn processFirstRequest(io: Io, gpa: Allocator, session: *Session, request: *cons
     return try auth.processLoginRequest(io, session, &cs_login);
 }
 
-const ReceiveError = Io.Cancelable || Io.ConcurrentError || network.Request.ReadError;
+const ReceiveError = error{Timeout} || Io.Cancelable || Io.ConcurrentError || network.Request.ReadError;
 
 fn receiveNetRequest(
     io: Io,
@@ -202,18 +206,23 @@ fn receiveNetRequest(
         .undetermined => unreachable,
         .unavailable => try network.Request.read(reader),
         .available => {
-            var receive = try io.concurrent(network.Request.read, .{reader});
-            errdefer _ = receive.cancel(io) catch {};
+            const Event = union(enum) {
+                receive: ReceiveError!network.Request,
+                sleep: Io.Cancelable!void,
+            };
 
-            var sleep = try io.concurrent(Io.sleep, .{ io, timeout, options.preferred_clock });
-            defer sleep.cancel(io) catch {};
+            var select: Io.Select(Event) = .init(io, &.{});
+            defer select.cancelDiscard();
 
-            return switch (try io.select(.{
-                .receive = &receive,
-                .sleep = &sleep,
-            })) {
-                .sleep => try receive.cancel(io),
-                .receive => |request| request,
+            try select.concurrent(.receive, network.Request.read, .{reader});
+            try select.concurrent(.sleep, Io.sleep, .{ io, timeout, options.preferred_clock });
+
+            return switch (try select.await()) {
+                .receive => |result| try result,
+                .sleep => |result| {
+                    try result;
+                    return error.Timeout;
+                },
             };
         },
     };

@@ -54,16 +54,16 @@ fn dispatchEvent(
 ) RunSystemsError!void {
     switch (kind) {
         inline else => |payload, tag| inline for (namespaces) |namespace| {
-            inline for (@typeInfo(namespace).@"struct".decls) |decl_info| {
-                const decl = @field(namespace, decl_info.name);
+            inline for (@typeInfo(namespace).@"struct".decl_names) |decl_name| {
+                const decl = @field(namespace, decl_name);
                 const fn_info = switch (@typeInfo(@TypeOf(decl))) {
                     .@"fn" => |info| info,
                     else => continue,
                 };
 
-                if (fn_info.params.len == 0) continue;
+                if (fn_info.param_types.len == 0) continue;
 
-                const Param = fn_info.params[0].type.?;
+                const Param = fn_info.param_types[0].?;
                 if (!@hasDecl(Param, "rx_event_kind")) continue;
                 if (Param.rx_event_kind != tag) continue;
 
@@ -84,8 +84,8 @@ fn invoke(
     var handler_args: meta.ArgsTuple(@TypeOf(decl)) = undefined;
     handler_args[0] = .{ .payload = payload };
 
-    inline for (@typeInfo(@TypeOf(decl)).@"fn".params[1..], 1..) |param, i| {
-        handler_args[i] = logic.queries.resolve(param.type.?, world, queue, gpa, arena) catch {
+    inline for (@typeInfo(@TypeOf(decl)).@"fn".param_types[1..], 1..) |param_type, i| {
+        handler_args[i] = logic.queries.resolve(param_type.?, world, queue, gpa, arena) catch {
             return;
         };
     }
