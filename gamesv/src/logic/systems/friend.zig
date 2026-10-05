@@ -12,7 +12,7 @@ pub fn syncPersonalData(
     try session.send(pb.SC_FRIEND_PERSONAL_DATA_SYNC{
         .data = .{
             .user_avatar_id = 7,
-            .User_avatar_frame_id = 3,
+            .user_avatar_frame_id = 3,
             .business_card_topic_id = 11,
         },
     });

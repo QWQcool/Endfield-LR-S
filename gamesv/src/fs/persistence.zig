@@ -27,9 +27,9 @@ const default_position: [3]f32 = .{ -384.91837, 107.49891, -399.27106 };
 
 const default_team: []const []const u8 = &.{
     "chr_0026_lastrite",
-    "chr_0009_azrila",
-    "chr_0016_laevat",
-    "chr_0022_bounda",
+    "chr_0035_liino",
+    "chr_0034_typhoea",
+    "chr_0031_mifu",
 };
 
 const LoadPlayerError = error{
@@ -438,17 +438,17 @@ fn createDefaultBitsetComponent(io: Io, data_dir: Io.Dir, assets: *const Assets)
     var bitset: Player.Bitset = .init;
 
     for (assets.level_config_table.values()) |config| {
-        bitset.set(.level_have_been, @intCast(config.idNum)) catch |err| switch (err) {
+        bitset.set(.level_have_been, @intCast(config.m_idNum)) catch |err| switch (err) {
             error.ValueOutOfRange => { // This means we have to increase Bitset.max_value
                 std.debug.panic(
                     "createDefaultBitsetComponent: value is out of range! ({d}/{d})",
-                    .{ config.idNum, Player.Bitset.max_value },
+                    .{ config.m_idNum, Player.Bitset.max_value },
                 );
             },
         };
 
-        bitset.set(.level_map_first_view, @intCast(config.idNum)) catch unreachable;
-        bitset.set(.read_level, @intCast(config.idNum)) catch unreachable;
+        bitset.set(.level_map_first_view, @intCast(config.m_idNum)) catch unreachable;
+        bitset.set(.read_level, @intCast(config.m_idNum)) catch unreachable;
     }
 
     try fs.saveStruct(Player.Bitset, &bitset, io, data_dir, bitset_file);
@@ -498,7 +498,7 @@ fn createDefaultSceneComponent(io: Io, data_dir: Io.Dir, assets: *const Assets) 
     const default_level_config = assets.level_config_table.getPtr(default_level).?;
 
     const current: Player.Scene.Current = .{
-        .level_id = default_level_config.idNum,
+        .level_id = default_level_config.m_idNum,
         .position = default_position,
         .rotation = @splat(0),
     };

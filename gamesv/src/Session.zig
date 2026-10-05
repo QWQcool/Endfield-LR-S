@@ -177,7 +177,7 @@ pub fn send(session: *Session, message: anytype) SendError!void {
 }
 
 fn processFirstRequest(io: Io, gpa: Allocator, session: *Session, request: *const network.Request) !auth.Result {
-    if (request.msgId() != .cs_login)
+    if (request.msgId() != .CS_LOGIN)
         return error.UnexpectedMessage;
 
     var reader: Io.Reader = .fixed(request.body);

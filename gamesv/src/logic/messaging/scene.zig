@@ -30,15 +30,15 @@ pub fn onMoveObjectMove(
         const motion = move_info.motion_info orelse continue;
 
         const position: Level.Object.Vector = if (motion.position) |v| .{
-            .x = v.X,
-            .y = v.Y,
-            .z = v.Z,
+            .x = v.x,
+            .y = v.y,
+            .z = v.z,
         } else continue;
 
         const rotation: Level.Object.Vector = if (motion.rotation) |v| .{
-            .x = v.X,
-            .y = v.Y,
-            .z = v.Z,
+            .x = v.x,
+            .y = v.y,
+            .z = v.z,
         } else continue;
 
         const net_id: Level.Object.NetID = @enumFromInt(move_info.objid);
@@ -75,15 +75,15 @@ pub fn onSceneRepatriate(
 
     const level_config = assets.level_config_table_by_num_id.get(scene.data.current.level_id).?;
     scene.data.current.position = .{
-        level_config.playerInitPos.x,
-        level_config.playerInitPos.y,
-        level_config.playerInitPos.z,
+        level_config.m_playerInitPos.x,
+        level_config.m_playerInitPos.y,
+        level_config.m_playerInitPos.z,
     };
 
     scene.data.current.rotation = .{
-        level_config.playerInitRot.x,
-        level_config.playerInitRot.y,
-        level_config.playerInitRot.z,
+        level_config.m_playerInitRot.x,
+        level_config.m_playerInitRot.y,
+        level_config.m_playerInitRot.z,
     };
 
     try cur_scene_modified_tx.send(.{});

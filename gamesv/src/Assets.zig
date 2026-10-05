@@ -148,7 +148,7 @@ fn buildLevelConfigByNumIdTable(
     var map: HashMap(i32, *const configs.LevelConfig) = .empty;
 
     for (str_table.values()) |*config| {
-        try map.put(arena, config.idNum, config);
+        try map.put(arena, config.m_idNum, config);
     }
 
     return map;

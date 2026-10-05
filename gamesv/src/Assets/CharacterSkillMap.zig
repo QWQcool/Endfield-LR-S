@@ -31,9 +31,9 @@ pub fn init(arena: Allocator, tables: *const Tables) !CharacterSkillMap {
             if (std.mem.startsWith(u8, skill_id, char_id)) {
                 try skill_ids.append(arena, skill_id);
 
-                if (std.mem.find(u8, skill_id, "normal_skill") != null) {
+                if (std.mem.find(u8, skill_id, "normal_skill") != null or std.mem.find(u8, skill_id, "normalskill") != null) {
                     normal_skill = skill_id;
-                } else if (std.mem.find(u8, skill_id, "combo_skill") != null) {
+                } else if (std.mem.find(u8, skill_id, "combo_skill") != null or std.mem.find(u8, skill_id, "combo_") != null) {
                     combo_skill = skill_id;
                 } else if (std.mem.find(u8, skill_id, "ultimate_skill") != null) {
                     ultimate_skill = skill_id;

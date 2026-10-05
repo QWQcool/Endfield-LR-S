@@ -39,11 +39,7 @@ fn MsgIDEnum(comptime Message: type) type {
 }
 
 pub fn messageId(comptime Message: type) MsgIDEnum(Message) {
-    comptime var lowercase: [Message.message_name.len]u8 = @splat(0);
-    inline for (Message.message_name, 0..) |c, i|
-        lowercase[i] = comptime std.ascii.toLower(c);
-
-    return @field(MsgIDEnum(Message), &lowercase);
+    return @field(MsgIDEnum(Message), Message.message_name);
 }
 
 pub fn encodeMessage(w: *Io.Writer, message: anytype) !void {

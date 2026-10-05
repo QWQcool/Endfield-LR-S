@@ -14,7 +14,7 @@ pub fn onCharBagSetTeamLeader(
 ) !void {
     const log = std.log.scoped(.char_bag_set_team_leader);
 
-    if ((request.message.team_type orelse .CHAR_BAG_TEAM_TYPE_MAIN) != .CHAR_BAG_TEAM_TYPE_MAIN)
+    if ((request.message.team_type orelse .MAIN) != .MAIN)
         return; // 'TEMP' teams are not supported.
 
     const team_index = std.math.cast(usize, request.message.team_index) orelse {
@@ -110,7 +110,7 @@ pub fn onCharBagSetTeam(
     });
 
     try request.session.send(pb.SC_CHAR_BAG_SET_TEAM{
-        .team_type = .CHAR_BAG_TEAM_TYPE_MAIN,
+        .team_type = .MAIN,
         .team_index = request.message.team_index,
         .char_team = request.message.char_team,
         .scope_name = 1,

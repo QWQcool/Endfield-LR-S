@@ -3,7 +3,7 @@ const std = @import("std");
 
 const Allocator = std.mem.Allocator;
 
-pub const max_value = 512;
+pub const max_value = 576;
 const Set = std.bit_set.ArrayBitSet(u64, max_value);
 
 pub const init: Bitset = .{};

@@ -13,6 +13,7 @@
       "domainBlackboxPic": "blackbox_pic_domain_1",
       "domainColor": "dfef36",
       "domainDeco": "deco_domain_1",
+      "domainDecorateCount": 10,
       "domainDepotOfferPriceRatio": 1.0,
       "domainDevelopmentDeco": "deco_domain_3d_1",
       "domainDevelopmentLevel": [
@@ -115,6 +116,7 @@
           "levelUpExp": 700,
           "moneyLimit": 80000,
           "rewardId": "",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -216,6 +218,7 @@
           "levelUpExp": 1450,
           "moneyLimit": 160000,
           "rewardId": "reward_domain_dev_level_1_2",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -317,6 +320,7 @@
           "levelUpExp": 2350,
           "moneyLimit": 320000,
           "rewardId": "reward_domain_dev_level_1_3",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -418,6 +422,7 @@
           "levelUpExp": 3850,
           "moneyLimit": 720000,
           "rewardId": "reward_domain_dev_level_1_4",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -519,6 +524,7 @@
           "levelUpExp": 6150,
           "moneyLimit": 1800000,
           "rewardId": "reward_domain_dev_level_1_5",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -620,6 +626,7 @@
           "levelUpExp": 9250,
           "moneyLimit": 3600000,
           "rewardId": "reward_domain_dev_level_1_6",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -721,6 +728,7 @@
           "levelUpExp": 13250,
           "moneyLimit": 6000000,
           "rewardId": "reward_domain_dev_level_1_7",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -822,6 +830,7 @@
           "levelUpExp": 18150,
           "moneyLimit": 8500000,
           "rewardId": "reward_domain_dev_level_1_8",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -923,6 +932,7 @@
           "levelUpExp": 23950,
           "moneyLimit": 13500000,
           "rewardId": "reward_domain_dev_level_1_9",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -1024,6 +1034,7 @@
           "levelUpExp": 30650,
           "moneyLimit": 16000000,
           "rewardId": "reward_domain_dev_level_1_10",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -1125,6 +1136,7 @@
           "levelUpExp": 38250,
           "moneyLimit": 20000000,
           "rewardId": "reward_domain_dev_level_1_11",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
@@ -1226,6 +1238,7 @@
           "levelUpExp": -1,
           "moneyLimit": 30000000,
           "rewardId": "reward_domain_dev_level_1_12",
+          "timeId": "",
           "versionStart": "v0d8d0"
         }
       ],
@@ -1235,13 +1248,15 @@
       "domainId": "domain_1",
       "domainKiteStationIds": [],
       "domainMap": "Region01",
-      "domainName": "Valley IV",
+      "domainName": "Valle IV",
       "domainPic": "pic_domain_1",
       "domainPoiTypeGroup": [
         2,
-        3
+        3,
+        5
       ],
       "domainShopGroupId": "domainshop_map01",
+      "domainSpeedLimitCount": 50,
       "facTechPackageId": "tech_group_tundra",
       "levelGroup": [
         "map01_lv001",
@@ -1261,7 +1276,7 @@
         "stm_tundra_3"
       ],
       "sortId": 1,
-      "storageName": "Valley IV Depot"
+      "storageName": "Dep\u00f3sito de Valle IV"
     }
   },
   {
@@ -1278,12 +1293,133 @@
       "domainBlackboxPic": "blackbox_pic_domain_2",
       "domainColor": "07a7a7",
       "domainDeco": "deco_domain_2",
+      "domainDecorateCount": 10,
       "domainDepotOfferPriceRatio": 0.6,
       "domainDevelopmentDeco": "deco_domain_3d_2",
       "domainDevelopmentLevel": [
         {
           "domainDevelopmentLevel": 1,
           "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 200,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 14
+              }
+            },
             {
               "Key": "map02_lv001",
               "Value": {
@@ -1298,6 +1434,78 @@
                 "sortId": 1,
                 "travelPoleLimit": 14
               }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 800,
+          "moneyLimit": 60000,
+          "rewardId": "",
+          "timeId": "",
+          "versionStart": "v0d8d0"
+        },
+        {
+          "domainDevelopmentLevel": 2,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 12
+              }
             },
             {
               "Key": "map02_lv002",
@@ -1313,18 +1521,52 @@
                 "sortId": 2,
                 "travelPoleLimit": 20
               }
-            }
-          ],
-          "isFinalMaxLevel": false,
-          "isFinalMaxMoneyLimit": false,
-          "levelUpExp": 800,
-          "moneyLimit": 60000,
-          "rewardId": "",
-          "versionStart": "v0d8d0"
-        },
-        {
-          "domainDevelopmentLevel": 2,
-          "domainDevelopmentLevelEffect": [
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 14
+              }
+            },
             {
               "Key": "map02_lv001",
               "Value": {
@@ -1338,21 +1580,6 @@
                 "levelId": "map02_lv001",
                 "sortId": 1,
                 "travelPoleLimit": 16
-              }
-            },
-            {
-              "Key": "map02_lv002",
-              "Value": {
-                "bandwidth": 200,
-                "battleBuildingLimit": 10,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv002",
-                "sortId": 2,
-                "travelPoleLimit": 20
               }
             }
           ],
@@ -1361,11 +1588,132 @@
           "levelUpExp": 1850,
           "moneyLimit": 250000,
           "rewardId": "reward_domain_dev_level_2_2",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
           "domainDevelopmentLevel": 3,
           "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 14
+              }
+            },
             {
               "Key": "map02_lv001",
               "Value": {
@@ -1380,21 +1728,6 @@
                 "sortId": 1,
                 "travelPoleLimit": 16
               }
-            },
-            {
-              "Key": "map02_lv002",
-              "Value": {
-                "bandwidth": 250,
-                "battleBuildingLimit": 11,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": true,
-                "levelId": "map02_lv002",
-                "sortId": 2,
-                "travelPoleLimit": 30
-              }
             }
           ],
           "isFinalMaxLevel": false,
@@ -1402,24 +1735,70 @@
           "levelUpExp": 3150,
           "moneyLimit": 420000,
           "rewardId": "reward_domain_dev_level_2_3",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
           "domainDevelopmentLevel": 4,
           "domainDevelopmentLevelEffect": [
             {
-              "Key": "map02_lv001",
+              "Key": "map02_lv006",
               "Value": {
-                "bandwidth": 180,
+                "bandwidth": 100,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 100,
                 "battleBuildingLimit": 9,
                 "isFinalMaxBandwidth": false,
                 "isFinalMaxBattleBuildingLimit": false,
                 "isFinalMaxMineOutputUp": false,
                 "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": true,
-                "levelId": "map02_lv001",
-                "sortId": 1,
-                "travelPoleLimit": 20
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 12
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 12
               }
             },
             {
@@ -1435,6 +1814,66 @@
                 "levelId": "map02_lv002",
                 "sortId": 2,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 20
               }
             }
           ],
@@ -1443,24 +1882,70 @@
           "levelUpExp": 4700,
           "moneyLimit": 1500000,
           "rewardId": "reward_domain_dev_level_2_4",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
           "domainDevelopmentLevel": 5,
           "domainDevelopmentLevelEffect": [
             {
-              "Key": "map02_lv001",
+              "Key": "map02_lv006",
               "Value": {
-                "bandwidth": 180,
+                "bandwidth": 130,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 90,
                 "battleBuildingLimit": 9,
                 "isFinalMaxBandwidth": false,
                 "isFinalMaxBattleBuildingLimit": false,
                 "isFinalMaxMineOutputUp": false,
                 "isFinalMaxTravelPoleLimit": false,
                 "isMineOutputUp": false,
-                "levelId": "map02_lv001",
-                "sortId": 1,
-                "travelPoleLimit": 20
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 12
               }
             },
             {
@@ -1477,6 +1962,66 @@
                 "sortId": 2,
                 "travelPoleLimit": 40
               }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 20
+              }
             }
           ],
           "isFinalMaxLevel": false,
@@ -1484,11 +2029,132 @@
           "levelUpExp": 6500,
           "moneyLimit": 3000000,
           "rewardId": "reward_domain_dev_level_2_5",
+          "timeId": "",
           "versionStart": "v0d8d0"
         },
         {
           "domainDevelopmentLevel": 6,
           "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 110,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 14
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 300,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 40
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 120,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 16
+              }
+            },
             {
               "Key": "map02_lv001",
               "Value": {
@@ -1503,12 +2169,378 @@
                 "sortId": 1,
                 "travelPoleLimit": 25
               }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 8550,
+          "moneyLimit": 6300000,
+          "rewardId": "reward_domain_dev_level_2_6",
+          "timeId": "",
+          "versionStart": "v0d8d0"
+        },
+        {
+          "domainDevelopmentLevel": 7,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 110,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 14
+              }
             },
             {
               "Key": "map02_lv002",
               "Value": {
-                "bandwidth": 300,
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 120,
                 "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 10850,
+          "moneyLimit": 7400000,
+          "rewardId": "reward_domain_dev_level_2_7",
+          "timeId": "",
+          "versionStart": "v1d1d0"
+        },
+        {
+          "domainDevelopmentLevel": 8,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 13400,
+          "moneyLimit": 8500000,
+          "rewardId": "reward_domain_dev_level_2_8",
+          "timeId": "",
+          "versionStart": "v1d1d0"
+        },
+        {
+          "domainDevelopmentLevel": 9,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
                 "isFinalMaxBandwidth": false,
                 "isFinalMaxBattleBuildingLimit": false,
                 "isFinalMaxMineOutputUp": false,
@@ -1516,16 +2548,2723 @@
                 "isMineOutputUp": false,
                 "levelId": "map02_lv002",
                 "sortId": 2,
-                "travelPoleLimit": 40
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 16
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 16000,
+          "moneyLimit": 9600000,
+          "rewardId": "reward_domain_dev_level_2_9",
+          "timeId": "",
+          "versionStart": "v1d2d0"
+        },
+        {
+          "domainDevelopmentLevel": 10,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 19000,
+          "moneyLimit": 11000000,
+          "rewardId": "reward_domain_dev_level_2_10",
+          "timeId": "",
+          "versionStart": "v1d2d0"
+        },
+        {
+          "domainDevelopmentLevel": 11,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 22000,
+          "moneyLimit": 12500000,
+          "rewardId": "reward_domain_dev_level_2_11",
+          "timeId": "",
+          "versionStart": "v1d2d0"
+        },
+        {
+          "domainDevelopmentLevel": 12,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 25000,
+          "moneyLimit": 14000000,
+          "rewardId": "reward_domain_dev_level_2_12",
+          "timeId": "time_syspoi_v1d2d1",
+          "versionStart": "v1d2d1"
+        },
+        {
+          "domainDevelopmentLevel": 13,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 28000,
+          "moneyLimit": 16000000,
+          "rewardId": "reward_domain_dev_level_2_13",
+          "timeId": "time_syspoi_v1d2d1",
+          "versionStart": "v1d2d1"
+        },
+        {
+          "domainDevelopmentLevel": 14,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 31000,
+          "moneyLimit": 18000000,
+          "rewardId": "reward_domain_dev_level_2_14",
+          "timeId": "time_syspoi_v1d2d1",
+          "versionStart": "v1d2d1"
+        },
+        {
+          "domainDevelopmentLevel": 15,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 36000,
+          "moneyLimit": 20000000,
+          "rewardId": "reward_domain_dev_level_2_15",
+          "timeId": "",
+          "versionStart": "v1d3d0"
+        },
+        {
+          "domainDevelopmentLevel": 16,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 40000,
+          "moneyLimit": 22000000,
+          "rewardId": "reward_domain_dev_level_2_16",
+          "timeId": "",
+          "versionStart": "v1d3d0"
+        },
+        {
+          "domainDevelopmentLevel": 17,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 44000,
+          "moneyLimit": 24000000,
+          "rewardId": "reward_domain_dev_level_2_17",
+          "timeId": "",
+          "versionStart": "v1d3d0"
+        },
+        {
+          "domainDevelopmentLevel": 18,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 48000,
+          "moneyLimit": 26000000,
+          "rewardId": "reward_domain_dev_level_2_18",
+          "timeId": "",
+          "versionStart": "v1d4d0"
+        },
+        {
+          "domainDevelopmentLevel": 19,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 52000,
+          "moneyLimit": 28000000,
+          "rewardId": "reward_domain_dev_level_2_19",
+          "timeId": "",
+          "versionStart": "v1d4d0"
+        },
+        {
+          "domainDevelopmentLevel": 20,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 56000,
+          "moneyLimit": 30000000,
+          "rewardId": "reward_domain_dev_level_2_20",
+          "timeId": "",
+          "versionStart": "v1d4d0"
+        },
+        {
+          "domainDevelopmentLevel": 21,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 60000,
+          "moneyLimit": 32000000,
+          "rewardId": "reward_domain_dev_level_2_21",
+          "timeId": "",
+          "versionStart": "v1d4d0"
+        },
+        {
+          "domainDevelopmentLevel": 22,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 64000,
+          "moneyLimit": 34000000,
+          "rewardId": "reward_domain_dev_level_2_22",
+          "timeId": "",
+          "versionStart": "v1d4d0"
+        },
+        {
+          "domainDevelopmentLevel": 23,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 68000,
+          "moneyLimit": 36000000,
+          "rewardId": "reward_domain_dev_level_2_23",
+          "timeId": "",
+          "versionStart": "v1d4d0"
+        },
+        {
+          "domainDevelopmentLevel": 24,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 72000,
+          "moneyLimit": 38000000,
+          "rewardId": "reward_domain_dev_level_2_24",
+          "timeId": "",
+          "versionStart": "v1d5d0"
+        },
+        {
+          "domainDevelopmentLevel": 25,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 76000,
+          "moneyLimit": 40000000,
+          "rewardId": "reward_domain_dev_level_2_25",
+          "timeId": "",
+          "versionStart": "v1d5d0"
+        },
+        {
+          "domainDevelopmentLevel": 26,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 80000,
+          "moneyLimit": 42000000,
+          "rewardId": "reward_domain_dev_level_2_26",
+          "timeId": "",
+          "versionStart": "v1d5d0"
+        },
+        {
+          "domainDevelopmentLevel": 27,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
               }
             }
           ],
           "isFinalMaxLevel": false,
           "isFinalMaxMoneyLimit": false,
           "levelUpExp": -1,
-          "moneyLimit": 6300000,
-          "rewardId": "reward_domain_dev_level_2_6",
-          "versionStart": "v0d8d0"
+          "moneyLimit": 44000000,
+          "rewardId": "reward_domain_dev_level_2_27",
+          "timeId": "",
+          "versionStart": "v1d5d0"
         }
       ],
       "domainGoldItemId": "item_domain_jinlong_coupon",
@@ -1533,7 +5272,8 @@
       "domainIcon": "icon_domain_2",
       "domainId": "domain_2",
       "domainKiteStationIds": [
-        "kitestation_002_1"
+        "kitestation_002_1",
+        "kitestation_004_1"
       ],
       "domainMap": "Region02",
       "domainName": "Wuling",
@@ -1541,24 +5281,43 @@
       "domainPoiTypeGroup": [
         2,
         3,
-        4
+        4,
+        130,
+        5,
+        120,
+        150
       ],
       "domainShopGroupId": "domainshop_map02",
+      "domainSpeedLimitCount": 70,
       "facTechPackageId": "tech_group_jinlong",
       "levelGroup": [
         "map02_lv001",
-        "map02_lv002"
+        "map02_lv002",
+        "map02_lv003",
+        "map02_lv004",
+        "map02_lv005",
+        "map02_lv006",
+        "map02_lv007",
+        "map02_lv008",
+        "map02_lv009"
       ],
       "machineModeTypeGroup": [
+        "gasliquid",
+        "gas",
+        "liquid",
         "normal",
-        "liquid"
+        "gastrans",
+        "liquidtrans",
+        "solidtrans"
       ],
       "machineModeTypePriority": "liquid",
       "settlementGroup": [
-        "stm_hongs_1"
+        "stm_hongs_1",
+        "stm_hongs_2",
+        "stm_hongs_3"
       ],
       "sortId": 2,
-      "storageName": "Wuling Depot"
+      "storageName": "Dep\u00f3sito de Wuling"
     }
   }
 ]

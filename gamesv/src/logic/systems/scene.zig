@@ -85,9 +85,9 @@ pub fn beginChangingScene(
     try respawnCharTeam(gpa.interface, char_bag.data, &scene.data.current, level);
 
     const position: pb.VECTOR = .{
-        .X = scene.data.current.position[0],
-        .Y = scene.data.current.position[1],
-        .Z = scene.data.current.position[2],
+        .x = scene.data.current.position[0],
+        .y = scene.data.current.position[1],
+        .z = scene.data.current.position[2],
     };
 
     try session.send(pb.SC_CHANGE_SCENE_BEGIN_NOTIFY{
@@ -142,8 +142,8 @@ pub fn syncSelfScene(
     var self_scene_info: pb.SC_SELF_SCENE_INFO = .{
         .scene_num_id = scene.data.current.level_id,
         .self_info_reason = @intFromEnum(reason),
-        .teamInfo = .{
-            .team_type = .CHAR_BAG_TEAM_TYPE_MAIN,
+        .team_info = .{
+            .team_type = .MAIN,
             .team_index = @intCast(team_index),
             .cur_leader_id = leader_index.objectId(),
             .team_change_token = 0,
@@ -160,8 +160,8 @@ pub fn syncSelfScene(
 
         var common_info: pb.SCENE_OBJECT_COMMON_INFO = .{
             .id = net_id,
-            .position = .{ .X = position.x, .Y = position.y, .Z = position.z },
-            .rotation = .{ .X = rotation.x, .Y = rotation.y, .Z = rotation.z },
+            .position = .{ .x = position.x, .y = position.y, .z = position.z },
+            .rotation = .{ .x = rotation.x, .y = rotation.y, .z = rotation.z },
             .scene_num_id = scene.data.current.level_id,
             .hp = objects.items(.hp)[i],
         };
@@ -229,8 +229,8 @@ pub fn refreshVisibleObjects(
             .id = id,
             .type = 3,
             .templateid = template_id,
-            .position = .{ .X = info.position.x, .Y = info.position.y, .Z = info.position.z },
-            .rotation = .{ .X = info.rotation.x, .Y = info.rotation.y, .Z = info.rotation.z },
+            .position = .{ .x = info.position.x, .y = info.position.y, .z = info.position.z },
+            .rotation = .{ .x = info.rotation.x, .y = info.rotation.y, .z = info.rotation.z },
             .scene_num_id = level_id,
             .hp = 100,
         };
@@ -296,12 +296,12 @@ fn packCharacterSkills(
         list.appendAssumeCapacity(.{
             .skill_id = .{
                 .id_impl = .{ .str_id = name },
-                .type = .BATTLE_ACTION_OWNER_TYPE_SKILL,
+                .type = .SKILL,
             },
             .blackboard = .{},
             .inst_id = (100 + i),
             .level = 1,
-            .source = .BATTLE_SKILL_SOURCE_DEFAULT,
+            .source = .DEFAULT,
             .potential_lv = 1,
             .is_enable = true,
         });
@@ -311,12 +311,12 @@ fn packCharacterSkills(
         list.appendAssumeCapacity(.{
             .skill_id = .{
                 .id_impl = .{ .str_id = config.skillId },
-                .type = .BATTLE_ACTION_OWNER_TYPE_SKILL,
+                .type = .SKILL,
             },
             .blackboard = .{},
             .inst_id = (100 + i),
             .level = 1,
-            .source = .BATTLE_SKILL_SOURCE_DEFAULT,
+            .source = .DEFAULT,
             .potential_lv = 1,
             .is_enable = true,
         });

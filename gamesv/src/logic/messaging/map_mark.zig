@@ -39,7 +39,7 @@ pub fn onSceneSetTrackPoint(
         return;
     };
 
-    scene.data.current.level_id = level_config.idNum;
+    scene.data.current.level_id = level_config.m_idNum;
     scene.data.current.position = .{
         validation_config.position.x,
         validation_config.position.y,
