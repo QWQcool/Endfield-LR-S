@@ -4,7 +4,7 @@
 
 # Getting Started
 ## Requirements
-- Zig 0.16.0-dev.2510: [Linux](https://ziglang.org/builds/zig-x86_64-linux-0.16.0-dev.2510+bcb5218a2.tar.xz)/[Windows](https://ziglang.org/builds/zig-x86_64-windows-0.16.0-dev.2510+bcb5218a2.zip)
+- Zig 0.17.0: [Linux](https://ziglang.org/download/0.17.0/zig-x86_64-linux-0.17.0.tar.xz)/[Windows](https://ziglang.org/download/0.17.0/zig-x86_64-windows-0.17.0.zip)
 
 #### For additional help, you can join our [discord server](https://discord.xeondev.com)
 
@@ -29,7 +29,7 @@ zig build run-gamesv -Doptimize=ReleaseSmall
 ```
 
 ### Logging in
-Currently supported client version is `1.0.14`, you can get it from 3rd party sources.
+Currently supported client version is `1.5.3`, you can get it from 3rd party sources.
 
 Next, you have to apply the necessary [client patch](https://git.xeondev.com/LR/C). It allows you to connect to the local server.
 
