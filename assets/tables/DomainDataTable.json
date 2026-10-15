@@ -1248,7 +1248,7 @@
       "domainId": "domain_1",
       "domainKiteStationIds": [],
       "domainMap": "Region01",
-      "domainName": "Valle IV",
+      "domainName": "Valley IV",
       "domainPic": "pic_domain_1",
       "domainPoiTypeGroup": [
         2,
@@ -1276,7 +1276,7 @@
         "stm_tundra_3"
       ],
       "sortId": 1,
-      "storageName": "Dep\u00f3sito de Valle IV"
+      "storageName": "Valley IV Depot"
     }
   },
   {
@@ -1361,6 +1361,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 7,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 18
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 200,
@@ -1376,21 +1391,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 90,
-                "battleBuildingLimit": 9,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 12
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 130,
@@ -1403,6 +1403,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 12
               }
             },
             {
@@ -1508,6 +1523,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 7,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 18
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 200,
@@ -1523,21 +1553,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 90,
-                "battleBuildingLimit": 9,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 12
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 130,
@@ -1550,6 +1565,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 12
               }
             },
             {
@@ -1655,6 +1685,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 18
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 250,
@@ -1670,21 +1715,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 90,
-                "battleBuildingLimit": 9,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 12
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 130,
@@ -1697,6 +1727,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 90,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 12
               }
             },
             {
@@ -1802,6 +1847,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 130,
+                "battleBuildingLimit": 9,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 18
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 250,
@@ -1817,21 +1877,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 100,
-                "battleBuildingLimit": 11,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": true,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 14
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 130,
@@ -1844,6 +1889,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 18
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 14
               }
             },
             {
@@ -1949,6 +2009,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 300,
@@ -1964,21 +2039,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 100,
-                "battleBuildingLimit": 11,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 14
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 150,
@@ -1991,6 +2051,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 100,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 14
               }
             },
             {
@@ -2096,6 +2171,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 300,
@@ -2111,21 +2201,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 120,
-                "battleBuildingLimit": 13,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 16
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 150,
@@ -2138,6 +2213,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 120,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 16
               }
             },
             {
@@ -2243,6 +2333,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 11,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -2258,21 +2363,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 120,
-                "battleBuildingLimit": 13,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": true,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 16
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 150,
@@ -2285,6 +2375,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 120,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 16
               }
             },
             {
@@ -2390,6 +2495,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -2405,21 +2525,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": true,
-                "isFinalMaxBattleBuildingLimit": true,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": true,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 180,
@@ -2432,6 +2537,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -2537,6 +2657,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -2552,21 +2687,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 180,
@@ -2579,6 +2699,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -2684,6 +2819,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -2699,21 +2849,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 180,
@@ -2726,6 +2861,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -2831,6 +2981,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 13,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 20
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -2846,21 +3011,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 180,
@@ -2873,6 +3023,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -2978,6 +3143,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 200,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 24
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -2993,21 +3173,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 180,
@@ -3020,6 +3185,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -3125,6 +3305,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 200,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 24
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -3140,21 +3335,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": true,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": true,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 180,
@@ -3167,6 +3347,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 24
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": true,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": true,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -3272,6 +3467,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 200,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 24
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -3287,21 +3497,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -3314,6 +3509,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -3419,6 +3629,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 200,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 24
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -3434,21 +3659,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -3461,6 +3671,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -3566,6 +3791,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": true,
+                "isFinalMaxBattleBuildingLimit": true,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": true,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -3581,21 +3821,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -3608,6 +3833,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -3713,6 +3953,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -3728,21 +3983,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -3755,6 +3995,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -3860,6 +4115,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -3875,21 +4145,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -3902,6 +4157,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4007,6 +4277,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4022,21 +4307,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4049,6 +4319,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4154,6 +4439,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4169,21 +4469,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4196,6 +4481,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4301,6 +4601,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4316,21 +4631,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4343,6 +4643,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4448,6 +4763,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4463,21 +4793,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4490,6 +4805,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4595,6 +4925,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4610,21 +4955,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4637,6 +4967,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4742,6 +5087,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4757,21 +5117,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4784,6 +5129,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -4889,6 +5249,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -4904,21 +5279,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -4931,6 +5291,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -5036,6 +5411,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -5051,21 +5441,6 @@
               }
             },
             {
-              "Key": "map02_lv003",
-              "Value": {
-                "bandwidth": 160,
-                "battleBuildingLimit": 15,
-                "isFinalMaxBandwidth": false,
-                "isFinalMaxBattleBuildingLimit": false,
-                "isFinalMaxMineOutputUp": false,
-                "isFinalMaxTravelPoleLimit": false,
-                "isMineOutputUp": false,
-                "levelId": "map02_lv003",
-                "sortId": 3,
-                "travelPoleLimit": 20
-              }
-            },
-            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -5078,6 +5453,21 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -5183,6 +5573,21 @@
               }
             },
             {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
               "Key": "map02_lv002",
               "Value": {
                 "bandwidth": 350,
@@ -5195,6 +5600,21 @@
                 "levelId": "map02_lv002",
                 "sortId": 2,
                 "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
               }
             },
             {
@@ -5213,6 +5633,138 @@
               }
             },
             {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 84000,
+          "moneyLimit": 44000000,
+          "rewardId": "reward_domain_dev_level_2_27",
+          "timeId": "",
+          "versionStart": "v1d6d0"
+        },
+        {
+          "domainDevelopmentLevel": 28,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
               "Key": "map02_lv008",
               "Value": {
                 "bandwidth": 250,
@@ -5225,6 +5777,345 @@
                 "levelId": "map02_lv008",
                 "sortId": 8,
                 "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 88000,
+          "moneyLimit": 46000000,
+          "rewardId": "reward_domain_dev_level_2_28",
+          "timeId": "",
+          "versionStart": "v1d6d0"
+        },
+        {
+          "domainDevelopmentLevel": 29,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv009",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv009",
+                "sortId": 9,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv001",
+              "Value": {
+                "bandwidth": 210,
+                "battleBuildingLimit": 10,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv001",
+                "sortId": 1,
+                "travelPoleLimit": 25
+              }
+            }
+          ],
+          "isFinalMaxLevel": false,
+          "isFinalMaxMoneyLimit": false,
+          "levelUpExp": 92000,
+          "moneyLimit": 48000000,
+          "rewardId": "reward_domain_dev_level_2_29",
+          "timeId": "",
+          "versionStart": "v1d6d0"
+        },
+        {
+          "domainDevelopmentLevel": 30,
+          "domainDevelopmentLevelEffect": [
+            {
+              "Key": "map02_lv006",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 18,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv006",
+                "sortId": 6,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv007",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv007",
+                "sortId": 7,
+                "travelPoleLimit": 25
+              }
+            },
+            {
+              "Key": "map02_lv004",
+              "Value": {
+                "bandwidth": 180,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv004",
+                "sortId": 4,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv005",
+              "Value": {
+                "bandwidth": 150,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv005",
+                "sortId": 5,
+                "travelPoleLimit": 20
+              }
+            },
+            {
+              "Key": "map02_lv010",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv010",
+                "sortId": 10,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv002",
+              "Value": {
+                "bandwidth": 350,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv002",
+                "sortId": 2,
+                "travelPoleLimit": 50
+              }
+            },
+            {
+              "Key": "map02_lv008",
+              "Value": {
+                "bandwidth": 250,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv008",
+                "sortId": 8,
+                "travelPoleLimit": 30
+              }
+            },
+            {
+              "Key": "map02_lv003",
+              "Value": {
+                "bandwidth": 160,
+                "battleBuildingLimit": 15,
+                "isFinalMaxBandwidth": false,
+                "isFinalMaxBattleBuildingLimit": false,
+                "isFinalMaxMineOutputUp": false,
+                "isFinalMaxTravelPoleLimit": false,
+                "isMineOutputUp": false,
+                "levelId": "map02_lv003",
+                "sortId": 3,
+                "travelPoleLimit": 20
               }
             },
             {
@@ -5261,10 +6152,10 @@
           "isFinalMaxLevel": false,
           "isFinalMaxMoneyLimit": false,
           "levelUpExp": -1,
-          "moneyLimit": 44000000,
-          "rewardId": "reward_domain_dev_level_2_27",
+          "moneyLimit": 50000000,
+          "rewardId": "reward_domain_dev_level_2_30",
           "timeId": "",
-          "versionStart": "v1d5d0"
+          "versionStart": "v1d6d0"
         }
       ],
       "domainGoldItemId": "item_domain_jinlong_coupon",
@@ -5285,7 +6176,8 @@
         130,
         5,
         120,
-        150
+        150,
+        162
       ],
       "domainShopGroupId": "domainshop_map02",
       "domainSpeedLimitCount": 70,
@@ -5299,7 +6191,8 @@
         "map02_lv006",
         "map02_lv007",
         "map02_lv008",
-        "map02_lv009"
+        "map02_lv009",
+        "map02_lv010"
       ],
       "machineModeTypeGroup": [
         "gasliquid",
@@ -5317,7 +6210,7 @@
         "stm_hongs_3"
       ],
       "sortId": 2,
-      "storageName": "Dep\u00f3sito de Wuling"
+      "storageName": "Wuling Depot"
     }
   }
 ]

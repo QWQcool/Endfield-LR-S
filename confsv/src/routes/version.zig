@@ -14,18 +14,18 @@ pub fn getOnlineAppVersion(io: Io, gpa: Allocator, request: *Request) routes.Err
 
     const response: OnlineAppVersionResponse = .{
         .action = 0,
-        .version = "1.5.3",
-        .request_version = "1.5.3",
+        .version = "1.6.3",
+        .request_version = "1.6.3",
         .pkg = .{
             .packs = &.{},
             .total_size = 0,
-            .file_path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.5/update/6/6/Windows/1.5.3_X9dZfixN2KQwWvcQ/files",
+            .file_path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.6/update/6/6/Windows/1.6.3_mMxq1NkIOTpFSacZ/files",
             .url = "",
             .md5 = "",
             .package_size = "0",
             .file_id = "0",
             .sub_channel = "6",
-            .game_files_md5 = "7293de35f90ebce542a68d076e455309",
+            .game_files_md5 = "2b9b35dc7e5e4d1146c7a6506eef8dc1"
         },
         .patch = null,
         .state = 0,
@@ -47,17 +47,17 @@ pub fn getLatestResources(io: Io, gpa: Allocator, request: *Request) routes.Erro
         .resources = &.{
             .{
                 .name = "main",
-                .version = "10506507-7",
-                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.5/resource/Windows/main/10506507-7_Uz5lecCzOCRjqdOq/files",
+                .version = "11010254-4",
+                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.6/resource/Windows/main/11010254-4_i8erLcipcSMwvCPP/files",
             },
             .{
                 .name = "initial",
-                .version = "10506507-7",
-                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.5/resource/Windows/initial/10506507-7_m90UJdvNG9UBgXon/files",
+                .version = "11010254-4",
+                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.6/resource/Windows/initial/11010254-4_DsdQS1Xjn19HkPgE/files",
             },
         },
         .configs = "{\"kick_flag\":false}",
-        .res_version = "initial_10506507-7_main_10506507-7",
+        .res_version = "initial_11010254-4_main_11010254-4",
         .patch_index_path = "",
         .domain = "https://beyond.hg-cdn.com",
     };
