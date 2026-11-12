@@ -52,7 +52,7 @@ const MsgID = blk: {
     for (msg_types, 0..) |CSMsg, i| {
         // Proven to exist by the code above.
         msg_names[i] = CSMsg.message_name;
-        msg_ids[i] = @intFromEnum(proto.messageId(CSMsg));
+        msg_ids[i] = @backingInt(proto.messageId(CSMsg));
     }
 
     break :blk @Enum(i32, .exhaustive, &msg_names, &msg_ids);

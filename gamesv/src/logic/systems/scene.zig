@@ -50,7 +50,7 @@ fn respawnCharTeam(
 
     for (char_bag.teams.items(.char_team)[team_index]) |slot| {
         const char_index = slot.charIndex() orelse continue;
-        const i = @intFromEnum(char_index);
+        const i = @backingInt(char_index);
 
         const char_template_id_num = chars.items(.template_id)[i];
 
@@ -141,7 +141,7 @@ pub fn syncSelfScene(
 
     var self_scene_info: pb.SC_SELF_SCENE_INFO = .{
         .scene_num_id = scene.data.current.level_id,
-        .self_info_reason = @intFromEnum(reason),
+        .self_info_reason = @backingInt(reason),
         .team_info = .{
             .team_type = .MAIN,
             .team_index = @intCast(team_index),
@@ -156,7 +156,7 @@ pub fn syncSelfScene(
     for (0..objects.len) |i| {
         const position = objects.items(.position)[i];
         const rotation = objects.items(.rotation)[i];
-        const net_id = @intFromEnum(objects.items(.net_id)[i]);
+        const net_id = @backingInt(objects.items(.net_id)[i]);
 
         var common_info: pb.SCENE_OBJECT_COMMON_INFO = .{
             .id = net_id,
@@ -188,7 +188,7 @@ pub fn syncSelfScene(
                 const char_data = assets.table(.character).getPtr(template_id).?;
                 for (char_data.attributes[0].Attribute.attrs) |attr| {
                     try scene_char.attrs.append(arena.interface, .{
-                        .attr_type = @intFromEnum(attr.attrType),
+                        .attr_type = @backingInt(attr.attrType),
                         .basic_value = attr.attrValue,
                         .value = attr.attrValue,
                     });
@@ -247,7 +247,7 @@ pub fn refreshVisibleObjects(
 
         for (enemy_attrs.levelDependentAttributes[0].attrs) |attr| {
             try monster.attrs.append(arena.interface, .{
-                .attr_type = @intFromEnum(attr.attrType),
+                .attr_type = @backingInt(attr.attrType),
                 .basic_value = attr.attrValue,
                 .value = attr.attrValue,
             });
@@ -255,7 +255,7 @@ pub fn refreshVisibleObjects(
 
         for (enemy_attrs.levelIndependentAttributes.attrs) |attr| {
             try monster.attrs.append(arena.interface, .{
-                .attr_type = @intFromEnum(attr.attrType),
+                .attr_type = @backingInt(attr.attrType),
                 .basic_value = attr.attrValue,
                 .value = attr.attrValue,
             });

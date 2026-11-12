@@ -615,7 +615,7 @@ const Lexer = struct {
 
                 var field_values: [field_names.len]u8 = undefined;
                 inline for (variants, 0..) |variant, i|
-                    field_values[i] = @intFromEnum(variant);
+                    field_values[i] = @backingInt(variant);
 
                 return @Enum(u8, .exhaustive, field_names, &field_values);
             }
@@ -634,7 +634,7 @@ const Lexer = struct {
 
         pub fn format(t: Token, w: *Io.Writer) !void {
             switch (t) {
-                .punct => |p| try w.print("'{c}'", .{@intFromEnum(p)}),
+                .punct => |p| try w.print("'{c}'", .{@backingInt(p)}),
                 .quoted => |s| try w.print("\"{s}\"", .{s}),
                 .name, .number => |n| try w.print("'{s}'", .{n}),
                 .keyword => |kw| try w.print("'{s}'", .{@tagName(kw)}),

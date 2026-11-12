@@ -37,7 +37,7 @@ pub fn onCharBagSetTeamLeader(
         error.NotTeamMember => {
             log.err(
                 "character with index {d} is not a member of team {d}",
-                .{ @intFromEnum(char_index), team_index },
+                .{ @backingInt(char_index), team_index },
             );
             return;
         },
@@ -92,7 +92,7 @@ pub fn onCharBagSetTeam(
         }
 
         const char_index: Player.CharBag.CharIndex = .fromObjectId(char_id);
-        if (@intFromEnum(char_index) >= char_bag.data.chars.len) {
+        if (@backingInt(char_index) >= char_bag.data.chars.len) {
             log.err("invalid character object id: {d}", .{char_id});
             return;
         }

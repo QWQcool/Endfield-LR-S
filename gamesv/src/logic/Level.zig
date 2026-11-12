@@ -80,7 +80,7 @@ pub fn spawn(
 
             const team_slot_index = level.countTeamMembers();
             std.debug.assert(team_slot_index < max_team_size); // Forgot to remove previous characters?
-            level.team_characters[team_slot_index] = @enumFromInt(object_id);
+            level.team_characters[team_slot_index] = @fromBackingInt(@intCast(object_id));
 
             break :blk object_id;
         },
@@ -91,7 +91,7 @@ pub fn spawn(
     errdefer comptime unreachable;
 
     level.objects.set(index, .{
-        .net_id = @enumFromInt(net_id),
+        .net_id = @fromBackingInt(@intCast(net_id)),
         .template_id = common_params.template_id,
         .position = common_params.position,
         .rotation = common_params.rotation,
@@ -104,23 +104,23 @@ pub fn spawn(
         },
     });
 
-    return @enumFromInt(index);
+    return @fromBackingInt(@intCast(index));
 }
 
 pub fn despawn(level: *Level, handle: Object.Handle) void {
-    const index = @intFromEnum(handle);
+    const index = @backingInt(handle);
     const prev_net_id = level.objects.items(.net_id)[index];
 
     for (level.team_characters, 0..) |id, i| if (prev_net_id == id) {
         level.team_characters[i] = .none;
     };
 
-    _ = level.object_id_map.swapRemove(@intFromEnum(prev_net_id));
+    _ = level.object_id_map.swapRemove(@backingInt(prev_net_id));
     level.objects.swapRemove(index);
 
     if (index < level.objects.len) {
         const net_id = level.objects.items(.net_id)[index];
-        level.object_id_map.getPtr(@intFromEnum(net_id)).?.* = index;
+        level.object_id_map.getPtr(@backingInt(net_id)).?.* = index;
     }
 }
 
@@ -131,8 +131,8 @@ pub fn reset(level: *Level) void {
 }
 
 pub fn getObjectByNetId(level: *Level, net_id: Object.NetID) ?Object.Handle {
-    const index = level.object_id_map.get(@intFromEnum(net_id)) orelse return null;
-    return @enumFromInt(index);
+    const index = level.object_id_map.get(@backingInt(net_id)) orelse return null;
+    return @fromBackingInt(@intCast(index));
 }
 
 pub fn moveObject(
@@ -141,7 +141,7 @@ pub fn moveObject(
     position: Object.Vector,
     rotation: Object.Vector,
 ) void {
-    const index = @intFromEnum(handle);
+    const index = @backingInt(handle);
     const objects = level.objects.slice();
 
     objects.items(.position)[index] = position;

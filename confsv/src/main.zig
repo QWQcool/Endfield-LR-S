@@ -110,12 +110,12 @@ pub fn main(init: Init.Minimal) void {
     defer threaded.deinit();
     const io = threaded.io();
 
-    var app_future = io.concurrent(start, .{init, io, gpa}) catch |err| switch (err) {
+    var app_future = io.concurrent(start, .{ init, io, gpa }) catch |err| switch (err) {
         error.ConcurrencyUnavailable => {
             start(init, io, gpa);
 
             return;
-        }
+        },
     };
 
     common.Shutdown.wait(io) catch {};

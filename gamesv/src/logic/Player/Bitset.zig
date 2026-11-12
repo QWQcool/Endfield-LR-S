@@ -13,13 +13,13 @@ sets: [Type.count]Set = @splat(.empty),
 pub fn set(b: *Bitset, t: Type, value: u64) error{ValueOutOfRange}!void {
     if (value > max_value) return error.ValueOutOfRange;
 
-    b.sets[@intFromEnum(t) - 1].set(@intCast(value));
+    b.sets[@backingInt(t) - 1].set(@intCast(value));
 }
 
 pub const Type = enum(u32) {
     pub const count: usize = blk: {
         const values = std.enums.values(Type);
-        break :blk @as(usize, @intFromEnum(values[values.len - 1])) + 1;
+        break :blk @as(usize, @backingInt(values[values.len - 1])) + 1;
     };
 
     found_item = 1,

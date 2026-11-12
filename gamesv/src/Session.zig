@@ -161,7 +161,7 @@ pub fn send(session: *Session, message: anytype) SendError!void {
     hashed.writer.flush() catch unreachable;
 
     const head: pb.CSHead = .{
-        .msgid = @intFromEnum(proto.messageId(@TypeOf(message))),
+        .msgid = @backingInt(proto.messageId(@TypeOf(message))),
         .up_seqid = session.client_seq_id, // Why? No idea. But FlushSync kills itself if it's not like that
         .down_seqid = 0,
         .total_pack_count = 0,

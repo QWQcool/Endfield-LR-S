@@ -14,7 +14,7 @@ pub const WeaponIndex = enum(u64) {
     _,
 
     pub fn instId(i: WeaponIndex) u64 {
-        return @intFromEnum(i) + 1;
+        return @backingInt(i) + 1;
     }
 };
 

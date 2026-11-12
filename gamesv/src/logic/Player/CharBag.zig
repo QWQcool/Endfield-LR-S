@@ -14,11 +14,11 @@ pub const CharIndex = enum(u64) {
 
     // Returns an 'objectId' for network serialization.
     pub fn objectId(i: CharIndex) u64 {
-        return @intFromEnum(i) + 1;
+        return @backingInt(i) + 1;
     }
 
     pub fn fromObjectId(id: u64) CharIndex {
-        return @enumFromInt(id - 1);
+        return @fromBackingInt(@intCast(id - 1));
     }
 };
 
@@ -33,7 +33,7 @@ pub fn charIndexById(bag: *const CharBag, template_id: i32) ?CharIndex {
             return null,
     );
 
-    return @enumFromInt(idx);
+    return @fromBackingInt(@intCast(idx));
 }
 
 pub fn charIndexWithWeapon(bag: *const CharBag, weapon: Player.ItemBag.WeaponIndex) ?CharIndex {
@@ -42,7 +42,7 @@ pub fn charIndexWithWeapon(bag: *const CharBag, weapon: Player.ItemBag.WeaponInd
             return null,
     );
 
-    return @enumFromInt(idx);
+    return @fromBackingInt(@intCast(idx));
 }
 
 // Checks:
@@ -58,7 +58,7 @@ pub fn ensureTeamMember(bag: *const CharBag, team_index: usize, char_index: Char
 
     const char_team = &bag.teams.items(.char_team)[team_index];
 
-    _ = std.mem.findScalar(u64, @ptrCast(char_team), @intFromEnum(char_index)) orelse
+    _ = std.mem.findScalar(u64, @ptrCast(char_team), @backingInt(char_index)) orelse
         return error.NotTeamMember;
 }
 
@@ -75,11 +75,11 @@ pub const Team = struct {
         _,
 
         pub fn charIndex(s: Slot) ?CharIndex {
-            return if (s != .empty) @enumFromInt(@intFromEnum(s)) else null;
+            return if (s != .empty) @fromBackingInt(@intCast(@backingInt(s))) else null;
         }
 
         pub fn fromCharIndex(i: CharIndex) Slot {
-            return @enumFromInt(@intFromEnum(i));
+            return @fromBackingInt(@intCast(@backingInt(i)));
         }
     };
 

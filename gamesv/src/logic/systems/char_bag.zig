@@ -36,7 +36,7 @@ pub fn syncCharBag(
         var char_team: std.ArrayList(u64) = .initBuffer(&all_team_slots[i]);
 
         for (slots) |slot| if (slot != .empty) {
-            char_team.appendAssumeCapacity(@intFromEnum(slot) + 1);
+            char_team.appendAssumeCapacity(@backingInt(slot) + 1);
         };
 
         sync_char_bag.team_info.appendAssumeCapacity(.{
@@ -50,7 +50,7 @@ pub fn syncCharBag(
     try sync_char_bag.char_info.ensureTotalCapacity(arena.interface, chars.len);
 
     for (0..chars.len) |i| {
-        const index: Player.CharBag.CharIndex = @enumFromInt(i);
+        const index: Player.CharBag.CharIndex = @fromBackingInt(@intCast(i));
 
         const template_id = assets.numToStr(.char_id, chars.items(.template_id)[i]) orelse continue;
         const skills = assets.char_skill_map.map.getPtr(template_id).?;

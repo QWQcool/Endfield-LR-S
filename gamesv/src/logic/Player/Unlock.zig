@@ -7,7 +7,7 @@ pub const default_unlocked_systems: []const SystemType = blk: {
     var list: []const SystemType = &.{};
 
     for (fields, 0..) |field, i| {
-        if (@typeInfo(SystemType).@"enum".field_values[i] != @intFromEnum(SystemType.none)) {
+        if (@typeInfo(SystemType).@"enum".field_values[i] != @backingInt(SystemType.none)) {
             list = list ++ .{@field(SystemType, field)};
         }
     }

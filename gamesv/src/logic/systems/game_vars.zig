@@ -18,7 +18,7 @@ pub fn syncAllGameVars(
 
     for (game_vars.data.server_vars) |sv| {
         sync_all_game_var.server_vars.appendAssumeCapacity(
-            .{ .key = @intFromEnum(sv.key), .value = sv.value },
+            .{ .key = @backingInt(sv.key), .value = sv.value },
         );
     }
 

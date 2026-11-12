@@ -40,6 +40,6 @@ pub const Request = struct {
     }
 
     pub fn msgId(request: *const Request) pb.CSMessageID {
-        return @enumFromInt(request.head.msgid);
+        return @fromBackingInt(@intCast(request.head.msgid));
     }
 };

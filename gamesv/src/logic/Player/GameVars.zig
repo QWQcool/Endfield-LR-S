@@ -66,6 +66,6 @@ pub const ServerVarType = enum(i32) {
     daily_enemy_exp_count = 110006,
 
     pub inline fn kind(vt: ServerVarType) Kind {
-        return @enumFromInt(@intFromEnum(vt) / 10_000);
+        return @fromBackingInt(@intCast(@backingInt(vt) / 10_000));
     }
 };

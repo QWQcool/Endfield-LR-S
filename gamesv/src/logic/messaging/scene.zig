@@ -41,11 +41,11 @@ pub fn onMoveObjectMove(
             .z = v.z,
         } else continue;
 
-        const net_id: Level.Object.NetID = @enumFromInt(move_info.objid);
+        const net_id: Level.Object.NetID = @fromBackingInt(@intCast(move_info.objid));
         const handle = level.getObjectByNetId(net_id) orelse continue;
         level.moveObject(handle, position, rotation);
 
-        if (@intFromEnum(net_id) == leader_index.objectId() and motion.state == .MOTION_WALK) {
+        if (@backingInt(net_id) == leader_index.objectId() and motion.state == .MotionWalk) {
             scene.data.current.position = .{
                 position.x,
                 position.y,

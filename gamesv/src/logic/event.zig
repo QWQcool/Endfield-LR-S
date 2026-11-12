@@ -10,7 +10,7 @@ pub fn Receiver(comptime kind: meta.Tag(Kind)) type {
         pub const rx_event_kind = kind;
         pub const Event = @field(
             kinds,
-            @typeInfo(kinds).@"struct".decl_names[@intFromEnum(kind)],
+            @typeInfo(kinds).@"struct".decl_names[@backingInt(kind)],
         );
 
         payload: Event,
@@ -23,7 +23,7 @@ pub fn Sender(comptime kind: meta.Tag(Kind)) type {
         pub const tx_event_kind = kind;
         pub const Event = @field(
             kinds,
-            @typeInfo(kinds).@"struct".decl_names[@intFromEnum(kind)],
+            @typeInfo(kinds).@"struct".decl_names[@backingInt(kind)],
         );
 
         event_queue: *Queue,

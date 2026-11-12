@@ -280,7 +280,7 @@ pub fn loadMultiArrayList(
     var slice = result.slice();
 
     inline for (fields) |field| {
-        vecs[@intFromEnum(field)] = std.mem.sliceAsBytes(slice.items(field));
+        vecs[@backingInt(field)] = std.mem.sliceAsBytes(slice.items(field));
     }
 
     var hashed = file_reader.interface.hashed(Crc32.init(), "");
@@ -332,7 +332,7 @@ pub fn saveMultiArrayList(
     var slice = list.slice();
 
     inline for (fields) |field| {
-        vecs[@intFromEnum(field)] = std.mem.sliceAsBytes(slice.items(field));
+        vecs[@backingInt(field)] = std.mem.sliceAsBytes(slice.items(field));
     }
 
     hashed.writer.writeVecAll(&vecs) catch return error.InputOutput;

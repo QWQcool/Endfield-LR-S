@@ -286,9 +286,9 @@ fn createDefaultCharBagComponent(
             .attach_gem_id = 0,
         });
 
-        const weapon_id: Player.ItemBag.WeaponIndex = @enumFromInt(
+        const weapon_id: Player.ItemBag.WeaponIndex = @fromBackingInt(@intCast(
             @as(u64, @intCast(item_bag.weapon_depot.len - 1)),
-        );
+        ));
 
         const hp = for (char_data.attributes[0].Attribute.attrs) |attr| {
             if (attr.attrType == .max_hp)

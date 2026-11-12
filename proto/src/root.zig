@@ -88,7 +88,7 @@ fn shouldEncodeField(value: anytype) bool {
             .int => return value != 0,
             .bool => return value,
             .float => return value != 0,
-            .@"enum" => return @as(i32, @intFromEnum(value)) != 0,
+            .@"enum" => return @as(i32, @backingInt(value)) != 0,
             .@"struct" => return true,
             else => @compileError("unsupported type: " ++ @typeName(Value)),
         }
@@ -110,7 +110,7 @@ fn encodeField(w: *Io.Writer, value: anytype, comptime number: u32) !void {
                 const BackingInt = if (float.bits == 32) u32 else if (float.bits == 64) u64 else @compileError("encountered invalid float type: " ++ @typeName(Value));
                 try w.writeInt(BackingInt, @bitCast(value), .little);
             },
-            .@"enum" => try writeVarInt(w, @intFromEnum(value)),
+            .@"enum" => try writeVarInt(w, @backingInt(value)),
             .@"struct" => {
                 try writeVarInt(w, encodingLength(value));
                 try encodeMessage(w, value);
@@ -143,7 +143,7 @@ fn Optional(comptime T: type) ?type {
 }
 
 inline fn wireTag(comptime field_number: u32, comptime wire_type: WireType) u32 {
-    return (field_number << 3) | @intFromEnum(wire_type);
+    return (field_number << 3) | @backingInt(wire_type);
 }
 
 fn writeVarInt(w: *Io.Writer, value: anytype) !void {
@@ -203,8 +203,8 @@ pub fn decodeMessage(r: *Io.Reader, allocator: Allocator, comptime Message: type
             inline else => |variant| {
                 const field_name = @tagName(variant);
                 if (@hasField(Message, field_name) and comptime oneofUnion(@FieldType(Message, field_name)) == null) {
-                    const field = fields[@intFromEnum(comptime std.meta.stringToEnum(MessageField, field_name).?)];
-                    const field_type = field_types[@intFromEnum(comptime std.meta.stringToEnum(MessageField, field_name).?)];
+                    const field = fields[@backingInt(comptime std.meta.stringToEnum(MessageField, field_name).?)];
+                    const field_type = field_types[@backingInt(comptime std.meta.stringToEnum(MessageField, field_name).?)];
 
                     if (Repeated(field_type)) |Item| {
                         if ((comptime WireType.of(Item) != .length_prefixed) and wire_type == .length_prefixed) {
@@ -244,7 +244,7 @@ fn decodeField(r: *Io.Reader, allocator: Allocator, comptime T: type, wire_type:
             const BackingInt = if (float.bits == 32) u32 else if (float.bits == 64) u64 else @compileError("encountered float type of incompatible width: " ++ float.bits);
             return @bitCast(try r.takeInt(BackingInt, .little));
         },
-        .@"enum" => return enums.fromInt(T, try readVarInt(r, i32)) orelse @enumFromInt(0),
+        .@"enum" => return enums.fromInt(T, try readVarInt(r, i32)) orelse @fromBackingInt(@intCast(0)),
         .@"struct" => {
             var reader = Io.Reader.fixed(try r.take(try readVarInt(r, usize)));
             return try decodeMessage(&reader, allocator, T);

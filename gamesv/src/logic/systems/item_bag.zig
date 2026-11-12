@@ -26,7 +26,7 @@ pub fn syncItemBagScopes(
     const weapon_slice = item_bag.data.weapon_depot.slice();
 
     for (0..weapon_slice.len) |i| {
-        const weapon_index: Player.ItemBag.WeaponIndex = @enumFromInt(i);
+        const weapon_index: Player.ItemBag.WeaponIndex = @fromBackingInt(@intCast(i));
         const weapon = weapon_slice.get(i);
 
         weapon_depot.inst_list.appendAssumeCapacity(.{
