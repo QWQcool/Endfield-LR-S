@@ -38,8 +38,27 @@ fn MsgIDEnum(comptime Message: type) type {
     comptime unreachable;
 }
 
+fn pascalCase(comptime snake: []const u8) []const u8 {
+    comptime {
+        var buf: [snake.len]u8 = undefined;
+        var len: usize = 0;
+        var word_start = true;
+        for (snake) |c| {
+            if (c == '_') {
+                word_start = true;
+                continue;
+            }
+            buf[len] = if (word_start) std.ascii.toUpper(c) else std.ascii.toLower(c);
+            len += 1;
+            word_start = false;
+        }
+        const out = buf[0..len].*;
+        return &out;
+    }
+}
+
 pub fn messageId(comptime Message: type) MsgIDEnum(Message) {
-    return @field(MsgIDEnum(Message), Message.message_name);
+    return @field(MsgIDEnum(Message), pascalCase(Message.message_name));
 }
 
 pub fn encodeMessage(w: *Io.Writer, message: anytype) !void {

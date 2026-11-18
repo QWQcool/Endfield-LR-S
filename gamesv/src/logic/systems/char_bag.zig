@@ -58,7 +58,7 @@ pub fn syncCharBag(
         var char_info: pb.CHAR_INFO = .{
             .objid = index.objectId(),
             .templateid = template_id,
-            .char_type = .DEFAULT_TYPE,
+            .char_type = .DefaultType,
             .level = chars.items(.level)[i],
             .exp = chars.items(.exp)[i],
             .is_dead = chars.items(.is_dead)[i],

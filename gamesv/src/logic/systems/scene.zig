@@ -132,8 +132,8 @@ pub fn syncSelfScene(
     assets: *const Assets,
 ) !void {
     const reason: pb.SELF_INFO_REASON_TYPE = switch (rx.payload.reason) {
-        .entrance => .SLR_ENTER_SCENE,
-        .team_modified => .SLR_CHANGE_TEAM,
+        .entrance => .SlrEnterScene,
+        .team_modified => .SlrChangeTeam,
     };
 
     const team_index = char_bag.data.meta.curr_team_index;
@@ -143,7 +143,7 @@ pub fn syncSelfScene(
         .scene_num_id = scene.data.current.level_id,
         .self_info_reason = @backingInt(reason),
         .team_info = .{
-            .team_type = .MAIN,
+            .team_type = .Main,
             .team_index = @intCast(team_index),
             .cur_leader_id = leader_index.objectId(),
             .team_change_token = 0,
@@ -296,12 +296,12 @@ fn packCharacterSkills(
         list.appendAssumeCapacity(.{
             .skill_id = .{
                 .id_impl = .{ .str_id = name },
-                .type = .SKILL,
+                .type = .Skill,
             },
             .blackboard = .{},
             .inst_id = (100 + i),
             .level = 1,
-            .source = .DEFAULT,
+            .source = .Default,
             .potential_lv = 1,
             .is_enable = true,
         });
@@ -311,12 +311,12 @@ fn packCharacterSkills(
         list.appendAssumeCapacity(.{
             .skill_id = .{
                 .id_impl = .{ .str_id = config.skillId },
-                .type = .SKILL,
+                .type = .Skill,
             },
             .blackboard = .{},
             .inst_id = (100 + i),
             .level = 1,
-            .source = .DEFAULT,
+            .source = .Default,
             .potential_lv = 1,
             .is_enable = true,
         });
