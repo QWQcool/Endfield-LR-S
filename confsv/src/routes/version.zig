@@ -1,5 +1,6 @@
 const std = @import("std");
 const routes = @import("../routes.zig");
+const http = @import("../http.zig");
 
 const Io = std.Io;
 const Allocator = std.mem.Allocator;
@@ -9,10 +10,7 @@ pub fn getOnlineAppVersion(io: Io, gpa: Allocator, request: *Request) routes.Err
     _ = io;
     _ = gpa;
 
-    var response_buffer: [1024]u8 = undefined;
-    var body = try request.respondStreaming(&response_buffer, .{});
-
-    const response: OnlineAppVersionResponse = .{
+    try http.sendResponse(request, OnlineAppVersionResponse{
         .action = 0,
         .version = "1.6.3",
         .request_version = "1.6.3",
@@ -25,25 +23,19 @@ pub fn getOnlineAppVersion(io: Io, gpa: Allocator, request: *Request) routes.Err
             .package_size = "0",
             .file_id = "0",
             .sub_channel = "6",
-            .game_files_md5 = "2b9b35dc7e5e4d1146c7a6506eef8dc1"
+            .game_files_md5 = "2b9b35dc7e5e4d1146c7a6506eef8dc1",
         },
         .patch = null,
         .state = 0,
         .launcher_action = 0,
-    };
-
-    try body.writer.print("{f}", .{std.json.fmt(response, .{})});
-    try body.end();
+    }, .{});
 }
 
 pub fn getLatestResources(io: Io, gpa: Allocator, request: *Request) routes.Error!void {
     _ = io;
     _ = gpa;
 
-    var response_buffer: [1024]u8 = undefined;
-    var body = try request.respondStreaming(&response_buffer, .{});
-
-    const response: ResVersionData = .{
+    try http.sendResponse(request, ResVersionData{
         .resources = &.{
             .{
                 .name = "main",
@@ -60,10 +52,7 @@ pub fn getLatestResources(io: Io, gpa: Allocator, request: *Request) routes.Erro
         .res_version = "initial_11010254-4_main_11010254-4",
         .patch_index_path = "",
         .domain = "https://beyond.hg-cdn.com",
-    };
-
-    try body.writer.print("{f}", .{std.json.fmt(response, .{})});
-    try body.end();
+    }, .{});
 }
 
 const OnlineAppVersionResponse = struct {

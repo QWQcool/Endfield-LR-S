@@ -98,3 +98,46 @@ fn receiveRequest(io: Io, options: IoOptions, server: *Server) !Server.Request {
         },
     };
 }
+
+pub fn getQueryParam(arena: std.mem.Allocator, target: []const u8, name: []const u8) ?[]const u8 {
+    const q = std.mem.findScalar(u8, target, '?') orelse return null;
+    var rest = target[q + 1 ..];
+    if (std.mem.findScalar(u8, rest, '#')) |h| rest = rest[0..h];
+
+    var params = std.mem.splitScalar(u8, rest, '&');
+    while (params.next()) |param| {
+        const eq = std.mem.findScalar(u8, param, '=');
+        const key = if (eq) |e| param[0..e] else param;
+        if (!std.mem.eql(u8, key, name)) continue;
+
+        const val = if (eq) |e| param[e + 1 ..] else "";
+        const comp: std.Uri.Component = .{ .percent_encoded = val };
+        return comp.toRawMaybeAlloc(arena) catch @panic("OOM");
+    }
+    return null;
+}
+
+const ResponseOptions = struct {
+    format: enum { json, base64 } = .json,
+};
+
+pub fn sendResponse(request: *Server.Request, response: anytype, comptime options: ResponseOptions) !void {
+    var response_buffer: [1024]u8 = undefined;
+    var body = try request.respondStreaming(&response_buffer, .{
+        .respond_options = .{
+            .keep_alive = false,
+            .extra_headers = &.{
+                .{ .name = "content-type", .value = switch (options.format) {
+                    .json => "application/json",
+                    .base64 => "text/plain",
+                } },
+            },
+        },
+    });
+
+    switch (options.format) {
+        .json => try body.writer.print("{f}", .{std.json.fmt(response, .{ .emit_null_optional_fields = false })}),
+        .base64 => try body.writer.print("{b64}", .{response}),
+    }
+    try body.end();
+}
