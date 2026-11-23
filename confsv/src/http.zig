@@ -65,6 +65,8 @@ pub fn processClient(
         },
         error.MethodNotAllowed => request.respond("Method Not Allowed", .{ .status = .method_not_allowed }) catch
             return,
+        error.BadRequest => request.respond("Bad Request", .{ .status = .bad_request }) catch
+            return,
         else => |e| log.err(
             "failed to process request from '{f}': {t}",
             .{ stream.socket.address, e },

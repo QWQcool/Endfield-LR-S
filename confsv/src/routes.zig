@@ -29,7 +29,7 @@ const Route = blk: {
 };
 
 pub const ProcessError = error{ RouteNotFound, MethodNotAllowed } || Error;
-pub const Error = Io.Cancelable || Request.ExpectContinueError || Allocator.Error;
+pub const Error = Io.Cancelable || Request.ExpectContinueError || Allocator.Error || error{BadRequest};
 
 pub fn process(
     io: Io,
