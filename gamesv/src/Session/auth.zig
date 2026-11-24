@@ -1,6 +1,8 @@
 const std = @import("std");
 const pb = @import("proto").pb;
-const mem = @import("common").mem;
+const common = @import("common");
+const mem = common.mem;
+const fmt = common.fmt;
 const Session = @import("../Session.zig");
 const PlayerId = @import("../logic.zig").World.PlayerId;
 
@@ -30,7 +32,7 @@ pub const Result = struct {
 };
 
 pub fn processLoginRequest(io: Io, session: *Session, request: *const pb.CS_LOGIN) Error!Result {
-    log.info("login request received: {any}", .{request});
+    log.info("login request received: {f}", .{fmt.zon(request)});
 
     const result = Result.fromUidSlice(request.uid) catch |err| {
         log.err("invalid UID received: {t}", .{err});
