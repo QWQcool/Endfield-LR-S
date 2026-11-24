@@ -21,7 +21,7 @@ num_to_str_dicts: IndexDictionaries.NumToStr,
 common_skill_config: configs.CommonSkillConfig,
 level_config_table: StringHashMap(configs.LevelConfig),
 level_config_table_by_num_id: HashMap(i32, *const configs.LevelConfig),
-// Map mark groups as they're stored in LevelMapMark.json
+// Map mark groups as they're stored in MapMarkDataTable.json
 level_map_mark_groups: StringHashMap([]const configs.ClientSingleMapMarkData),
 // instId-to-data mapping
 map_mark_table: StringHashMap(*const configs.ClientSingleMapMarkData),
@@ -89,7 +89,7 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         std.json.ArrayHashMap([]const configs.ClientSingleMapMarkData),
         io,
         arena.allocator(),
-        "LevelMapMark.json",
+        "MapMarkDataTable.json",
     )).map;
 
     const map_mark_table = try buildMapMarkTable(&level_map_mark_groups, arena.allocator());
