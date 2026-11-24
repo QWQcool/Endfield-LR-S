@@ -98,7 +98,7 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         configs.TeleportValidationDataTable,
         io,
         arena.allocator(),
-        "MapTeleportValidationDataTable.json",
+        "TeleportValidationDataTable.json",
     );
 
     const world_entity_registry = try configs.loadJsonConfig(
