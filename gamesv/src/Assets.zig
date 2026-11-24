@@ -27,6 +27,7 @@ level_map_mark_groups: StringHashMap([]const configs.ClientSingleMapMarkData),
 map_mark_table: StringHashMap(*const configs.ClientSingleMapMarkData),
 teleport_validation_table: configs.TeleportValidationDataTable,
 world_entity_registry: configs.WorldEntityRegistry,
+activity_const: configs.ActivityConst,
 
 pub const IdGroup = enum {
     char_id,
@@ -107,6 +108,14 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         "WorldEntityRegistry.json",
     );
 
+    var activity_const = try configs.loadJsonConfig(
+        configs.ActivityConst,
+        io,
+        arena.allocator(),
+        "ActivityConst.json",
+    );
+    try activity_const.loadSyncAllMission(arena.allocator());
+
     return .{
         .arena = arena,
         .owned_tables = owned_tables,
@@ -120,6 +129,7 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         .map_mark_table = map_mark_table,
         .teleport_validation_table = teleport_validation_table,
         .world_entity_registry = world_entity_registry,
+        .activity_const = activity_const,
     };
 }
 

@@ -38,7 +38,6 @@ pub fn loginSyncStub(
         .bp_track_mgr = .init,
         .bp_task_mgr = .init,
     });
-    try session.send(pb.SC_SYNC_ALL_MISSION.init);
     try session.send(pb.SC_SPACESHIP_SYNC{
         .assist_data = .init,
         .expedition_data = .init,
