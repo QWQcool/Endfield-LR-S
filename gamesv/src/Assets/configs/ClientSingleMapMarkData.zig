@@ -11,6 +11,7 @@ pub const MapMarkBasicData = struct {
         y: f32,
         z: f32,
     },
+    mistMap: u32,
 };
 
 pub const MapMarkDetailedData = struct {
