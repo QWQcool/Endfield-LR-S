@@ -63,13 +63,11 @@ pub fn process(
     var receive_timeout = first_request_timeout;
 
     while (receiveNetRequest(io, &reader.interface, receive_timeout, options)) |request| {
-        session.client_seq_id = request.head.up_seqid;
         log.debug("received header: {any}", .{request.head});
         log.debug("received body: {X}", .{request.body});
 
         if (world) |*w| {
-            logic.messaging.process(gpa, w, &request) catch |err| switch (err) {
-                error.MissingHandler => log.warn("no handler for {t}", .{request.msgId()}),
+            logic.messaging.process(gpa, w, &request, &session) catch |err| switch (err) {
                 error.DecodeFailed => {
                     log.err(
                         "received malformed message of type '{t}' from '{f}', disconnecting",
@@ -163,7 +161,7 @@ pub fn send(session: *Session, message: anytype) SendError!void {
     const head: pb.CSHead = .{
         .msgid = @backingInt(proto.messageId(@TypeOf(message))),
         .up_seqid = session.client_seq_id, // Why? No idea. But FlushSync kills itself if it's not like that
-        .down_seqid = 0,
+        .down_seqid = session.server_seq_id,
         .total_pack_count = 0,
         .checksum = hashed.hasher.final(),
     };

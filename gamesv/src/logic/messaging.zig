@@ -62,9 +62,45 @@ pub fn process(
     gpa: Allocator,
     world: *logic.World,
     request: *const network.Request,
+    session: *Session,
 ) !void {
+    if (request.msgId() == .CsMergeMsg) {
+        var arena_state: std.heap.ArenaAllocator = .init(gpa);
+        defer arena_state.deinit();
+        const arena = arena_state.allocator();
+
+        var body_reader: Io.Reader = .fixed(request.body);
+        const merge = proto.decodeMessage(
+            &body_reader,
+            arena,
+            proto.pb.CS_MERGE_MSG,
+        ) catch return error.DecodeFailed;
+        var reader = std.Io.Reader.fixed(merge.msg);
+
+        while (true) {
+            const sub_request = network.Request.read(&reader) catch |err| switch (err) {
+                error.EndOfStream => return,
+                else => return error.DecodeFailed,
+            };
+
+            try processOne(gpa, world, &sub_request, session);
+        }
+    } else {
+        try processOne(gpa, world, request, session);
+    }
+}
+
+pub fn processOne(
+    gpa: Allocator,
+    world: *logic.World,
+    request: *const network.Request,
+    session: *Session,
+) !void {
+    session.client_seq_id = request.head.up_seqid;
+
     const recv_msg_id = std.enums.fromInt(MsgID, request.head.msgid) orelse {
-        return error.MissingHandler;
+        log.warn("no handler for {t}", .{request.msgId()});
+        return;
     };
 
     switch (recv_msg_id) {
