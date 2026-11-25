@@ -20922,11 +20922,11 @@
                 "displayItemId": "item_originium_ore",
                 "lowPurityLevel": [
                     1,
-                    4
+                    3
                 ],
                 "highPurityLevel": [
-                    999,
-                    999
+                    31,
+                    31
                 ],
                 "coreLogicId": [
                     10100010258,
@@ -21030,11 +21030,11 @@
                     1,
                     1,
                     2,
-                    4
+                    1
                 ],
                 "highPurityLevel": [
-                    999,
-                    999,
+                    31,
+                    31,
                     4,
                     4,
                     999
@@ -21237,11 +21237,11 @@
                 "displayItemId": "item_originium_ore",
                 "lowPurityLevel": [
                     1,
-                    4
+                    3
                 ],
                 "highPurityLevel": [
-                    999,
-                    999
+                    31,
+                    31
                 ],
                 "coreLogicId": [
                     10100010076,
@@ -38865,7 +38865,7 @@
         },
         {
             "basicData": {
-                "templateId": "mark_dg_bossrush",
+                "templateId": "mark_dg_mini_bossrush",
                 "defaultVisible": false,
                 "markInstId": "23100010681",
                 "pos": {
@@ -38873,7 +38873,7 @@
                     "y": 222.35769653320312,
                     "z": 1292.9100341796875
                 },
-                "serverMarkIndex": 3344,
+                "serverMarkIndex": 4729,
                 "mistMap": 366,
                 "tierMap": 378,
                 "tierIndex": 0,
@@ -41289,10 +41289,10 @@
                     1
                 ],
                 "highPurityLevel": [
-                    999,
-                    999,
-                    999,
-                    999,
+                    31,
+                    31,
+                    31,
+                    31,
                     1
                 ],
                 "coreLogicId": [
@@ -48278,8 +48278,8 @@
                 },
                 "serverMarkIndex": 1910,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": {
@@ -48309,8 +48309,8 @@
                 },
                 "serverMarkIndex": 1912,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": {
@@ -48458,8 +48458,8 @@
                 },
                 "serverMarkIndex": 1887,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -48516,8 +48516,8 @@
                 },
                 "serverMarkIndex": 2957,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -48603,8 +48603,8 @@
                 },
                 "serverMarkIndex": 2959,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -48690,8 +48690,8 @@
                 },
                 "serverMarkIndex": 1913,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -48867,8 +48867,8 @@
                 },
                 "serverMarkIndex": 1925,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -49041,8 +49041,8 @@
                 },
                 "serverMarkIndex": 1916,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -49070,8 +49070,8 @@
                 },
                 "serverMarkIndex": 2972,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -49308,8 +49308,8 @@
                 },
                 "serverMarkIndex": 3004,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": {
@@ -49517,8 +49517,8 @@
                 },
                 "serverMarkIndex": 1917,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -49636,8 +49636,8 @@
                 },
                 "serverMarkIndex": 1924,
                 "mistMap": 310,
-                "tierMap": 328,
-                "tierIndex": -1,
+                "tierMap": 0,
+                "tierIndex": 0,
                 "jumpToCampFireGlobalId": 0
             },
             "detailedData": null,
@@ -70469,7 +70469,7 @@
                 "markInstId": "37900000296",
                 "pos": {
                     "x": 1145.280029296875,
-                    "y": 431.891357421875,
+                    "y": 431.6099853515625,
                     "z": 998.9000244140625
                 },
                 "serverMarkIndex": 3781,
@@ -75320,9 +75320,9 @@
                 "defaultVisible": false,
                 "markInstId": "37900090416",
                 "pos": {
-                    "x": 1014.3175659179688,
-                    "y": 327.9474182128906,
-                    "z": 1470.59912109375
+                    "x": 1014.7620239257812,
+                    "y": 330.6264953613281,
+                    "z": 1469.14404296875
                 },
                 "serverMarkIndex": 4047,
                 "mistMap": 465,
@@ -76494,6 +76494,3214 @@
                 "distToPosThreshold": 0,
                 "dynamicVisibility": false,
                 "entityId": 37900250022
+            }
+        }
+    ],
+    "42200020000": [
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200020006",
+                "pos": {
+                    "x": -1522.916259765625,
+                    "y": 173.131591796875,
+                    "z": -1880.6566162109375
+                },
+                "serverMarkIndex": 4566,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200020006,
+                "teleportValidationId": "TpForMap_ent_42200020006"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200020006
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200021014",
+                "pos": {
+                    "x": -1622.004638671875,
+                    "y": 205.2804718017578,
+                    "z": -1839.2900390625
+                },
+                "serverMarkIndex": 4567,
+                "mistMap": 498,
+                "tierMap": 526,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200021014,
+                "teleportValidationId": "TpForMap_ent_42200021014"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200021014
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200021156",
+                "pos": {
+                    "x": -1776.3499755859375,
+                    "y": 405.1025390625,
+                    "z": -1896.43994140625
+                },
+                "serverMarkIndex": 4568,
+                "mistMap": 502,
+                "tierMap": 522,
+                "tierIndex": 5,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200021156,
+                "teleportValidationId": "TpForMap_ent_42200021156"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200021156
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200020060",
+                "pos": {
+                    "x": -1856.469970703125,
+                    "y": 334.4329528808594,
+                    "z": -1800.7906494140625
+                },
+                "serverMarkIndex": 4569,
+                "mistMap": 499,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200020060,
+                "teleportValidationId": "TpForMap_ent_42200020060"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200020060
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200020063",
+                "pos": {
+                    "x": -1890.1400146484375,
+                    "y": 356.4800109863281,
+                    "z": -1939.7099609375
+                },
+                "serverMarkIndex": 4570,
+                "mistMap": 482,
+                "tierMap": 519,
+                "tierIndex": 5,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200020063,
+                "teleportValidationId": "TpForMap_ent_42200020063"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200020063
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200020059",
+                "pos": {
+                    "x": -1724.2900390625,
+                    "y": 230.5,
+                    "z": -1975.5899658203125
+                },
+                "serverMarkIndex": 4571,
+                "mistMap": 500,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200020059,
+                "teleportValidationId": "TpForMap_ent_42200020059"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200020059
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_sp_campfire",
+                "defaultVisible": true,
+                "markInstId": "42200020002",
+                "pos": {
+                    "x": -1652.4840087890625,
+                    "y": 287.1119079589844,
+                    "z": -1587.56005859375
+                },
+                "serverMarkIndex": 4572,
+                "mistMap": 507,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "logicIdGlobal": 42200020002,
+                "teleportValidationId": "TpForMap_ent_42200020002"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "intLogicIdGlobal": 42200020002
+            }
+        }
+    ],
+    "42200030000": [
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031026",
+                "pos": {
+                    "x": -1732.6292724609375,
+                    "y": 189.8280029296875,
+                    "z": -1929.699951171875
+                },
+                "serverMarkIndex": 4573,
+                "mistMap": 500,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031026
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031160",
+                "pos": {
+                    "x": -1560.93603515625,
+                    "y": 172.71099853515625,
+                    "z": -1863.1629638671875
+                },
+                "serverMarkIndex": 4574,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031160
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031032",
+                "pos": {
+                    "x": -1721.5899658203125,
+                    "y": 300.02099609375,
+                    "z": -1853.1300048828125
+                },
+                "serverMarkIndex": 4575,
+                "mistMap": 498,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031032
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031024",
+                "pos": {
+                    "x": -1636.9420166015625,
+                    "y": 249.03936767578125,
+                    "z": -1816.0450439453125
+                },
+                "serverMarkIndex": 4576,
+                "mistMap": 498,
+                "tierMap": 515,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031024
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200030015",
+                "pos": {
+                    "x": -1837.4739990234375,
+                    "y": 328.1700134277344,
+                    "z": -1986.89697265625
+                },
+                "serverMarkIndex": 4577,
+                "mistMap": 482,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200030015
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200030010",
+                "pos": {
+                    "x": -1604.469970703125,
+                    "y": 194.41000366210938,
+                    "z": -1948.949951171875
+                },
+                "serverMarkIndex": 4578,
+                "mistMap": 500,
+                "tierMap": 525,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200030010
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031000",
+                "pos": {
+                    "x": -1814.7010498046875,
+                    "y": 289.1199951171875,
+                    "z": -1799.2869873046875
+                },
+                "serverMarkIndex": 4579,
+                "mistMap": 0,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031000
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031016",
+                "pos": {
+                    "x": -1675.801513671875,
+                    "y": 295.57000732421875,
+                    "z": -1830.143798828125
+                },
+                "serverMarkIndex": 4580,
+                "mistMap": 498,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031016
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031124",
+                "pos": {
+                    "x": -1962.9981689453125,
+                    "y": 308.92999267578125,
+                    "z": -1843.6832275390625
+                },
+                "serverMarkIndex": 4581,
+                "mistMap": 503,
+                "tierMap": 516,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031124
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031009",
+                "pos": {
+                    "x": -1639.021728515625,
+                    "y": 185.63438415527344,
+                    "z": -1871.0203857421875
+                },
+                "serverMarkIndex": 4582,
+                "mistMap": 502,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031009
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031103",
+                "pos": {
+                    "x": -1863.835205078125,
+                    "y": 295.9098815917969,
+                    "z": -1843.562255859375
+                },
+                "serverMarkIndex": 4583,
+                "mistMap": 499,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031103
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200030026",
+                "pos": {
+                    "x": -1886.0699462890625,
+                    "y": 357.0799865722656,
+                    "z": -1702.6199951171875
+                },
+                "serverMarkIndex": 4584,
+                "mistMap": 0,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200030026
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031001",
+                "pos": {
+                    "x": -1708.739990234375,
+                    "y": 189.14100646972656,
+                    "z": -1952.8330078125
+                },
+                "serverMarkIndex": 4585,
+                "mistMap": 500,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031001
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200031153",
+                "pos": {
+                    "x": -1820.9029541015625,
+                    "y": 340.5,
+                    "z": -1941.1234130859375
+                },
+                "serverMarkIndex": 4586,
+                "mistMap": 482,
+                "tierMap": 520,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031153
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200031161",
+                "pos": {
+                    "x": -1752.649169921875,
+                    "y": 307.25,
+                    "z": -1914.6787109375
+                },
+                "serverMarkIndex": 4587,
+                "mistMap": 0,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031161
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031087",
+                "pos": {
+                    "x": -1624.3699951171875,
+                    "y": 179.75100708007812,
+                    "z": -1967.949951171875
+                },
+                "serverMarkIndex": 4588,
+                "mistMap": 500,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031087
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200031029",
+                "pos": {
+                    "x": -1704.22998046875,
+                    "y": 208.2899932861328,
+                    "z": -1861.75
+                },
+                "serverMarkIndex": 4589,
+                "mistMap": 502,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031029
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200031158",
+                "pos": {
+                    "x": -1509.989990234375,
+                    "y": 252.1669921875,
+                    "z": -1856.6180419921875
+                },
+                "serverMarkIndex": 4590,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031158
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200031157",
+                "pos": {
+                    "x": -1603.8839111328125,
+                    "y": 300.2306823730469,
+                    "z": -1605.8922119140625
+                },
+                "serverMarkIndex": 4591,
+                "mistMap": 507,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031157
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200031151",
+                "pos": {
+                    "x": -1718.050537109375,
+                    "y": 179.75100708007812,
+                    "z": -1937.57666015625
+                },
+                "serverMarkIndex": 4592,
+                "mistMap": 500,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031151
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031105",
+                "pos": {
+                    "x": -1653.8199462890625,
+                    "y": 287.2010498046875,
+                    "z": -1696.302001953125
+                },
+                "serverMarkIndex": 4593,
+                "mistMap": 0,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031105
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031095",
+                "pos": {
+                    "x": -1486.5799560546875,
+                    "y": 173.131591796875,
+                    "z": -1869.219970703125
+                },
+                "serverMarkIndex": 4594,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031095
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200030016",
+                "pos": {
+                    "x": -1881.9429931640625,
+                    "y": 332.989990234375,
+                    "z": -1951.3499755859375
+                },
+                "serverMarkIndex": 4595,
+                "mistMap": 482,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200030016
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200030025",
+                "pos": {
+                    "x": -1862.1820068359375,
+                    "y": 292.6976623535156,
+                    "z": -1788.1800537109375
+                },
+                "serverMarkIndex": 4596,
+                "mistMap": 499,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200030025
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031007",
+                "pos": {
+                    "x": -1729.6451416015625,
+                    "y": 244.0498046875,
+                    "z": -1915.18603515625
+                },
+                "serverMarkIndex": 4597,
+                "mistMap": 0,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031007
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031019",
+                "pos": {
+                    "x": -1844.81005859375,
+                    "y": 335.6000061035156,
+                    "z": -1960.9100341796875
+                },
+                "serverMarkIndex": 4598,
+                "mistMap": 482,
+                "tierMap": 520,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031019
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031172",
+                "pos": {
+                    "x": -1700.134765625,
+                    "y": 203.0109405517578,
+                    "z": -1974.27001953125
+                },
+                "serverMarkIndex": 4599,
+                "mistMap": 500,
+                "tierMap": 525,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031172
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200031165",
+                "pos": {
+                    "x": -1569.8800048828125,
+                    "y": 275.9700012207031,
+                    "z": -1626.8499755859375
+                },
+                "serverMarkIndex": 4600,
+                "mistMap": 507,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031165
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031023",
+                "pos": {
+                    "x": -1815.02001953125,
+                    "y": 289.1199951171875,
+                    "z": -1794.6099853515625
+                },
+                "serverMarkIndex": 4601,
+                "mistMap": 0,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031023
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200031162",
+                "pos": {
+                    "x": -1523.8740234375,
+                    "y": 245.92999267578125,
+                    "z": -1854.949951171875
+                },
+                "serverMarkIndex": 4602,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031162
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200031005",
+                "pos": {
+                    "x": -1516.949951171875,
+                    "y": 248.72000122070312,
+                    "z": -1915.47998046875
+                },
+                "serverMarkIndex": 4603,
+                "mistMap": 505,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200031005
+            }
+        }
+    ],
+    "42200040000": [
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041062",
+                "pos": {
+                    "x": -1836.878662109375,
+                    "y": 341.1841125488281,
+                    "z": -1920.4774169921875
+                },
+                "serverMarkIndex": 4604,
+                "mistMap": 502,
+                "tierMap": 520,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041062
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041005",
+                "pos": {
+                    "x": -1599.126953125,
+                    "y": 194.42041015625,
+                    "z": -1959.6240234375
+                },
+                "serverMarkIndex": 4606,
+                "mistMap": 500,
+                "tierMap": 525,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041005
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041048",
+                "pos": {
+                    "x": -1872.227294921875,
+                    "y": 341.64996337890625,
+                    "z": -1939.5849609375
+                },
+                "serverMarkIndex": 4607,
+                "mistMap": 482,
+                "tierMap": 520,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041048
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041059",
+                "pos": {
+                    "x": -1816.92138671875,
+                    "y": 328.1719970703125,
+                    "z": -1987.068115234375
+                },
+                "serverMarkIndex": 4608,
+                "mistMap": 482,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041059
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041115",
+                "pos": {
+                    "x": -1587.97998046875,
+                    "y": 194.99899291992188,
+                    "z": -1926.06005859375
+                },
+                "serverMarkIndex": 4609,
+                "mistMap": 500,
+                "tierMap": 525,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041115
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041141",
+                "pos": {
+                    "x": -1832.298583984375,
+                    "y": 326.6499938964844,
+                    "z": -1792.0799560546875
+                },
+                "serverMarkIndex": 4610,
+                "mistMap": 499,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041141
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041027",
+                "pos": {
+                    "x": -1619.4200439453125,
+                    "y": 255.73001098632812,
+                    "z": -1698.3800048828125
+                },
+                "serverMarkIndex": 4611,
+                "mistMap": 506,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041027
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041108",
+                "pos": {
+                    "x": -1974.660888671875,
+                    "y": 197.53042602539062,
+                    "z": -1884.978271484375
+                },
+                "serverMarkIndex": 4612,
+                "mistMap": 503,
+                "tierMap": 510,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041108
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041269",
+                "pos": {
+                    "x": -1804.8349609375,
+                    "y": 306.5772705078125,
+                    "z": -1800.343017578125
+                },
+                "serverMarkIndex": 4613,
+                "mistMap": 0,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041269
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041049",
+                "pos": {
+                    "x": -1657.3399658203125,
+                    "y": 233.47999572753906,
+                    "z": -1923.8900146484375
+                },
+                "serverMarkIndex": 4614,
+                "mistMap": 0,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041049
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041019",
+                "pos": {
+                    "x": -1869.5980224609375,
+                    "y": 328.1990051269531,
+                    "z": -1984.510986328125
+                },
+                "serverMarkIndex": 4615,
+                "mistMap": 482,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041019
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041039",
+                "pos": {
+                    "x": -1741.6474609375,
+                    "y": 200.29934692382812,
+                    "z": -1907.23681640625
+                },
+                "serverMarkIndex": 4616,
+                "mistMap": 0,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041039
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041168",
+                "pos": {
+                    "x": -1647.89794921875,
+                    "y": 187.23599243164062,
+                    "z": -1793.0699462890625
+                },
+                "serverMarkIndex": 4617,
+                "mistMap": 0,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041168
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041003",
+                "pos": {
+                    "x": -1766.3499755859375,
+                    "y": 338.8599853515625,
+                    "z": -1891.969970703125
+                },
+                "serverMarkIndex": 4618,
+                "mistMap": 502,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041003
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041198",
+                "pos": {
+                    "x": -1864.7080078125,
+                    "y": 328.2309875488281,
+                    "z": -1932.80517578125
+                },
+                "serverMarkIndex": 4620,
+                "mistMap": 482,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041198
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041292",
+                "pos": {
+                    "x": -1636.8699951171875,
+                    "y": 255.55398559570312,
+                    "z": -1812.0699462890625
+                },
+                "serverMarkIndex": 4621,
+                "mistMap": 498,
+                "tierMap": 515,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041292
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041058",
+                "pos": {
+                    "x": -1586.6182861328125,
+                    "y": 176.822998046875,
+                    "z": -1852.0279541015625
+                },
+                "serverMarkIndex": 4622,
+                "mistMap": 502,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041058
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041050",
+                "pos": {
+                    "x": -1817.68994140625,
+                    "y": 303.5899963378906,
+                    "z": -1818.0699462890625
+                },
+                "serverMarkIndex": 4623,
+                "mistMap": 499,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041050
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041280",
+                "pos": {
+                    "x": -1616.6600341796875,
+                    "y": 296.92999267578125,
+                    "z": -1805.1199951171875
+                },
+                "serverMarkIndex": 4624,
+                "mistMap": 0,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041280
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041207",
+                "pos": {
+                    "x": -1846.5799560546875,
+                    "y": 327.0899963378906,
+                    "z": -1870.6600341796875
+                },
+                "serverMarkIndex": 4625,
+                "mistMap": 0,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041207
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041067",
+                "pos": {
+                    "x": -1549.4129638671875,
+                    "y": 280.8689880371094,
+                    "z": -1609.95703125
+                },
+                "serverMarkIndex": 4626,
+                "mistMap": 0,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041067
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041274",
+                "pos": {
+                    "x": -1778.2950439453125,
+                    "y": 191.76365661621094,
+                    "z": -1893.9822998046875
+                },
+                "serverMarkIndex": 4627,
+                "mistMap": 502,
+                "tierMap": 526,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041274
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041088",
+                "pos": {
+                    "x": -1760.8199462890625,
+                    "y": 282.8999938964844,
+                    "z": -1820.6600341796875
+                },
+                "serverMarkIndex": 4628,
+                "mistMap": 0,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041088
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041055",
+                "pos": {
+                    "x": -1846.4339599609375,
+                    "y": 344.8485107421875,
+                    "z": -1741.0870361328125
+                },
+                "serverMarkIndex": 4629,
+                "mistMap": 497,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041055
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041287",
+                "pos": {
+                    "x": -1606.7578125,
+                    "y": 220.1141357421875,
+                    "z": -1845.31640625
+                },
+                "serverMarkIndex": 4630,
+                "mistMap": 498,
+                "tierMap": 526,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041287
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041107",
+                "pos": {
+                    "x": -1936.93798828125,
+                    "y": 213.5511932373047,
+                    "z": -1910.029052734375
+                },
+                "serverMarkIndex": 4631,
+                "mistMap": 503,
+                "tierMap": 517,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041107
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041255",
+                "pos": {
+                    "x": -1923.668701171875,
+                    "y": 370.4032897949219,
+                    "z": -1965.7449951171875
+                },
+                "serverMarkIndex": 4632,
+                "mistMap": 503,
+                "tierMap": 519,
+                "tierIndex": 5,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041255
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041226",
+                "pos": {
+                    "x": -1821.89697265625,
+                    "y": 340.5039978027344,
+                    "z": -1937.1739501953125
+                },
+                "serverMarkIndex": 4633,
+                "mistMap": 502,
+                "tierMap": 520,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041226
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041267",
+                "pos": {
+                    "x": -1820.7900390625,
+                    "y": 244.66799926757812,
+                    "z": -1868.4530029296875
+                },
+                "serverMarkIndex": 4605,
+                "mistMap": 502,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041267
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041041",
+                "pos": {
+                    "x": -1896.5770263671875,
+                    "y": 327.6480407714844,
+                    "z": -1913.989013671875
+                },
+                "serverMarkIndex": 4634,
+                "mistMap": 482,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041041
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041060",
+                "pos": {
+                    "x": -1862.0660400390625,
+                    "y": 326.6575012207031,
+                    "z": -1830.553955078125
+                },
+                "serverMarkIndex": 4635,
+                "mistMap": 499,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041060
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200041318",
+                "pos": {
+                    "x": -1555.9599609375,
+                    "y": 284.6676025390625,
+                    "z": -1611.81005859375
+                },
+                "serverMarkIndex": 4636,
+                "mistMap": 0,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041318
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041035",
+                "pos": {
+                    "x": -1833.1156005859375,
+                    "y": 288.9809875488281,
+                    "z": -1874.96826171875
+                },
+                "serverMarkIndex": 4637,
+                "mistMap": 0,
+                "tierMap": 524,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041035
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041181",
+                "pos": {
+                    "x": -1918.47998046875,
+                    "y": 370.4032897949219,
+                    "z": -1965.7430419921875
+                },
+                "serverMarkIndex": 4638,
+                "mistMap": 503,
+                "tierMap": 519,
+                "tierIndex": 5,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041181
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041203",
+                "pos": {
+                    "x": -1879.6629638671875,
+                    "y": 340.5102844238281,
+                    "z": -1969.260986328125
+                },
+                "serverMarkIndex": 4639,
+                "mistMap": 482,
+                "tierMap": 520,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041203
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041174",
+                "pos": {
+                    "x": -1861.4420166015625,
+                    "y": 372.46282958984375,
+                    "z": -1727.406005859375
+                },
+                "serverMarkIndex": 4640,
+                "mistMap": 497,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041174
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200041106",
+                "pos": {
+                    "x": -1990.404052734375,
+                    "y": 187.67999267578125,
+                    "z": -1838.760009765625
+                },
+                "serverMarkIndex": 4641,
+                "mistMap": 503,
+                "tierMap": 510,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041106
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041278",
+                "pos": {
+                    "x": -1700.9339599609375,
+                    "y": 237.33212280273438,
+                    "z": -1963.77294921875
+                },
+                "serverMarkIndex": 4642,
+                "mistMap": 500,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041278
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200041156",
+                "pos": {
+                    "x": -1699.1510009765625,
+                    "y": 216.48435974121094,
+                    "z": -1910.3582763671875
+                },
+                "serverMarkIndex": 4643,
+                "mistMap": 0,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200041156
+            }
+        }
+    ],
+    "42200070000": [
+        {
+            "basicData": {
+                "templateId": "mark_dg_blackbox",
+                "defaultVisible": false,
+                "markInstId": "42200071086",
+                "pos": {
+                    "x": -1835.802734375,
+                    "y": 363.03533935546875,
+                    "z": -1741.6341552734375
+                },
+                "serverMarkIndex": 4645,
+                "mistMap": 497,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 42200020060
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "logicId": 42200071086
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_dg_blackbox",
+                "defaultVisible": false,
+                "markInstId": "42200071089",
+                "pos": {
+                    "x": -1676.5400390625,
+                    "y": 281.6133117675781,
+                    "z": -1640.1600341796875
+                },
+                "serverMarkIndex": 4646,
+                "mistMap": 507,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "logicId": 42200071089
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_minepoint_team",
+                "defaultVisible": true,
+                "markInstId": "42200071026",
+                "pos": {
+                    "x": -1486.335693359375,
+                    "y": 173.131591796875,
+                    "z": -1906.97216796875
+                },
+                "serverMarkIndex": 4647,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "count": 4,
+                "displayItemId": "item_copper_ore",
+                "lowPurityLevel": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "highPurityLevel": [
+                    1,
+                    999,
+                    999,
+                    999
+                ],
+                "coreLogicId": [
+                    42200071361,
+                    42200071400,
+                    42200071410,
+                    42200071432
+                ]
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "allCoreEntity": [
+                    42200071361,
+                    42200071400,
+                    42200071410,
+                    42200071432
+                ]
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_dg_blackbox",
+                "defaultVisible": false,
+                "markInstId": "42200071018",
+                "pos": {
+                    "x": -1545.5400390625,
+                    "y": 245.9720001220703,
+                    "z": -1852.800048828125
+                },
+                "serverMarkIndex": 4648,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200020006
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "logicId": 42200071018
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_doodad_tundranest",
+                "defaultVisible": true,
+                "markInstId": "42200071014",
+                "pos": {
+                    "x": -1598.932861328125,
+                    "y": 215.90765380859375,
+                    "z": -1941.282958984375
+                },
+                "serverMarkIndex": 4649,
+                "mistMap": 500,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 42200020059
+            },
+            "detailedData": {
+                "displayItemId": "item_plant_crylplant_1_1"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "entityLogicIdGlobal": 42200071050
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_gasmine_point_team",
+                "defaultVisible": true,
+                "markInstId": "42200071005",
+                "pos": {
+                    "x": -1605.47265625,
+                    "y": 306.9677429199219,
+                    "z": -1645.688232421875
+                },
+                "serverMarkIndex": 4650,
+                "mistMap": 507,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200020002
+            },
+            "detailedData": {
+                "count": 6,
+                "displayItemId": "item_gas_xiranite",
+                "lowPurityLevel": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "highPurityLevel": [
+                    1,
+                    999,
+                    999,
+                    999,
+                    999,
+                    999
+                ],
+                "coreLogicId": [
+                    42200071003,
+                    42200071006,
+                    42200071007,
+                    42200071012,
+                    42200071015,
+                    42200071021
+                ]
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "allCoreEntity": [
+                    42200071003,
+                    42200071006,
+                    42200071007,
+                    42200071012,
+                    42200071015,
+                    42200071021
+                ]
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_dg_blackbox",
+                "defaultVisible": false,
+                "markInstId": "42200071083",
+                "pos": {
+                    "x": -1625.2900390625,
+                    "y": 195.2223358154297,
+                    "z": -1909.8990478515625
+                },
+                "serverMarkIndex": 4651,
+                "mistMap": 505,
+                "tierMap": 525,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 42200020059
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "logicId": 42200071083
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_doodad_spcstone",
+                "defaultVisible": true,
+                "markInstId": "42200071016",
+                "pos": {
+                    "x": -1887.8997802734375,
+                    "y": 318.7464599609375,
+                    "z": -1853.5540771484375
+                },
+                "serverMarkIndex": 4959,
+                "mistMap": 499,
+                "tierMap": 523,
+                "tierIndex": 4,
+                "jumpToCampFireGlobalId": 42200020060
+            },
+            "detailedData": {
+                "displayItemId": "item_plant_spcstone_1_1"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "entityLogicIdGlobal": 42200071082
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_gasmine_point_team",
+                "defaultVisible": true,
+                "markInstId": "42200071021",
+                "pos": {
+                    "x": -1483.5821533203125,
+                    "y": 269.18817138671875,
+                    "z": -1685.7091064453125
+                },
+                "serverMarkIndex": 4653,
+                "mistMap": 496,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "count": 4,
+                "displayItemId": "item_gas_inert",
+                "lowPurityLevel": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "highPurityLevel": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "coreLogicId": [
+                    42200071339,
+                    42200071000,
+                    42200071343,
+                    42200071350
+                ]
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "allCoreEntity": [
+                    42200071339,
+                    42200071000,
+                    42200071343,
+                    42200071350
+                ]
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_gasmine_point_team",
+                "defaultVisible": true,
+                "markInstId": "42200071011",
+                "pos": {
+                    "x": -1817.7178955078125,
+                    "y": 258.7059631347656,
+                    "z": -1594.566162109375
+                },
+                "serverMarkIndex": 4654,
+                "mistMap": 501,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200020002
+            },
+            "detailedData": {
+                "count": 4,
+                "displayItemId": "item_gas_xiranite",
+                "lowPurityLevel": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "highPurityLevel": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "coreLogicId": [
+                    42200071035,
+                    42200071099,
+                    42200071315,
+                    42200071316
+                ]
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "allCoreEntity": [
+                    42200071035,
+                    42200071099,
+                    42200071315,
+                    42200071316
+                ]
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_dg_blackbox",
+                "defaultVisible": false,
+                "markInstId": "42200071084",
+                "pos": {
+                    "x": -1651.23095703125,
+                    "y": 208.33499145507812,
+                    "z": -1847.593994140625
+                },
+                "serverMarkIndex": 4655,
+                "mistMap": 498,
+                "tierMap": 526,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 42200021014
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "logicId": 42200071084
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_doodad_tundranest",
+                "defaultVisible": true,
+                "markInstId": "42200071015",
+                "pos": {
+                    "x": -1596.1241455078125,
+                    "y": 219.9847412109375,
+                    "z": -1822.2017822265625
+                },
+                "serverMarkIndex": 4656,
+                "mistMap": 498,
+                "tierMap": 526,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 42200021014
+            },
+            "detailedData": {
+                "displayItemId": "item_plant_crylplant_2_3"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 50,
+                "dynamicVisibility": false,
+                "entityLogicIdGlobal": 42200071061
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_equip_formula_chest",
+                "defaultVisible": false,
+                "markInstId": "42200071017",
+                "pos": {
+                    "x": -1590.9747314453125,
+                    "y": 190.05189514160156,
+                    "z": -1847.92138671875
+                },
+                "serverMarkIndex": 4657,
+                "mistMap": 498,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200021014
+            },
+            "detailedData": {
+                "rewardId": "reward_eco_map02_lv011_int_71017"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "rewardId": "reward_eco_map02_lv011_int_71017",
+                "logicId": 42200071017
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_dg_blackbox",
+                "defaultVisible": false,
+                "markInstId": "42200071085",
+                "pos": {
+                    "x": -1809.2584228515625,
+                    "y": 327.6470031738281,
+                    "z": -1913.093994140625
+                },
+                "serverMarkIndex": 4658,
+                "mistMap": 502,
+                "tierMap": 521,
+                "tierIndex": 3,
+                "jumpToCampFireGlobalId": 42200020063
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "logicId": 42200071085
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_equip_formula_chest",
+                "defaultVisible": false,
+                "markInstId": "42200071016",
+                "pos": {
+                    "x": -1520.5345458984375,
+                    "y": 173.131591796875,
+                    "z": -1914.0694580078125
+                },
+                "serverMarkIndex": 4659,
+                "mistMap": 505,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": {
+                "rewardId": "reward_eco_map02_lv011_int_71016"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "rewardId": "reward_eco_map02_lv011_int_71016",
+                "logicId": 42200071016
+            }
+        }
+    ],
+    "42200150000": [
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200150019",
+                "pos": {
+                    "x": -1722.8006591796875,
+                    "y": 233.25,
+                    "z": -1792.5286865234375
+                },
+                "serverMarkIndex": 4660,
+                "mistMap": 0,
+                "tierMap": 526,
+                "tierIndex": 1,
+                "jumpToCampFireGlobalId": 42200021014
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200150019
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200150027",
+                "pos": {
+                    "x": -1597.0589599609375,
+                    "y": 184.9199981689453,
+                    "z": -1824.2471923828125
+                },
+                "serverMarkIndex": 4661,
+                "mistMap": 498,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200020059
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200150027
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200150015",
+                "pos": {
+                    "x": -1640.9599609375,
+                    "y": 215.90765380859375,
+                    "z": -1946.186279296875
+                },
+                "serverMarkIndex": 4662,
+                "mistMap": 500,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 42200020059
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200150015
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200150007",
+                "pos": {
+                    "x": -1706.8623046875,
+                    "y": 189.17263793945312,
+                    "z": -1928.926513671875
+                },
+                "serverMarkIndex": 4663,
+                "mistMap": 500,
+                "tierMap": 512,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200020059
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200150007
+            }
+        }
+    ],
+    "42200160000": [
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200160000",
+                "pos": {
+                    "x": -1621.666748046875,
+                    "y": 176.42892456054688,
+                    "z": -1878.7252197265625
+                },
+                "serverMarkIndex": 4664,
+                "mistMap": 505,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 42200020006
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200160000
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_p_enemyspawner",
+                "defaultVisible": false,
+                "markInstId": "world_energy_point_group14",
+                "pos": {
+                    "x": -1780.31103515625,
+                    "y": 405.1025390625,
+                    "z": -1840.852783203125
+                },
+                "serverMarkIndex": 4665,
+                "mistMap": 0,
+                "tierMap": 522,
+                "tierIndex": 5,
+                "jumpToCampFireGlobalId": 42200021156
+            },
+            "detailedData": {
+                "systemInstId": "world_energy_point_group14"
+            },
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "systemInsId": "world_energy_point_group14"
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200160004",
+                "pos": {
+                    "x": -1818.6263427734375,
+                    "y": 356.47540283203125,
+                    "z": -1954.6353759765625
+                },
+                "serverMarkIndex": 4666,
+                "mistMap": 482,
+                "tierMap": 519,
+                "tierIndex": 5,
+                "jumpToCampFireGlobalId": 42200020063
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200160004
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200160002",
+                "pos": {
+                    "x": -1660.2459716796875,
+                    "y": 215.96055603027344,
+                    "z": -1978.251953125
+                },
+                "serverMarkIndex": 4667,
+                "mistMap": 500,
+                "tierMap": 513,
+                "tierIndex": 2,
+                "jumpToCampFireGlobalId": 42200021014
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200160002
+            }
+        }
+    ],
+    "42200230000": [
+        {
+            "basicData": {
+                "templateId": "mark_detector_star",
+                "defaultVisible": false,
+                "markInstId": "42200230059",
+                "pos": {
+                    "x": -1770.95703125,
+                    "y": 431.83538818359375,
+                    "z": -2017.404052734375
+                },
+                "serverMarkIndex": 4668,
+                "mistMap": 500,
+                "tierMap": 518,
+                "tierIndex": 6,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200230059
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200230050",
+                "pos": {
+                    "x": -1864.4119873046875,
+                    "y": 431.32989501953125,
+                    "z": -1988.1158447265625
+                },
+                "serverMarkIndex": 4669,
+                "mistMap": 482,
+                "tierMap": 518,
+                "tierIndex": 6,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200230050
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200230090",
+                "pos": {
+                    "x": -1758.449951171875,
+                    "y": 404.7799987792969,
+                    "z": -1893.3800048828125
+                },
+                "serverMarkIndex": 4670,
+                "mistMap": 502,
+                "tierMap": 514,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200230090
+            }
+        },
+        {
+            "basicData": {
+                "templateId": "mark_detector_treasur_chest",
+                "defaultVisible": false,
+                "markInstId": "42200230041",
+                "pos": {
+                    "x": -1761.3050537109375,
+                    "y": 430.9544677734375,
+                    "z": -1973.7310791015625
+                },
+                "serverMarkIndex": 4671,
+                "mistMap": 500,
+                "tierMap": 518,
+                "tierIndex": 6,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200230041
+            }
+        }
+    ],
+    "42200240000": [
+        {
+            "basicData": {
+                "templateId": "mark_detector_coin",
+                "defaultVisible": false,
+                "markInstId": "42200240066",
+                "pos": {
+                    "x": -1954.418701171875,
+                    "y": 175.63934326171875,
+                    "z": -1875.839111328125
+                },
+                "serverMarkIndex": 4644,
+                "mistMap": 503,
+                "tierMap": 510,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "entityId": 42200240066
             }
         }
     ],

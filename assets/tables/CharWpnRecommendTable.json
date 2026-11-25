@@ -518,6 +518,20 @@
     }
   },
   {
+    "Key": "chr_0040_sweetpie",
+    "Value": {
+      "charId": "chr_0040_sweetpie",
+      "weaponIds1": [
+        "wpn_lance_0017",
+        "wpn_lance_0018"
+      ],
+      "weaponIds2": [
+        "wpn_lance_0004"
+      ],
+      "weaponIds3": []
+    }
+  },
+  {
     "Key": "chr_9000_endmin",
     "Value": {
       "charId": "chr_9000_endmin",

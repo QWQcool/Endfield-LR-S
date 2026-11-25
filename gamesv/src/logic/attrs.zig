@@ -105,5 +105,11 @@ pub const AttributeType = enum(i32) {
     fire_resistance = 98,
     ether_resistance = 99,
     combo_skill_cooldown_decrease = 100,
-    @"enum" = 101,
+    physical_damage_taken_reduction = 101,
+    natural_damage_taken_reduction = 102,
+    cryst_damage_taken_reduction = 103,
+    pulse_damage_taken_reduction = 104,
+    fire_damage_taken_reduction = 105,
+    ether_damage_taken_reduction = 106,
+    combo_skill_atb_cost_addition = 107,
 };

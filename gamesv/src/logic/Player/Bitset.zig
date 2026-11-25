@@ -3,8 +3,8 @@ const std = @import("std");
 
 const Allocator = std.mem.Allocator;
 
-pub const max_value = 576;
-const Set = std.bit_set.Array(u64, max_value);
+pub const max_value = 695;
+const Set = std.bit_set.Array(u64, max_value + 1);
 
 pub const init: Bitset = .{};
 
@@ -110,4 +110,23 @@ pub const Type = enum(u32) {
     activated_factory_inst = 89,
     read_max_world_level = 90,
     got_formula_unlock_item = 91,
+    increased_custom_property_stat = 92,
+    visited_loc = 93,
+    clt_daily_common = 94,
+    gambling_battle_perfect_complete = 95,
+    world_energy_point_gem_customization_switch = 96,
+    read_activity_push = 97,
+    birthday_wish_received_years = 100,
+    photo_reward_received = 101,
+    unlock_inn_management_expansion = 109,
+    unlock_inn_management_dish = 110,
+    inn_management_dish_have_been_sold = 111,
+    inn_management_drink_have_been_sold = 112,
+    google_levelup_unlocked = 113,
+    read_universal_gold_equip = 114,
+    read_activity_tab = 124,
+    read_activity_high_difficulty_info = 125,
+    read_inn_management_topic = 128,
+    room_game_done_newbie_guide = 132,
+    char_max_potential_fx_disable = 133,
 };

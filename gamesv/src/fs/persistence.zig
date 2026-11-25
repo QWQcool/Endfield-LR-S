@@ -27,9 +27,9 @@ const default_position: [3]f32 = .{ -384.91837, 107.49891, -399.27106 };
 
 const default_team: []const []const u8 = &.{
     "chr_0026_lastrite",
+    "chr_0040_sweetpie",
     "chr_0036_jsspsi",
     "chr_0034_typhoea",
-    "chr_0031_mifu",
 };
 
 const LoadPlayerError = error{

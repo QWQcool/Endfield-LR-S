@@ -4,6 +4,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "Industry 0.1",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0003.prefab",
@@ -26,6 +27,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Exemplar",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0004.prefab",
@@ -48,6 +50,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Former Finery",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0006.prefab",
@@ -70,6 +73,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "Thunderberge",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0007.prefab",
@@ -92,6 +96,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "Sundered Prince",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0008.prefab",
@@ -114,6 +119,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_2",
       "engName": "Quencher",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0009.prefab",
@@ -136,6 +142,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_3star_E_1",
       "engName": "Darhoff 7",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_3star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0010.prefab",
@@ -157,6 +164,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "Seeker of Dark Lung",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0011.prefab",
@@ -179,6 +187,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "Finishing Call",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0012.prefab",
@@ -201,6 +210,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_2",
       "engName": "Khravengger",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0013.prefab",
@@ -223,6 +233,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_2",
       "engName": "Ancient Canal",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0014.prefab",
@@ -245,6 +256,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_2",
       "engName": "OBJ Heavy Burden",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0015.prefab",
@@ -267,6 +279,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Phantom Pain",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0016.prefab",
@@ -291,6 +304,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "Amaranthine Tassel",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.03",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0017.prefab",
@@ -313,13 +327,14 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_F_2",
       "engName": "Jade Vessel",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0018.prefab",
       "potentialUpItemList": [],
       "rarity": 6,
       "talentTemplateId": "wpn_potential_456star",
-      "weaponDesc": "There was once a jade artisan of Wuling with remarkable skill, sculpting jade into vivid landscapes with flowing spring waters or lifelike plants that give off fine fragrances. However, the artisan was extremely proud, carried quite a temper, and had a strange compulsion — when the sculpting failed to meet his liking, he would discard it like trash, no matter the quality of the stone. \nOne day, the artisan found a pillar-sized stone of the finest quality along a deep mountain creek. When put against the light, the jade revealed a pristine white interior with patterns that resembled life-like smoke trails that billowed and waned. \nThe artisan was overjoyed. He quickly locked every door and window of his workshop, then denied all visits and appointments. His aim was to create his magnum opus and leave his mark upon history. \nBut every time he raised his sculpting chisel, he left it hanging above the jade. His hands trembled and he could not bring himself to start. \"Should I strike? But what if I ruined its natural beauty? Should I wait? But I'd let such a beautiful jade go to waste.\" And thus the artisan could not eat or sleep for seven days. The jade remained unmarked while the artisan himself slowly wasted away. He implored the heavens several times, hoping to receive divine epiphany to direct his first cut. \nAs the sun set on the eighth day, he could no longer keep up and dozed off on his table. \nThe artisan dreamed of himself holding the raw jade, and it whimpered in his embrace. Curious, he glanced at the stone and saw an ink-colored long-ear prancing about the hues of white and green. It seemed to be looking for an exit, only to repeatedly knock itself senseless against the wall. In the end, the poor creature laid helplessly in the smoke, its long ears drooped and sad-looking. \nThe artisan was alarmed. Without thinking he took his chisel to liberate the trapped long-ear. But when his tool touched the stone, the beautiful jade instantly lost its luster, and became a common block of stone one could easily find along the river bank. \nSurprised, the artisan rubbed his eyes and found the long-ear right next to him, waddling towards him, rubbing against his legs, and leaving quite a few ink stains. The artisan saw around him a world of emerald hues. He was teleported into the jade itself. \nWhile he stared in amazement, he suddenly saw a huge face looming right outside the jade. The face wore sunken eyes and a greedy gaze. He saw a hand carrying a sculpting chisel, but it remained still and unmoving. From the hungry gaze he could see a burning intent to create a beautiful landscape out of the stone — \nThe artisan realized that the face was his. \nThe man woke up with a jolt, covered in cold sweat. The fowls were chirping outside the window and the morning sun was poking out of the horizon. He squinted his eyes, crawled out of bed, and studied that block of jade. The first cut had been made. He looked at his hand and saw it tightly gripping a stone chisel. \nHe was stunned for a while before bursting out in sudden laughter. In his dream he struck the jade to rescue a little critter, turning it into worthless stone while trapping himself within the jade. Indeed, the jade had kept him trapped for days. The obsession of working on the priceless stone and the desire of creating a work for the ages imprisoned his mind and thought. \nThe artisan treated the dream as a heavenly sign. After thanking the divine, he took the block of jade and returned to the mountains. By the flowing brook, in the gentle breeze, and under the warm sunshine, he sat on the earth with the block of jade next to him. Quickly and decisively he hammered away at his chisel, converting the massive block into a palm-sized long-ear. He then gave the finished work to the flowing water, left the still usable fragments of jade to the wilds, and left without hesitation. \nSince then, the artisan neither craved fame nor sought to create a work that might outlast him. Instead, he worked on every material, be it stone or wood. He made lasting walking canes for the elderly and toys of every kind for the children, while managing to get some enjoyment out of the process. \nAs for the jade long-ear beast cast to the river, it sometimes gained life, and sometimes went still. In a pool of ink it disappeared into the scroll-like waterfall cascading from the heavens, leaving a gentle voice that echoed within the valleys: \"A piece of jade of such beauty deserves to be fashioned into a lovely little critter of the wilds. All other attempts are just vanity.\"",
+      "weaponDesc": "There was once a jade artisan of Wuling with remarkable skill, sculpting jade into vivid landscapes with flowing spring waters or lifelike plants that give off fine fragrances. However, the artisan was extremely proud, carried quite a temper, and had a strange compulsion — when the sculpting failed to meet his liking, he would discard it like trash, no matter the quality of the stone. \nOne day, the artisan found a pillar-sized stone of the finest quality along a deep mountain creek. When put against the light, the jade revealed a pristine white interior with patterns that resembled life-like smoke trails that billowed and waned. \nThe artisan was overjoyed. He quickly locked every door and window of his workshop, then denied all visits and appointments. His aim was to create his magnum opus and leave his mark upon history. \nBut every time he raised his sculpting chisel, he left it hanging above the jade. His hands trembled and he could not bring himself to start. \"Should I strike? But what if I ruined its natural beauty? Should I wait? But I'd let such a beautiful jade go to waste.\" And thus the artisan could not eat or sleep for seven days. The jade remained unmarked while the artisan himself slowly wasted away. He implored the heavens several times, hoping to receive divine epiphany to direct his first cut. \nAs the sun set on the eighth day, he could no longer keep up and dozed off on his table. \nThe artisan dreamed of himself holding the raw jade, and it whimpered in his embrace. Curious, he glanced at the stone and saw an ink-colored long-ear prancing about the hues of white and green. It seemed to be looking for an exit, only to repeatedly knock itself senseless against the wall. In the end, the poor creature lay helplessly in the smoke, its long ears drooped and sad-looking. \nThe artisan was alarmed. Without thinking he took his chisel to liberate the trapped long-ear. But when his tool touched the stone, the beautiful jade instantly lost its luster, and became a common block of stone one could easily find along the river bank. \nSurprised, the artisan rubbed his eyes and found the long-ear right next to him, waddling towards him, rubbing against his legs, and leaving quite a few ink stains. The artisan saw around him a world of emerald hues. He was teleported into the jade itself. \nWhile he stared in amazement, he suddenly saw a huge face looming right outside the jade. The face wore sunken eyes and a greedy gaze. He saw a hand carrying a sculpting chisel, but it remained still and unmoving. From the hungry gaze he could see a burning intent to create a beautiful landscape out of the stone — \nThe artisan realized that the face was his. \nThe man woke up with a jolt, covered in cold sweat. The fowls were chirping outside the window and the morning sun was poking out of the horizon. He squinted his eyes, crawled out of bed, and studied that block of jade. The first cut had been made. He looked at his hand and saw it tightly gripping a stone chisel. \nHe was stunned for a while before bursting out in sudden laughter. In his dream he struck the jade to rescue a little critter, turning it into worthless stone while trapping himself within the jade. Indeed, the jade had kept him trapped for days. The obsession of working on the priceless stone and the desire of creating a work for the ages imprisoned his mind and thought. \nThe artisan treated the dream as a heavenly sign. After thanking the divine, he took the block of jade and returned to the mountains. By the flowing brook, in the gentle breeze, and under the warm sunshine, he sat on the earth with the block of jade next to him. Quickly and decisively he hammered away at his chisel, converting the massive block into a palm-sized long-ear. He then gave the finished work to the flowing water, left the still usable fragments of jade to the wilds, and left without hesitation. \nSince then, the artisan neither craved fame nor sought to create a work that might outlast him. Instead, he worked on every material, be it stone or wood. He made lasting walking canes for the elderly and toys of every kind for the children, while managing to get some enjoyment out of the process. \nAs for the jade long-ear beast cast to the river, it sometimes gained life, and sometimes went still. In a pool of ink it disappeared into the scroll-like waterfall cascading from the heavens, leaving a gentle voice that echoed within the valleys: \"A piece of jade of such beauty deserves to be fashioned into a lovely little critter of the wilds. All other attempts are just vanity.\"",
       "weaponId": "wpn_claym_0018",
       "weaponPotentialSkill": "sk_wpn_claym_0018",
       "weaponSkillList": [
@@ -335,6 +350,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_F_3",
       "engName": "Long Heritage",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.98",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_claym_0019.prefab",
@@ -343,7 +359,7 @@
       ],
       "rarity": 6,
       "talentTemplateId": "wpn_potential_456star",
-      "weaponDesc": "\"Dear Mr. Hansen Robert, our staff has carefully perused and evaluated your fourth draft on 'Chronicles on the Founding and Journey of Mandy Brothers'. We are sorry to inform you that the work has been deemed to be 'overly dense', 'vague', and 'seemingly absent of any links to RAYTHEAN Industries'. \n\"Hence, our verdict for the draft is 'unusable'. Please provide the relevant revisions within three working days. We kindly remind you that pursuant to your signed contractual agreement with us, the Mandy Brothers, the final deadline for this work is next Wednesday. A late submission will also require a terms violation compensation fee on your part. Please take note of this clause. \n\"We look forward to receiving your next draft. Farewell.\" \nThe automated call ended. It was the moment when Hansen absolutely regretted his foolishness in accepting this tiresome and ill-paying job of writing a comprehensive founding history for an absolutely nameless vehicle company. \nWhen Hansen, a former teaching assistant of history and part-time ghostwriter for papers and articles on similar subjects, first heard the job requirements from the owner of Mandy Brothers, he treated the job as a La Fantoma holiday. After all, the client only made two requirements: First, the founding history of the company must be somehow linked to the famous RAYTHEAN Industries, as the owner's father was a RAYTHEAN brand loyalist. The old man's will was to have the name of his company cited together with RAYTHEAN in the same news article. The Mandy Brothers just recently procured a section on the front page of Asphalt Roundabout Daily. The client planned to publish the history of his family business and fulfill his father's wish. Secondly, the client wanted the story to be convincing and trustworthy. After all, he would be joining a major bid next month. A self-proclaimed subsidiary of Mieszko Industries was his strongest competitor. The owner of Mandy Brothers believed a founding legend more noteworthy than that of his opponent would give him an essential edge in the bidding game. \nAlthough Hansen doubted whether the fabricated founding legend could intimidate anyone or offer any advantage in the bidding process, Mandy Brothers paid a deposit that could keep him sheltered and fed for ten months. By Talos above, the ghostwriter was just an ordinary and destitute Liberi always searching for the next paying gig. Academic ethics and historical objectivity could be temporarily set aside for matters of survival. \nAnd indeed, things went on smoothly for quite a while — \nHansen acquired various records about the Mandy Brothers and even secured living arrangements. All he had to do was to fabricate their corporate legend for a generous paycheck. \nLittle did he expect this to be the start of his nightmare. He thought he had been ambiguous and unprofessional enough when citing various dates, yet the client still questioned his need to quote meaningless calendar events. Hansen thought he only had to make a vague allusion to how the Mandy Brothers inherited some engineering technique from RAYTHEAN, but the client criticized his effort as \"more ridiculous than a New Wrankwood ad\". \nHansen had enough. He could no longer stand the pointless questioning of an amateur who had zero knowledge on the profession of historical chronicling and gave zero respect to his work. His thoughts wandered to a rent that was due in ten days and he mentally struggled for a full sixty seconds before he returned to his desk and began his fifth draft for 'Chronicles on the Founding and Journey of Mandy Brothers'... \nIn this attempt, he decided to completely abandon his lingering commitments to his profession and came up with a founding story that was utterly fictional. \"Once there was a top designer of RAYTHEAN who refused to let 'Innovation Makes Future' be enslaved by military corporations. Thus, he traveled to the Asphalt Roundabout where he designed a heavy armored bus for the local workers — and that was the very origin of Mandy Brothers.\" The entire story cited no historical event or incident of RAYTHEAN Industries, and mentioned nothing about the Mandy Brothers' actual establishment. The only link was an early blueprint that was surprisingly intact, and it came with the pile of first-hand references that the Mandy Brothers shared with him. The blueprint was signed by a young intern named \"John Verity\". \nHansen then quickly submitted this draft and refused to get out of bed until three days later. \nWhat he received was not a notice regarding the penalty for violating terms. Instead, he received a toast that the final fees had been paid and a call from an unknown number. \n\"Hello, is this Mr. Hansen Robert? I am Evans, public relations consultant of RAYTHEAN Industries.\" \n\"Uh-oh, yeah, hello... First things first. Mandy Brothers paid me for the article. I'm just a ghostwriter. It's best if you could talk to them...\" \n\"Take it easy, Mr. Hansen. I'm not here to investigate anything... There is a question, though. How did you identify the link between John Verity and RAYTHEAN?\" \n\"Huh...? Link...?\" \n\"Now, now, no need to be modest, Mr. Hansen. RAYTHEAN has never hired a designer with such a name. But this John Verity ... happens to be a pseudonym for an actual individual, one named Shaun Bloch. Former CEO and Chief Design Director of RAYTHEAN. He went ... on a vacation at Asphalt Roundabout during his youth. This period of his life is relatively unknown, and even our corporate documentations lack relevant records about this particular topic. That being said, Mr. Hansen, perhaps you can finally be candid with me. How did you figure out the true identity of 'John Verity'?\"",
+      "weaponDesc": "\"Dear Mr. Hansen Robert, our staff has carefully perused and evaluated your fourth draft on 'Chronicles on the Founding and Journey of Mandy Brothers'. We are sorry to inform you that the work has been deemed to be 'overly dense', 'vague', and 'seemingly absent of any links to RAYTHEAN Industries'. \n\"Hence, our verdict for the draft is 'unusable'. Please provide the relevant revisions within three working days. We kindly remind you that pursuant to your signed contractual agreement with us, the Mandy Brothers, the final deadline for this work is next Wednesday. A late submission will also require a terms violation compensation fee on your part. Please take note of this clause. \n\"We look forward to receiving your next draft. Farewell.\" \nThe automated call ended. It was the moment when Hansen absolutely regretted his foolishness in accepting this tiresome and ill-paying job of writing a comprehensive founding history for an absolutely nameless vehicle company. \nWhen Hansen, a former teaching assistant of history and part-time ghostwriter for papers and articles on similar subjects, first heard the job requirements from the owner of Mandy Brothers, he treated the job as a La Fantoma holiday. After all, the client only made two requirements: First, the founding history of the company must be somehow linked to the famous RAYTHEAN Industries, as the owner's father was a RAYTHEAN brand loyalist. The old man's will was to have the name of his company cited together with RAYTHEAN in the same news article. The Mandy Brothers just recently procured a section on the front page of Asphalt Roundabout Daily. The client planned to publish the history of his family business and fulfill his father's wish. Secondly, the client wanted the story to be convincing and trustworthy. After all, he would be joining a major bid next month. A self-proclaimed subsidiary of Mieszko Industries was his strongest competitor. The owner of Mandy Brothers believed a founding legend more noteworthy than that of his opponent would give him an essential edge in the bidding game. \nAlthough Hansen doubted whether the fabricated founding legend could intimidate anyone or offer any advantage in the bidding process, Mandy Brothers paid a deposit that could keep him sheltered and fed for ten months. By Talos above, the ghostwriter was just an ordinary and destitute Liberi always searching for the next paying gig. Academic ethics and historical objectivity could be temporarily set aside for matters of survival. \nAnd indeed, things went on smoothly for quite a while — \nHansen acquired various records about the Mandy Brothers and even secured living arrangements. All he had to do was to fabricate their corporate legend for a generous paycheck. \nLittle did he expect this to be the start of his nightmare. He thought he had been ambiguous and unprofessional enough when citing various dates, yet the client still questioned his need to quote meaningless calendar events. Hansen thought he only had to make a vague allusion to how the Mandy Brothers inherited some engineering technique from RAYTHEAN, but the client criticized his effort as \"more ridiculous than a New Wrankwood ad\". \nHansen had enough. He could no longer stand the pointless questioning of an amateur who had zero knowledge on the profession of historical chronicling and gave zero respect to his work. His thoughts wandered to a rent that was due in ten days and he mentally struggled for a full sixty seconds before he returned to his desk and began his fifth draft for \"Chronicles on the Founding and Journey of Mandy Brothers\"... \nIn this attempt, he decided to completely abandon his lingering commitments to his profession and came up with a founding story that was utterly fictional. \"Once there was a top designer of RAYTHEAN who refused to let 'Innovation Makes Future' be enslaved by military corporations. Thus, he traveled to the Asphalt Roundabout where he designed a heavy armored bus for the local workers — and that was the very origin of Mandy Brothers.\" The entire story cited no historical event or incident of RAYTHEAN Industries, and mentioned nothing about the Mandy Brothers' actual establishment. The only link was an early blueprint that was surprisingly intact, and it came with the pile of first-hand references that the Mandy Brothers shared with him. The blueprint was signed by a young intern named \"John Verity\". \nHansen then quickly submitted this draft and refused to get out of bed until three days later. \nWhat he received was not a notice regarding the penalty for violating terms. Instead, he received a toast that the final fees had been paid and a call from an unknown number. \n\"Hello, is this Mr. Hansen Robert? I am Evans, public relations consultant of RAYTHEAN Industries.\" \n\"Uh-oh, yeah, hello... First things first. Mandy Brothers paid me for the article. I'm just a ghostwriter. It's best if you could talk to them...\" \n\"Take it easy, Mr. Hansen. I'm not here to investigate anything... There is a question, though. How did you identify the link between John Verity and RAYTHEAN?\" \n\"Huh...? Link...?\" \n\"Now, now, no need to be modest, Mr. Hansen. RAYTHEAN has never hired a designer with such a name. But this John Verity ... happens to be a pseudonym for an actual individual, one named Shaun Bloch. Former CEO and Chief Design Director of RAYTHEAN. He went ... on a vacation at Asphalt Roundabout during his youth. This period of his life is relatively unknown, and even our corporate documentations lack relevant records about this particular topic. That being said, Mr. Hansen, perhaps you can finally be candid with me. How did you figure out the true identity of 'John Verity'?\"",
       "weaponId": "wpn_claym_0019",
       "weaponPotentialSkill": "sk_wpn_claym_0019",
       "weaponSkillList": [
@@ -359,6 +375,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Hypernova Auto",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0001.prefab",
@@ -381,6 +398,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_3star_C_1",
       "engName": "Jiminy 12",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_3star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0002.prefab",
@@ -402,6 +420,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Fluorescent Roc",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0003.prefab",
@@ -424,6 +443,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Wild Wanderer",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0004.prefab",
@@ -446,6 +466,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "Stanza of Memorials",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0005.prefab",
@@ -468,6 +489,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "Opus: Etch Figure",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.98",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0006.prefab",
@@ -492,6 +514,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Monaihe",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0007.prefab",
@@ -514,6 +537,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_2",
       "engName": "Detonation Unit",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0010.prefab",
@@ -536,6 +560,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Oblivion",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0009.prefab",
@@ -558,6 +583,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Chivalric Virtues",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.98",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0008.prefab",
@@ -580,6 +606,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_2",
       "engName": "Delivery Guaranteed",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0011.prefab",
@@ -602,6 +629,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Freedom to Proselytize",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0012.prefab",
@@ -624,6 +652,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "Dreams of the Starry Beach",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0013.prefab",
@@ -646,6 +675,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "OBJ Arts Identifier",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0014.prefab",
@@ -668,6 +698,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Lone Barge",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.03",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0015.prefab",
@@ -690,6 +721,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_3",
       "engName": "Type 42: Solemn Phalanx",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0016.prefab",
@@ -712,6 +744,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_2",
       "engName": "Flickers in the Mist",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0017.prefab",
@@ -736,6 +769,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "Junction Point",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0018.prefab",
@@ -760,6 +794,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_3",
       "engName": "Umbra of Frigid Eventide",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0019.prefab",
@@ -782,6 +817,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Suffering's End",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_funnel_0020.prefab",
@@ -806,6 +842,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Pathfinder's Beacon",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0003.prefab",
@@ -828,6 +865,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Chimeric Justice",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0004.prefab",
@@ -850,6 +888,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_2",
       "engName": "Cohesive Traction",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0006.prefab",
@@ -872,6 +911,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Beacon of Duty",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.98",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0007.prefab",
@@ -896,6 +936,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Aggeloslayer",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0008.prefab",
@@ -918,6 +959,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_3star_A_1",
       "engName": "Opero 77",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_3star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0009.prefab",
@@ -939,6 +981,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Valiant",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0010.prefab",
@@ -961,6 +1004,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "JET",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0011.prefab",
@@ -983,6 +1027,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Mountain Bearer",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0012.prefab",
@@ -1005,6 +1050,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "OBJ Razorhorn",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0013.prefab",
@@ -1027,6 +1073,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_3",
       "engName": "Bedazzling Night Debut",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0014.prefab",
@@ -1049,6 +1096,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Blessing of Lustrous Carmine",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0015.prefab",
@@ -1071,6 +1119,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "Golden Age",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.98",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0016.prefab",
@@ -1091,10 +1140,59 @@
     }
   },
   {
+    "Key": "wpn_lance_0017",
+    "Value": {
+      "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
+      "engName": "Sweet Deal",
+      "isStoryWeapon": false,
+      "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
+      "maxLv": 90,
+      "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0017.prefab",
+      "potentialUpItemList": [],
+      "rarity": 6,
+      "talentTemplateId": "wpn_potential_456star",
+      "weaponDesc": "The wind pressed down from the great forest and pinned us down in the snow.\nWe of the 7th Squad had been tracking the Aggelos host named \"Gray Ridge\" across the snowfields. The Samifjod gave it that name. The rocks that formed this host came from a gray-colored mountain. The \"Gray Ridge\" is a moving force of disaster. The host overran three camps, destroyed five food storage facilities, and permanently laid the 6th Squad to rest in the snow, our predecessors who were originally tasked with eliminating them.\nFor five days we tracked. Our sleds sank into a crevasse and our Originium fuel canisters rolled off the cliff. Each of us had less than a dozen shots for our guns and crossbows. Our swords and axes had been chipped and blunted. I felt my backpack. One last ration of hardtack and frozen meat remained, but it was not enough for us to return to camp. Our wounded had to be carried through the headwind zone. An Aggelos opened a gash on Ah Liang's left leg. We have dressed his wound haphazardly. His blood froze and frosted immediately in the air. Our sniper, Old Otto, got his gloves torn. His exposed knuckles had gone blue.\nOur squad leader studied the map on his knees for a while before folding it up and stuffing it under his shirt. \"It's either the buggerloids, or our wounded people back at camp.\" That was the only thing the SL said. No one disagreed.\nI thought I saw an Aggelos's halo flickering in the frigid mist. The light went on and off, as though it was calculating the moment of our deaths.\nThat was when Ah Liang bumped me on the shoulder. His face cracked with a bitter smile: \"We might make it back alive if we hadn't tried to save that kid.\"\n\nIt was during evening a few days past, just a short while after we set off from camp. The sky had not gone completely dark but we saw bluish shades in the snowfields. Ah Liang pointed at a windswept rock and shouted: \"I saw someone.\" We rushed over and saw a young teenage girl huddling in the snow with an old cape, her face red from the biting cold and her hair stiff with frost. Her eyes, however, glittered with life and energy.\n\"Are you lost?\" our SL asked first.\n\"I'm chasing a herd of nasties. They destroyed all the food and ran into the woods,\" the girl replied. We occasionally meet young Samifjod at the edge of the great forest. Naive and reckless hunters who often throw themselves to the maws of danger. However, the girl did not look like a Samifjod to me.\nBringing a non-combatant along would slow down our operation but leaving her in the snowfields would no doubt kill her. Thus, we told her to stay with us for a while so that she could return to her people safely. The girl made traversing across the snowfield look easy. She sounded familiar with the Oathkeepers and kept asking about our tasks and roles. Everyone of us had a tacit understanding and told her nothing about our hunt of \"Gray Ridge\". Knowledge about this host would only frighten her unnecessarily.\nBefore we parted ways, the SL patted me on the shoulder. I understood at once, opened my backpack, and took out some of our precious supplies that I stuffed into a bag. There was enough for her to safely reach the nearest habitat. \"Take these. Do not head north. Go south, girl. Get yourself back home,\" I told her.\nShe looked confused for a moment before she smiled and agreed. \"Okie-dokie. I'll go home.\" She shouldered that well-stuffed bag, and headed south with hesitant steps. Just before she disappeared behind a ridge, she waved to us and shouted at her loudest voice from the distance.\n\nThe wind pressing down from the great forest gushed into my ears. I failed to recall her final words.\nThe SL raised his hand and signaled us to scatter and flank the host. With great effort we forced our near frozen, leaden limbs into action, loaded our weapons with our last ammo, and charged into the frigid mist. We were greeted by a smatterings of grayish rocks and gravel lifelessly strewn across the snowy depression. From a single glance, I knew this was \"Gray Ridge\", or what had become of it. Ah Liang was agape and speechless. Even Old Otto forgot to lower his crossbow. The SL looked at the thin crust of snow on the ground. \"Neutralized not too long ago.\" I was about to ask about the formation that did this when my eyes saw a tiny mound of broken, gray rocks. There was a well-stuffed bag resting next to it, the very one I gave to that girl just three days ago. I limped forward, opened the bag, and found the supplies untouched. There was enough for all of us to safely reach the nearest habitat.\nA mild sunlight poured through the gap of distant clouds. The last words of the girl before she walked down the ridge came to mind. \"And you too, people! Get yourselves back home!\"",
+      "weaponId": "wpn_lance_0017",
+      "weaponPotentialSkill": "sk_wpn_lance_0017",
+      "weaponSkillList": [
+        "wpn_attr_str_high",
+        "wpn_sp_attr_naturaldam_high",
+        "sk_wpn_lance_0017"
+      ],
+      "weaponType": 5
+    }
+  },
+  {
+    "Key": "wpn_lance_0018",
+    "Value": {
+      "breakthroughTemplateId": "weapon_breakthrough_456star_F_3",
+      "engName": "Raid Comet",
+      "isStoryWeapon": false,
+      "levelTemplateId": "weapon_upgrade_curve_6star_0.98",
+      "maxLv": 90,
+      "modelPath": "Gameplay/Prefabs/Weapons/wpn_lance_0018.prefab",
+      "potentialUpItemList": [
+        "item_wpnpotentialup_bp"
+      ],
+      "rarity": 6,
+      "talentTemplateId": "wpn_potential_456star",
+      "weaponDesc": "Perry's favorite childhood toy was a spear with a wooden shaft. \nWhen young Perry took it out of a burdenbeast feed trough, the tip of D32 steel sparkled in the light. The decorative tassel at the end of the weapon tickled and made him itch. The spear was longer than Perry, and the boy gripped it tightly. He imagined himself to be a heroic Oathkeeper veteran who fought in numerous campaigns, the burdenbeast as his mount, and the bales of hay as the evil Aggeloi. Perry had fun that day, and when his mother called out his name for dinner, the boy took the spear, his \"war loot\", home. \nYoung Perry never expected the spear to be the cause of a major argument amongst his parents. His mother tugged at his father's ears and screeched about his irresponsibility while the man shrugged and took the \"verbal bombardment\" with all the calm and dignity he could master. \nThe storm passed quickly and Perry's parents quickly came to an agreement. Another glance was exchanged. The woman started blaming his father for leaving such a dangerous item around. The man apologized, took the spear, and said he would keep it safely beyond the boy's reach. \n\n\"If I didn't throw a tantrum that persuaded my dad to keep the spear and teach me how to wield the spear, I'd probably be an ordinary farmer's boy working the fields.\" Indeed, Perry eventually grew up and became a Weapons Department designer and tester of RAYTHEAN Industries. He would often recall this childhood incident, how his crying and begging persuaded his old man to relent and let him keep the \"war loot\". The old man even taught him a few basic stances and grips. His mother gave a sigh of resignation and said nothing else. The incident that day changed his entire life. \nPerry started by chasing off brigands trying to attack a traveling caravan. He then followed a grateful merchant to the city where he became a caravan guard. His unique understanding of polearm weapons got him headhunted by RAYTHEAN as an entry level hardware QA. From there, he slowly reached his current role, where he could apply everything he learned to reconstruct the weapon that changed his life. \nThe \"Comet\" was his work, a mass produced standard issue polearm and a benchmark product of RAYTHEAN Industries due to its significant advantages in cost, unique construction, and outstanding durability. Perry also released a custom version named \"Raid Comet\", and it proved quite popular amongst elite mercenaries, high-end security details, and weapon collectors. \nHaving spent years away from home and creating a successful career, Perry felt an increasing need to thank his loving family who made this possible. Thus, he personally calibrated a \"Raid Comet\" to his father's specifications and bought plenty of beautiful pieces of fine art from the city for his mother. He then applied for leave, loaded up the goods into an armored vehicle gifted to him by RAYTHEAN, and drove home. \nThe reunion was joyous, a long-awaited occasion when Perry could share a meal with his parents. He loved receiving their praises as well as their looks of surprise and happiness when he revealed his presents for them. The atmosphere was festive, and Perry began to yammer about his accomplishments, the difficulties he endured, and of course, that special spear. \nHowever, while Perry attributed all his accomplishments to the weapon that his father left in the food trough, the one that doubled as a shovel, he failed to notice his parents' awkward expressions... \n\nEvery party must end. After bidding farewell to his parents, Perry concluded his holiday, loaded up his vehicle with local produce, and started his way back. He had not driven far when he caught the attention of a band of Landbreaker raiders. A RAYTHEAN vehicle in mint conditions was worth a fortune anywhere, and this particular truck was loaded. Perry's lone vehicle was easy prey. \nThe raider caster unleashed a blast of arts and flipped the armored vehicle. Tuskbeasts leaped onto stricken chassis as the raiders surrounded. They would open it like a can, disembowel everything, and leave yet another unnamed corpse to bleach in the wastelands. \nThrough the reinforced one-way window panes, Perry could see the breakers trying to smash and pry open the doors. He quickly called home and asked his parents for help as he did not know how long the hardware could hold. Fortunately for him, the hardware was decent and the breakers did not know what was going on inside. They had a caster, but Perry was still in fighting shape, and he might have a chance if he fought hard enough. \n*THONK!* *THONK!* *THONK!* \nThe trapped weapon designer heard noises, like heavy things slamming into the ground. Something or someone had suddenly attacked the breakers. Taking advantage of the brief confusion, Perry quickly opened the door and impaled the raider nearest to him. He then heard a deep thrilling swoosh near him, followed by another, every swoosh ending with a breaker's howl of pain. He thought of his father. How did the old man find help so quickly? Perry silently swore that he would treat every one of these heroic friends. \nDust quickly settled. The final deep swoosh ended with an extended episode of silence. Perry knew he was in the clear and stuck out his head from behind the vehicle to look at those who saved his life. \nWhat he saw first was the breakers, each with a \"polearm\" that ran right through them and pinned them into the ground. The \"spears\" looked familiar... \nPerry took a closer look at the \"spears\". They were copies of the one that he played with during his childhood, the one that changed his entire life. There was no mistaking that, but Perry had always thought it was a unique weapon, one of its kind. \n\"What the hell?\" \nPerry raised his head to the most likely spot where the \"spears were thrown\" from. He saw his father. The old man wielded a gigantic bow and waved at him to watch for safety. Behind him — \n— the old man wore a massive quiver filled with even more \"spears\".",
+      "weaponId": "wpn_lance_0018",
+      "weaponPotentialSkill": "sk_wpn_lance_0018",
+      "weaponSkillList": [
+        "wpn_attr_str_high",
+        "wpn_sp_attr_usgs_high",
+        "sk_wpn_lance_0018"
+      ],
+      "weaponType": 5
+    }
+  },
+  {
     "Key": "wpn_pistol_0001",
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_3star_D_2",
       "engName": "Peco 5",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_3star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0001.prefab",
@@ -1116,6 +1214,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "Howling Guard",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0002.prefab",
@@ -1138,6 +1237,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_2",
       "engName": "Long Road",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0003.prefab",
@@ -1160,6 +1260,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Rational Farewell",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0004.prefab",
@@ -1182,6 +1283,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Navigator",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0005.prefab",
@@ -1206,6 +1308,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Opus: The Living",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0006.prefab",
@@ -1228,6 +1331,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Home Longing",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0007.prefab",
@@ -1252,6 +1356,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Wedge",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0008.prefab",
@@ -1274,6 +1379,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "Clannibal",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0009.prefab",
@@ -1296,6 +1402,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_2",
       "engName": "Artzy Tyrannical",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0010.prefab",
@@ -1318,6 +1425,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "Brigand's Calling",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0011.prefab",
@@ -1340,6 +1448,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_2",
       "engName": "OBJ Velocitous",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0012.prefab",
@@ -1362,6 +1471,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_3star_B_2",
       "engName": "Tarr 11",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_3star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0003.prefab",
@@ -1383,6 +1493,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Sundering Steel",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0005.prefab",
@@ -1405,6 +1516,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Forgeborn Scathe",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.03",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0006.prefab",
@@ -1427,6 +1539,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Fortmaker",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0007.prefab",
@@ -1449,6 +1562,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_1",
       "engName": "Prominent Edge",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0008.prefab",
@@ -1471,6 +1585,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "Wave Tide",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_4star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0009.prefab",
@@ -1493,6 +1608,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Umbral Torch",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0010.prefab",
@@ -1517,6 +1633,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Rapid Ascent",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0011.prefab",
@@ -1539,6 +1656,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "Thermite Cutter",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0012.prefab",
@@ -1561,6 +1679,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_2",
       "engName": "Eminent Repute",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0013.prefab",
@@ -1583,6 +1702,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_1",
       "engName": "White Night Nova",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0014.prefab",
@@ -1605,6 +1725,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_D_2",
       "engName": "Aspirant",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0015.prefab",
@@ -1627,6 +1748,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Never Rest",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0016.prefab",
@@ -1649,6 +1771,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_2",
       "engName": "Glorious Memory",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0017.prefab",
@@ -1673,6 +1796,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Twelve Questions",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0018.prefab",
@@ -1695,6 +1819,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_1",
       "engName": "OBJ Edge of Lightness",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0019.prefab",
@@ -1717,6 +1842,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_1",
       "engName": "Finchaser 3.0",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0020.prefab",
@@ -1739,6 +1865,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Grand Vision",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0021.prefab",
@@ -1761,6 +1888,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_A_2",
       "engName": "Grand Vision",
+      "isStoryWeapon": true,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0021_ink.prefab",
@@ -1783,6 +1911,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Lupine Scarlet",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0022.prefab",
@@ -1805,6 +1934,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_B_3",
       "engName": "Dessert Moment",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_5star_1",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0023.prefab",
@@ -1827,6 +1957,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_E_1",
       "engName": "Complexed Industry",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_0.99",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0024.prefab",
@@ -1851,6 +1982,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_F_3",
       "engName": "Lunar Calling",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.02",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0025.prefab",
@@ -1873,6 +2005,7 @@
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_456star_C_3",
       "engName": "Farsight",
+      "isStoryWeapon": false,
       "levelTemplateId": "weapon_upgrade_curve_6star_1.01",
       "maxLv": 90,
       "modelPath": "Gameplay/Prefabs/Weapons/wpn_sword_0026.prefab",

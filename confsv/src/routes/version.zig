@@ -12,18 +12,18 @@ pub fn getOnlineAppVersion(io: Io, gpa: Allocator, request: *Request) routes.Err
 
     try http.sendResponse(request, OnlineAppVersionResponse{
         .action = 0,
-        .version = "1.6.4",
-        .request_version = "1.6.4",
+        .version = "1.7.2",
+        .request_version = "1.7.2",
         .pkg = .{
             .packs = &.{},
             .total_size = 0,
-            .file_path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.6/update/6/6/Windows/1.6.4_O0xruPqxQxZ9aEYl/files",
+            .file_path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/update/6/6/Windows/1.7.2_0JZrgEJ21r1lBwTl/files",
             .url = "",
             .md5 = "",
             .package_size = "0",
             .file_id = "0",
             .sub_channel = "6",
-            .game_files_md5 = "2e359eebefa0f0035adc636fa1fe30e2",
+            .game_files_md5 = "f610574a6888953d6995ccfa790a47e7",
         },
         .patch = null,
         .state = 0,
@@ -39,17 +39,17 @@ pub fn getLatestResources(io: Io, gpa: Allocator, request: *Request) routes.Erro
         .resources = &.{
             .{
                 .name = "main",
-                .version = "11775769-12",
-                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.6/resource/Windows/main/11775769-12_BgTDcDO3dkf1DQ93/files",
+                .version = "12026241-3",
+                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/main/12026241-3_JkMXfSGAgGbCb0xz/files",
             },
             .{
                 .name = "initial",
-                .version = "11775769-12",
-                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.6/resource/Windows/initial/11775769-12_l6O95WctWk3y348R/files",
+                .version = "12026241-3",
+                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/initial/12026241-3_Esxirx0Gs64jnLVR/files",
             },
         },
-        .configs = "{\"kick_flag\":false}",
-        .res_version = "initial_11775769-12_main_11775769-12",
+        .configs = "{\"kick_flag\":true}",
+        .res_version = "initial_12026241-3_main_12026241-3",
         .patch_index_path = "",
         .domain = "https://beyond.hg-cdn.com",
     }, .{});

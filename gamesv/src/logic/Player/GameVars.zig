@@ -40,16 +40,23 @@ pub const ServerVarType = enum(i32) {
     const common_end: i32 = 109999;
     const daily_refresh_begin: i32 = 110000;
     const daily_refresh_end: i32 = 119999;
+    const weekly_refresh_begin: i32 = 120000;
+    const weekly_refresh_end: i32 = 129999;
+    const monthly_refresh_begin: i32 = 130000;
+    const monthly_refresh_end: i32 = 139999;
+    const reserved_begin: i32 = 140000;
+    const reserved_end: i32 = 141000;
 
     pub const Kind = enum(i32) {
         common = 10,
         daily_refresh = 11,
         weekly_refresh = 12,
         monthly_refresh = 13,
+        reserved = 14,
     };
 
-    server_test_1 = 100001,
-    server_test_2 = 100002,
+    v1_d0_supple_adventure = 100001,
+    v1_d0_bp_track_reward = 100002,
     already_set_gender = 100003,
     enhance_bean = 100004,
     enhance_bean_last_replenish_time = 100005,
@@ -58,6 +65,7 @@ pub const ServerVarType = enum(i32) {
     social_share_control = 100008,
     db_config_version = 100009,
     client_debug_mode_end_time = 100010,
+    role_db_version = 100011,
     recover_ap_by_money_count = 110001,
     poop_cow_interact_count = 110002,
     stamina_reduce_used_count = 110003,

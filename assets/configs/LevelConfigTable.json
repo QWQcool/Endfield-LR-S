@@ -2509,6 +2509,112 @@
         "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
+    "blackbox_bright_cube_1": {
+        "m_id": "blackbox_bright_cube_1",
+        "m_idNum": 607,
+        "m_scope": 2,
+        "m_isSeamless": false,
+        "m_mapIdStr": "blackbox_bright_cube_1",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 16,
+            "y": 51.23603820800781,
+            "z": 34
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "blackbox02_dg001_art",
+            "exportedSceneConfigPath": "blackbox02_dg001/blackbox02_dg001_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
     "blackbox_bus_1": {
         "m_id": "blackbox_bus_1",
         "m_idNum": 157,
@@ -8489,6 +8595,430 @@
         },
         "m_waterStartAudio": null,
         "m_waterStopAudio": null,
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "blackbox_spawner_2": {
+        "m_id": "blackbox_spawner_2",
+        "m_idNum": 605,
+        "m_scope": 2,
+        "m_isSeamless": false,
+        "m_mapIdStr": "blackbox_spawner_2",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -10,
+            "y": 51.23603820800781,
+            "z": 20
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": -90,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "blackbox02_dg001_art",
+            "exportedSceneConfigPath": "blackbox02_dg001/blackbox02_dg001_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "blackbox_spawner_heng_1": {
+        "m_id": "blackbox_spawner_heng_1",
+        "m_idNum": 604,
+        "m_scope": 2,
+        "m_isSeamless": false,
+        "m_mapIdStr": "blackbox_spawner_heng_1",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 0,
+            "y": 51.23603820800781,
+            "z": 0
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "blackbox02_dg001_art",
+            "exportedSceneConfigPath": "blackbox02_dg001/blackbox02_dg001_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "blackbox_spawner_hui_1": {
+        "m_id": "blackbox_spawner_hui_1",
+        "m_idNum": 603,
+        "m_scope": 2,
+        "m_isSeamless": false,
+        "m_mapIdStr": "blackbox_spawner_hui_1",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 0,
+            "y": 51.23603820800781,
+            "z": 0
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "blackbox02_dg001_art",
+            "exportedSceneConfigPath": "blackbox02_dg001/blackbox02_dg001_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "blackbox_spawner_ming_1": {
+        "m_id": "blackbox_spawner_ming_1",
+        "m_idNum": 599,
+        "m_scope": 2,
+        "m_isSeamless": false,
+        "m_mapIdStr": "blackbox_spawner_ming_1",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -5.5,
+            "y": 51.23603820800781,
+            "z": 18.5
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "blackbox02_dg001_art",
+            "exportedSceneConfigPath": "blackbox02_dg001/blackbox02_dg001_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "blackbox_speedlimit_1": {
@@ -17387,6 +17917,64 @@
         "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
+    "dung01_ttdg002": {
+        "m_id": "dung01_ttdg002",
+        "m_idNum": 579,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "dung01_ttdg002",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 1.3200000524520874,
+            "y": 94.70182800292969,
+            "z": -17.75
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "dung01_ttdg002_art",
+            "exportedSceneConfigPath": "dung01_ttdg002/dung01_ttdg002_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -128,
+            "y": -128
+        },
+        "m_rectRightTop": {
+            "x": 128,
+            "y": 128
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
     "dung01_wrdg001": {
         "m_id": "dung01_wrdg001",
         "m_idNum": 268,
@@ -24116,6 +24704,516 @@
         "m_rectRightTop": {
             "x": 512,
             "y": 512
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "dung02_cdg019": {
+        "m_id": "dung02_cdg019",
+        "m_idNum": 559,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "dung02_cdg019",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -23.06999969482422,
+            "y": -0.31160449981689453,
+            "z": -46.75
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 71.58415222167969,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "dung02_cdg019_art",
+            "exportedSceneConfigPath": "dung02_cdg019/dung02_cdg019_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -4,
+                "y": -4
+            },
+            {
+                "x": -3,
+                "y": -4
+            },
+            {
+                "x": -2,
+                "y": -4
+            },
+            {
+                "x": -1,
+                "y": -4
+            },
+            {
+                "x": 0,
+                "y": -4
+            },
+            {
+                "x": 1,
+                "y": -4
+            },
+            {
+                "x": 2,
+                "y": -4
+            },
+            {
+                "x": 3,
+                "y": -4
+            },
+            {
+                "x": -4,
+                "y": -3
+            },
+            {
+                "x": -3,
+                "y": -3
+            },
+            {
+                "x": -2,
+                "y": -3
+            },
+            {
+                "x": -1,
+                "y": -3
+            },
+            {
+                "x": 0,
+                "y": -3
+            },
+            {
+                "x": 1,
+                "y": -3
+            },
+            {
+                "x": 2,
+                "y": -3
+            },
+            {
+                "x": 3,
+                "y": -3
+            },
+            {
+                "x": -4,
+                "y": -2
+            },
+            {
+                "x": -3,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": 2,
+                "y": -2
+            },
+            {
+                "x": 3,
+                "y": -2
+            },
+            {
+                "x": -4,
+                "y": -1
+            },
+            {
+                "x": -3,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": 2,
+                "y": -1
+            },
+            {
+                "x": 3,
+                "y": -1
+            },
+            {
+                "x": -4,
+                "y": 0
+            },
+            {
+                "x": -3,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": 2,
+                "y": 0
+            },
+            {
+                "x": 3,
+                "y": 0
+            },
+            {
+                "x": -4,
+                "y": 1
+            },
+            {
+                "x": -3,
+                "y": 1
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            },
+            {
+                "x": 2,
+                "y": 1
+            },
+            {
+                "x": 3,
+                "y": 1
+            },
+            {
+                "x": -4,
+                "y": 2
+            },
+            {
+                "x": -3,
+                "y": 2
+            },
+            {
+                "x": -2,
+                "y": 2
+            },
+            {
+                "x": -1,
+                "y": 2
+            },
+            {
+                "x": 0,
+                "y": 2
+            },
+            {
+                "x": 1,
+                "y": 2
+            },
+            {
+                "x": 2,
+                "y": 2
+            },
+            {
+                "x": 3,
+                "y": 2
+            },
+            {
+                "x": -4,
+                "y": 3
+            },
+            {
+                "x": -3,
+                "y": 3
+            },
+            {
+                "x": -2,
+                "y": 3
+            },
+            {
+                "x": -1,
+                "y": 3
+            },
+            {
+                "x": 0,
+                "y": 3
+            },
+            {
+                "x": 1,
+                "y": 3
+            },
+            {
+                "x": 2,
+                "y": 3
+            },
+            {
+                "x": 3,
+                "y": 3
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -512,
+            "y": -512
+        },
+        "m_rectRightTop": {
+            "x": 512,
+            "y": 512
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "dung02_cdg020": {
+        "m_id": "dung02_cdg020",
+        "m_idNum": 562,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "dung02_cdg020",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 2.407104015350342,
+            "y": 20.478540420532227,
+            "z": -117.61499786376953
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "dung02_cdg020_art",
+            "exportedSceneConfigPath": "dung02_cdg020/dung02_cdg020_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "dung02_cdg021": {
+        "m_id": "dung02_cdg021",
+        "m_idNum": 556,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "dung02_cdg021",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 45.888301849365234,
+            "y": 69.11799621582031,
+            "z": 82.54971313476562
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 160,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "dung02_cdg021_art",
+            "exportedSceneConfigPath": "dung02_cdg021/dung02_cdg021_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
         },
         "m_waterStartAudio": "",
         "m_waterStopAudio": "",
@@ -58423,6 +59521,966 @@
         "m_waterStopAudio": "au_int_indie_dg016_water_stop",
         "m_enableFactoryBuildingSnowCoverage": false
     },
+    "indie_dg017": {
+        "m_id": "indie_dg017",
+        "m_idNum": 483,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_dg017",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -1.2000000476837158,
+            "y": -7.322400093078613,
+            "z": 40.66080093383789
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 273.2919006347656,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg017_art",
+            "exportedSceneConfigPath": "indie_dg017/indie_dg017_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -4,
+                "y": -4
+            },
+            {
+                "x": -3,
+                "y": -4
+            },
+            {
+                "x": -2,
+                "y": -4
+            },
+            {
+                "x": -1,
+                "y": -4
+            },
+            {
+                "x": 0,
+                "y": -4
+            },
+            {
+                "x": 1,
+                "y": -4
+            },
+            {
+                "x": 2,
+                "y": -4
+            },
+            {
+                "x": 3,
+                "y": -4
+            },
+            {
+                "x": -4,
+                "y": -3
+            },
+            {
+                "x": -3,
+                "y": -3
+            },
+            {
+                "x": -2,
+                "y": -3
+            },
+            {
+                "x": -1,
+                "y": -3
+            },
+            {
+                "x": 0,
+                "y": -3
+            },
+            {
+                "x": 1,
+                "y": -3
+            },
+            {
+                "x": 2,
+                "y": -3
+            },
+            {
+                "x": 3,
+                "y": -3
+            },
+            {
+                "x": -4,
+                "y": -2
+            },
+            {
+                "x": -3,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": 2,
+                "y": -2
+            },
+            {
+                "x": 3,
+                "y": -2
+            },
+            {
+                "x": -4,
+                "y": -1
+            },
+            {
+                "x": -3,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": 2,
+                "y": -1
+            },
+            {
+                "x": 3,
+                "y": -1
+            },
+            {
+                "x": -4,
+                "y": 0
+            },
+            {
+                "x": -3,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": 2,
+                "y": 0
+            },
+            {
+                "x": 3,
+                "y": 0
+            },
+            {
+                "x": -4,
+                "y": 1
+            },
+            {
+                "x": -3,
+                "y": 1
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            },
+            {
+                "x": 2,
+                "y": 1
+            },
+            {
+                "x": 3,
+                "y": 1
+            },
+            {
+                "x": -4,
+                "y": 2
+            },
+            {
+                "x": -3,
+                "y": 2
+            },
+            {
+                "x": -2,
+                "y": 2
+            },
+            {
+                "x": -1,
+                "y": 2
+            },
+            {
+                "x": 0,
+                "y": 2
+            },
+            {
+                "x": 1,
+                "y": 2
+            },
+            {
+                "x": 2,
+                "y": 2
+            },
+            {
+                "x": 3,
+                "y": 2
+            },
+            {
+                "x": -4,
+                "y": 3
+            },
+            {
+                "x": -3,
+                "y": 3
+            },
+            {
+                "x": -2,
+                "y": 3
+            },
+            {
+                "x": -1,
+                "y": 3
+            },
+            {
+                "x": 0,
+                "y": 3
+            },
+            {
+                "x": 1,
+                "y": 3
+            },
+            {
+                "x": 2,
+                "y": 3
+            },
+            {
+                "x": 3,
+                "y": 3
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -512,
+            "y": -512
+        },
+        "m_rectRightTop": {
+            "x": 512,
+            "y": 512
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_dg019": {
+        "m_id": "indie_dg019",
+        "m_idNum": 512,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_dg019",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -932.614990234375,
+            "y": 170.8607940673828,
+            "z": 108.1240005493164
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 48,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg019_art",
+            "exportedSceneConfigPath": "indie_dg019/indie_dg019_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -8,
+                "y": -1
+            },
+            {
+                "x": -8,
+                "y": 0
+            },
+            {
+                "x": -8,
+                "y": 1
+            },
+            {
+                "x": -8,
+                "y": 2
+            },
+            {
+                "x": -7,
+                "y": -1
+            },
+            {
+                "x": -7,
+                "y": 0
+            },
+            {
+                "x": -7,
+                "y": 1
+            },
+            {
+                "x": -7,
+                "y": 2
+            },
+            {
+                "x": -6,
+                "y": -1
+            },
+            {
+                "x": -6,
+                "y": 0
+            },
+            {
+                "x": -6,
+                "y": 1
+            },
+            {
+                "x": -6,
+                "y": 2
+            },
+            {
+                "x": -5,
+                "y": -1
+            },
+            {
+                "x": -5,
+                "y": 0
+            },
+            {
+                "x": -5,
+                "y": 1
+            },
+            {
+                "x": -5,
+                "y": 2
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -1024,
+            "y": -128
+        },
+        "m_rectRightTop": {
+            "x": -512,
+            "y": 384
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_dg020": {
+        "m_id": "indie_dg020",
+        "m_idNum": 513,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_dg020",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -1162.3050537109375,
+            "y": 283.2030029296875,
+            "z": -369.3450012207031
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": -45,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg020_art",
+            "exportedSceneConfigPath": "indie_dg020/indie_dg020_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -12,
+                "y": 0
+            },
+            {
+                "x": -12,
+                "y": -6
+            },
+            {
+                "x": -12,
+                "y": -5
+            },
+            {
+                "x": -12,
+                "y": -4
+            },
+            {
+                "x": -12,
+                "y": -3
+            },
+            {
+                "x": -12,
+                "y": -2
+            },
+            {
+                "x": -12,
+                "y": -1
+            },
+            {
+                "x": -11,
+                "y": -6
+            },
+            {
+                "x": -11,
+                "y": -5
+            },
+            {
+                "x": -11,
+                "y": -4
+            },
+            {
+                "x": -11,
+                "y": -3
+            },
+            {
+                "x": -11,
+                "y": -2
+            },
+            {
+                "x": -11,
+                "y": -1
+            },
+            {
+                "x": -11,
+                "y": 0
+            },
+            {
+                "x": -10,
+                "y": -6
+            },
+            {
+                "x": -10,
+                "y": -5
+            },
+            {
+                "x": -10,
+                "y": -4
+            },
+            {
+                "x": -10,
+                "y": -3
+            },
+            {
+                "x": -10,
+                "y": -2
+            },
+            {
+                "x": -10,
+                "y": -1
+            },
+            {
+                "x": -10,
+                "y": 0
+            },
+            {
+                "x": -9,
+                "y": -6
+            },
+            {
+                "x": -9,
+                "y": -5
+            },
+            {
+                "x": -9,
+                "y": -4
+            },
+            {
+                "x": -9,
+                "y": -3
+            },
+            {
+                "x": -9,
+                "y": -2
+            },
+            {
+                "x": -9,
+                "y": -1
+            },
+            {
+                "x": -9,
+                "y": 0
+            },
+            {
+                "x": -8,
+                "y": -6
+            },
+            {
+                "x": -8,
+                "y": -5
+            },
+            {
+                "x": -8,
+                "y": -4
+            },
+            {
+                "x": -8,
+                "y": -3
+            },
+            {
+                "x": -8,
+                "y": -2
+            },
+            {
+                "x": -8,
+                "y": -1
+            },
+            {
+                "x": -8,
+                "y": 0
+            },
+            {
+                "x": -7,
+                "y": -6
+            },
+            {
+                "x": -7,
+                "y": -5
+            },
+            {
+                "x": -7,
+                "y": -4
+            },
+            {
+                "x": -7,
+                "y": -3
+            },
+            {
+                "x": -7,
+                "y": -2
+            },
+            {
+                "x": -7,
+                "y": -1
+            },
+            {
+                "x": -7,
+                "y": 0
+            },
+            {
+                "x": -13,
+                "y": -6
+            },
+            {
+                "x": -13,
+                "y": -5
+            },
+            {
+                "x": -13,
+                "y": -4
+            },
+            {
+                "x": -13,
+                "y": -3
+            },
+            {
+                "x": -13,
+                "y": -2
+            },
+            {
+                "x": -13,
+                "y": -1
+            },
+            {
+                "x": -13,
+                "y": 0
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -1664,
+            "y": -768
+        },
+        "m_rectRightTop": {
+            "x": -768,
+            "y": 128
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_dg021": {
+        "m_id": "indie_dg021",
+        "m_idNum": 514,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_dg021",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 42.547000885009766,
+            "y": 406.8800048828125,
+            "z": -58.617000579833984
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg021_art",
+            "exportedSceneConfigPath": "indie_dg021/indie_dg021_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_dg031": {
+        "m_id": "indie_dg031",
+        "m_idNum": 658,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_dg031",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 42.547000885009766,
+            "y": 406.8800048828125,
+            "z": -58.617000579833984
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg021_art",
+            "exportedSceneConfigPath": "indie_dg021/indie_dg021_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": 1,
+                "y": 1
+            },
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": 0
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_dg036": {
+        "m_id": "indie_dg036",
+        "m_idNum": 695,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_dg036",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 6.236842155456543,
+            "y": 57.84756088256836,
+            "z": 47.74081039428711
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 262.9242858886719,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg017_art",
+            "exportedSceneConfigPath": "indie_dg017/indie_dg017_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -256,
+            "y": -256
+        },
+        "m_rectRightTop": {
+            "x": 256,
+            "y": 256
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
     "indie_hdg001": {
         "m_id": "indie_hdg001",
         "m_idNum": 283,
@@ -60544,6 +62602,2138 @@
         "m_rectRightTop": {
             "x": 128,
             "y": 128
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_hdg034": {
+        "m_id": "indie_hdg034",
+        "m_idNum": 563,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_hdg034",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": 441.8599853515625,
+            "y": 29.3799991607666,
+            "z": 605.8880004882812
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": -30.491390228271484,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "map01_lv006_art",
+            "exportedSceneConfigPath": "map01/map01_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -8,
+                "y": -8
+            },
+            {
+                "x": -7,
+                "y": -8
+            },
+            {
+                "x": -6,
+                "y": -8
+            },
+            {
+                "x": -5,
+                "y": -8
+            },
+            {
+                "x": -4,
+                "y": -8
+            },
+            {
+                "x": -3,
+                "y": -8
+            },
+            {
+                "x": -2,
+                "y": -8
+            },
+            {
+                "x": -1,
+                "y": -8
+            },
+            {
+                "x": 0,
+                "y": -8
+            },
+            {
+                "x": 1,
+                "y": -8
+            },
+            {
+                "x": 2,
+                "y": -8
+            },
+            {
+                "x": 3,
+                "y": -8
+            },
+            {
+                "x": 4,
+                "y": -8
+            },
+            {
+                "x": 5,
+                "y": -8
+            },
+            {
+                "x": 6,
+                "y": -8
+            },
+            {
+                "x": 7,
+                "y": -8
+            },
+            {
+                "x": -8,
+                "y": -7
+            },
+            {
+                "x": -7,
+                "y": -7
+            },
+            {
+                "x": -6,
+                "y": -7
+            },
+            {
+                "x": -5,
+                "y": -7
+            },
+            {
+                "x": -4,
+                "y": -7
+            },
+            {
+                "x": -3,
+                "y": -7
+            },
+            {
+                "x": -2,
+                "y": -7
+            },
+            {
+                "x": -1,
+                "y": -7
+            },
+            {
+                "x": 0,
+                "y": -7
+            },
+            {
+                "x": 1,
+                "y": -7
+            },
+            {
+                "x": 2,
+                "y": -7
+            },
+            {
+                "x": 3,
+                "y": -7
+            },
+            {
+                "x": 4,
+                "y": -7
+            },
+            {
+                "x": 5,
+                "y": -7
+            },
+            {
+                "x": 6,
+                "y": -7
+            },
+            {
+                "x": 7,
+                "y": -7
+            },
+            {
+                "x": -8,
+                "y": -6
+            },
+            {
+                "x": -7,
+                "y": -6
+            },
+            {
+                "x": -6,
+                "y": -6
+            },
+            {
+                "x": -5,
+                "y": -6
+            },
+            {
+                "x": -4,
+                "y": -6
+            },
+            {
+                "x": -3,
+                "y": -6
+            },
+            {
+                "x": -2,
+                "y": -6
+            },
+            {
+                "x": -1,
+                "y": -6
+            },
+            {
+                "x": 0,
+                "y": -6
+            },
+            {
+                "x": 1,
+                "y": -6
+            },
+            {
+                "x": 2,
+                "y": -6
+            },
+            {
+                "x": 3,
+                "y": -6
+            },
+            {
+                "x": 4,
+                "y": -6
+            },
+            {
+                "x": 5,
+                "y": -6
+            },
+            {
+                "x": 6,
+                "y": -6
+            },
+            {
+                "x": 7,
+                "y": -6
+            },
+            {
+                "x": -8,
+                "y": -5
+            },
+            {
+                "x": -7,
+                "y": -5
+            },
+            {
+                "x": -6,
+                "y": -5
+            },
+            {
+                "x": -5,
+                "y": -5
+            },
+            {
+                "x": -4,
+                "y": -5
+            },
+            {
+                "x": -3,
+                "y": -5
+            },
+            {
+                "x": -2,
+                "y": -5
+            },
+            {
+                "x": -1,
+                "y": -5
+            },
+            {
+                "x": 0,
+                "y": -5
+            },
+            {
+                "x": 1,
+                "y": -5
+            },
+            {
+                "x": 2,
+                "y": -5
+            },
+            {
+                "x": 3,
+                "y": -5
+            },
+            {
+                "x": 4,
+                "y": -5
+            },
+            {
+                "x": 5,
+                "y": -5
+            },
+            {
+                "x": 6,
+                "y": -5
+            },
+            {
+                "x": 7,
+                "y": -5
+            },
+            {
+                "x": -8,
+                "y": -4
+            },
+            {
+                "x": -7,
+                "y": -4
+            },
+            {
+                "x": -6,
+                "y": -4
+            },
+            {
+                "x": -5,
+                "y": -4
+            },
+            {
+                "x": -4,
+                "y": -4
+            },
+            {
+                "x": -3,
+                "y": -4
+            },
+            {
+                "x": -2,
+                "y": -4
+            },
+            {
+                "x": -1,
+                "y": -4
+            },
+            {
+                "x": 0,
+                "y": -4
+            },
+            {
+                "x": 1,
+                "y": -4
+            },
+            {
+                "x": 2,
+                "y": -4
+            },
+            {
+                "x": 3,
+                "y": -4
+            },
+            {
+                "x": 4,
+                "y": -4
+            },
+            {
+                "x": 5,
+                "y": -4
+            },
+            {
+                "x": 6,
+                "y": -4
+            },
+            {
+                "x": 7,
+                "y": -4
+            },
+            {
+                "x": -8,
+                "y": -3
+            },
+            {
+                "x": -7,
+                "y": -3
+            },
+            {
+                "x": -6,
+                "y": -3
+            },
+            {
+                "x": -5,
+                "y": -3
+            },
+            {
+                "x": -4,
+                "y": -3
+            },
+            {
+                "x": -3,
+                "y": -3
+            },
+            {
+                "x": -2,
+                "y": -3
+            },
+            {
+                "x": -1,
+                "y": -3
+            },
+            {
+                "x": 0,
+                "y": -3
+            },
+            {
+                "x": 1,
+                "y": -3
+            },
+            {
+                "x": 2,
+                "y": -3
+            },
+            {
+                "x": 3,
+                "y": -3
+            },
+            {
+                "x": 4,
+                "y": -3
+            },
+            {
+                "x": 5,
+                "y": -3
+            },
+            {
+                "x": 6,
+                "y": -3
+            },
+            {
+                "x": 7,
+                "y": -3
+            },
+            {
+                "x": -8,
+                "y": -2
+            },
+            {
+                "x": -7,
+                "y": -2
+            },
+            {
+                "x": -6,
+                "y": -2
+            },
+            {
+                "x": -5,
+                "y": -2
+            },
+            {
+                "x": -4,
+                "y": -2
+            },
+            {
+                "x": -3,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": 2,
+                "y": -2
+            },
+            {
+                "x": 3,
+                "y": -2
+            },
+            {
+                "x": 4,
+                "y": -2
+            },
+            {
+                "x": 5,
+                "y": -2
+            },
+            {
+                "x": 6,
+                "y": -2
+            },
+            {
+                "x": 7,
+                "y": -2
+            },
+            {
+                "x": -8,
+                "y": -1
+            },
+            {
+                "x": -7,
+                "y": -1
+            },
+            {
+                "x": -6,
+                "y": -1
+            },
+            {
+                "x": -5,
+                "y": -1
+            },
+            {
+                "x": -4,
+                "y": -1
+            },
+            {
+                "x": -3,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": 2,
+                "y": -1
+            },
+            {
+                "x": 3,
+                "y": -1
+            },
+            {
+                "x": 4,
+                "y": -1
+            },
+            {
+                "x": 5,
+                "y": -1
+            },
+            {
+                "x": 6,
+                "y": -1
+            },
+            {
+                "x": 7,
+                "y": -1
+            },
+            {
+                "x": -8,
+                "y": 0
+            },
+            {
+                "x": -7,
+                "y": 0
+            },
+            {
+                "x": -6,
+                "y": 0
+            },
+            {
+                "x": -5,
+                "y": 0
+            },
+            {
+                "x": -4,
+                "y": 0
+            },
+            {
+                "x": -3,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": 2,
+                "y": 0
+            },
+            {
+                "x": 3,
+                "y": 0
+            },
+            {
+                "x": 4,
+                "y": 0
+            },
+            {
+                "x": 5,
+                "y": 0
+            },
+            {
+                "x": 6,
+                "y": 0
+            },
+            {
+                "x": 7,
+                "y": 0
+            },
+            {
+                "x": -8,
+                "y": 1
+            },
+            {
+                "x": -7,
+                "y": 1
+            },
+            {
+                "x": -6,
+                "y": 1
+            },
+            {
+                "x": -5,
+                "y": 1
+            },
+            {
+                "x": -4,
+                "y": 1
+            },
+            {
+                "x": -3,
+                "y": 1
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            },
+            {
+                "x": 2,
+                "y": 1
+            },
+            {
+                "x": 3,
+                "y": 1
+            },
+            {
+                "x": 4,
+                "y": 1
+            },
+            {
+                "x": 5,
+                "y": 1
+            },
+            {
+                "x": 6,
+                "y": 1
+            },
+            {
+                "x": 7,
+                "y": 1
+            },
+            {
+                "x": -8,
+                "y": 2
+            },
+            {
+                "x": -7,
+                "y": 2
+            },
+            {
+                "x": -6,
+                "y": 2
+            },
+            {
+                "x": -5,
+                "y": 2
+            },
+            {
+                "x": -4,
+                "y": 2
+            },
+            {
+                "x": -3,
+                "y": 2
+            },
+            {
+                "x": -2,
+                "y": 2
+            },
+            {
+                "x": -1,
+                "y": 2
+            },
+            {
+                "x": 0,
+                "y": 2
+            },
+            {
+                "x": 1,
+                "y": 2
+            },
+            {
+                "x": 2,
+                "y": 2
+            },
+            {
+                "x": 3,
+                "y": 2
+            },
+            {
+                "x": 4,
+                "y": 2
+            },
+            {
+                "x": 5,
+                "y": 2
+            },
+            {
+                "x": 6,
+                "y": 2
+            },
+            {
+                "x": 7,
+                "y": 2
+            },
+            {
+                "x": -8,
+                "y": 3
+            },
+            {
+                "x": -7,
+                "y": 3
+            },
+            {
+                "x": -6,
+                "y": 3
+            },
+            {
+                "x": -5,
+                "y": 3
+            },
+            {
+                "x": -4,
+                "y": 3
+            },
+            {
+                "x": -3,
+                "y": 3
+            },
+            {
+                "x": -2,
+                "y": 3
+            },
+            {
+                "x": -1,
+                "y": 3
+            },
+            {
+                "x": 0,
+                "y": 3
+            },
+            {
+                "x": 1,
+                "y": 3
+            },
+            {
+                "x": 2,
+                "y": 3
+            },
+            {
+                "x": 3,
+                "y": 3
+            },
+            {
+                "x": 4,
+                "y": 3
+            },
+            {
+                "x": 5,
+                "y": 3
+            },
+            {
+                "x": 6,
+                "y": 3
+            },
+            {
+                "x": 7,
+                "y": 3
+            },
+            {
+                "x": -8,
+                "y": 4
+            },
+            {
+                "x": -7,
+                "y": 4
+            },
+            {
+                "x": -6,
+                "y": 4
+            },
+            {
+                "x": -5,
+                "y": 4
+            },
+            {
+                "x": -4,
+                "y": 4
+            },
+            {
+                "x": -3,
+                "y": 4
+            },
+            {
+                "x": -2,
+                "y": 4
+            },
+            {
+                "x": -1,
+                "y": 4
+            },
+            {
+                "x": 0,
+                "y": 4
+            },
+            {
+                "x": 1,
+                "y": 4
+            },
+            {
+                "x": 2,
+                "y": 4
+            },
+            {
+                "x": 3,
+                "y": 4
+            },
+            {
+                "x": 4,
+                "y": 4
+            },
+            {
+                "x": 5,
+                "y": 4
+            },
+            {
+                "x": 6,
+                "y": 4
+            },
+            {
+                "x": 7,
+                "y": 4
+            },
+            {
+                "x": -8,
+                "y": 5
+            },
+            {
+                "x": -7,
+                "y": 5
+            },
+            {
+                "x": -6,
+                "y": 5
+            },
+            {
+                "x": -5,
+                "y": 5
+            },
+            {
+                "x": -4,
+                "y": 5
+            },
+            {
+                "x": -3,
+                "y": 5
+            },
+            {
+                "x": -2,
+                "y": 5
+            },
+            {
+                "x": -1,
+                "y": 5
+            },
+            {
+                "x": 0,
+                "y": 5
+            },
+            {
+                "x": 1,
+                "y": 5
+            },
+            {
+                "x": 2,
+                "y": 5
+            },
+            {
+                "x": 3,
+                "y": 5
+            },
+            {
+                "x": 4,
+                "y": 5
+            },
+            {
+                "x": 5,
+                "y": 5
+            },
+            {
+                "x": 6,
+                "y": 5
+            },
+            {
+                "x": 7,
+                "y": 5
+            },
+            {
+                "x": -8,
+                "y": 6
+            },
+            {
+                "x": -7,
+                "y": 6
+            },
+            {
+                "x": -6,
+                "y": 6
+            },
+            {
+                "x": -5,
+                "y": 6
+            },
+            {
+                "x": -4,
+                "y": 6
+            },
+            {
+                "x": -3,
+                "y": 6
+            },
+            {
+                "x": -2,
+                "y": 6
+            },
+            {
+                "x": -1,
+                "y": 6
+            },
+            {
+                "x": 0,
+                "y": 6
+            },
+            {
+                "x": 1,
+                "y": 6
+            },
+            {
+                "x": 2,
+                "y": 6
+            },
+            {
+                "x": 3,
+                "y": 6
+            },
+            {
+                "x": 4,
+                "y": 6
+            },
+            {
+                "x": 5,
+                "y": 6
+            },
+            {
+                "x": 6,
+                "y": 6
+            },
+            {
+                "x": 7,
+                "y": 6
+            },
+            {
+                "x": -8,
+                "y": 7
+            },
+            {
+                "x": -7,
+                "y": 7
+            },
+            {
+                "x": -6,
+                "y": 7
+            },
+            {
+                "x": -5,
+                "y": 7
+            },
+            {
+                "x": -4,
+                "y": 7
+            },
+            {
+                "x": -3,
+                "y": 7
+            },
+            {
+                "x": -2,
+                "y": 7
+            },
+            {
+                "x": -1,
+                "y": 7
+            },
+            {
+                "x": 0,
+                "y": 7
+            },
+            {
+                "x": 1,
+                "y": 7
+            },
+            {
+                "x": 2,
+                "y": 7
+            },
+            {
+                "x": 3,
+                "y": 7
+            },
+            {
+                "x": 4,
+                "y": 7
+            },
+            {
+                "x": 5,
+                "y": 7
+            },
+            {
+                "x": 6,
+                "y": 7
+            },
+            {
+                "x": 7,
+                "y": 7
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -1024,
+            "y": -1024
+        },
+        "m_rectRightTop": {
+            "x": 1024,
+            "y": 1024
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "indie_hdg035": {
+        "m_id": "indie_hdg035",
+        "m_idNum": 567,
+        "m_scope": 1,
+        "m_isSeamless": false,
+        "m_mapIdStr": "indie_hdg035",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -32.99399948120117,
+            "y": 0,
+            "z": 294.2799987792969
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "indie_dg006_art",
+            "exportedSceneConfigPath": "indie_dg006/indie_dg006_art_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -8,
+                "y": -8
+            },
+            {
+                "x": -7,
+                "y": -8
+            },
+            {
+                "x": -6,
+                "y": -8
+            },
+            {
+                "x": -5,
+                "y": -8
+            },
+            {
+                "x": -4,
+                "y": -8
+            },
+            {
+                "x": -3,
+                "y": -8
+            },
+            {
+                "x": -2,
+                "y": -8
+            },
+            {
+                "x": -1,
+                "y": -8
+            },
+            {
+                "x": 0,
+                "y": -8
+            },
+            {
+                "x": 1,
+                "y": -8
+            },
+            {
+                "x": 2,
+                "y": -8
+            },
+            {
+                "x": 3,
+                "y": -8
+            },
+            {
+                "x": 4,
+                "y": -8
+            },
+            {
+                "x": 5,
+                "y": -8
+            },
+            {
+                "x": 6,
+                "y": -8
+            },
+            {
+                "x": 7,
+                "y": -8
+            },
+            {
+                "x": -8,
+                "y": -7
+            },
+            {
+                "x": -7,
+                "y": -7
+            },
+            {
+                "x": -6,
+                "y": -7
+            },
+            {
+                "x": -5,
+                "y": -7
+            },
+            {
+                "x": -4,
+                "y": -7
+            },
+            {
+                "x": -3,
+                "y": -7
+            },
+            {
+                "x": -2,
+                "y": -7
+            },
+            {
+                "x": -1,
+                "y": -7
+            },
+            {
+                "x": 0,
+                "y": -7
+            },
+            {
+                "x": 1,
+                "y": -7
+            },
+            {
+                "x": 2,
+                "y": -7
+            },
+            {
+                "x": 3,
+                "y": -7
+            },
+            {
+                "x": 4,
+                "y": -7
+            },
+            {
+                "x": 5,
+                "y": -7
+            },
+            {
+                "x": 6,
+                "y": -7
+            },
+            {
+                "x": 7,
+                "y": -7
+            },
+            {
+                "x": -8,
+                "y": -6
+            },
+            {
+                "x": -7,
+                "y": -6
+            },
+            {
+                "x": -6,
+                "y": -6
+            },
+            {
+                "x": -5,
+                "y": -6
+            },
+            {
+                "x": -4,
+                "y": -6
+            },
+            {
+                "x": -3,
+                "y": -6
+            },
+            {
+                "x": -2,
+                "y": -6
+            },
+            {
+                "x": -1,
+                "y": -6
+            },
+            {
+                "x": 0,
+                "y": -6
+            },
+            {
+                "x": 1,
+                "y": -6
+            },
+            {
+                "x": 2,
+                "y": -6
+            },
+            {
+                "x": 3,
+                "y": -6
+            },
+            {
+                "x": 4,
+                "y": -6
+            },
+            {
+                "x": 5,
+                "y": -6
+            },
+            {
+                "x": 6,
+                "y": -6
+            },
+            {
+                "x": 7,
+                "y": -6
+            },
+            {
+                "x": -8,
+                "y": -5
+            },
+            {
+                "x": -7,
+                "y": -5
+            },
+            {
+                "x": -6,
+                "y": -5
+            },
+            {
+                "x": -5,
+                "y": -5
+            },
+            {
+                "x": -4,
+                "y": -5
+            },
+            {
+                "x": -3,
+                "y": -5
+            },
+            {
+                "x": -2,
+                "y": -5
+            },
+            {
+                "x": -1,
+                "y": -5
+            },
+            {
+                "x": 0,
+                "y": -5
+            },
+            {
+                "x": 1,
+                "y": -5
+            },
+            {
+                "x": 2,
+                "y": -5
+            },
+            {
+                "x": 3,
+                "y": -5
+            },
+            {
+                "x": 4,
+                "y": -5
+            },
+            {
+                "x": 5,
+                "y": -5
+            },
+            {
+                "x": 6,
+                "y": -5
+            },
+            {
+                "x": 7,
+                "y": -5
+            },
+            {
+                "x": -8,
+                "y": -4
+            },
+            {
+                "x": -7,
+                "y": -4
+            },
+            {
+                "x": -6,
+                "y": -4
+            },
+            {
+                "x": -5,
+                "y": -4
+            },
+            {
+                "x": -4,
+                "y": -4
+            },
+            {
+                "x": -3,
+                "y": -4
+            },
+            {
+                "x": -2,
+                "y": -4
+            },
+            {
+                "x": -1,
+                "y": -4
+            },
+            {
+                "x": 0,
+                "y": -4
+            },
+            {
+                "x": 1,
+                "y": -4
+            },
+            {
+                "x": 2,
+                "y": -4
+            },
+            {
+                "x": 3,
+                "y": -4
+            },
+            {
+                "x": 4,
+                "y": -4
+            },
+            {
+                "x": 5,
+                "y": -4
+            },
+            {
+                "x": 6,
+                "y": -4
+            },
+            {
+                "x": 7,
+                "y": -4
+            },
+            {
+                "x": -8,
+                "y": -3
+            },
+            {
+                "x": -7,
+                "y": -3
+            },
+            {
+                "x": -6,
+                "y": -3
+            },
+            {
+                "x": -5,
+                "y": -3
+            },
+            {
+                "x": -4,
+                "y": -3
+            },
+            {
+                "x": -3,
+                "y": -3
+            },
+            {
+                "x": -2,
+                "y": -3
+            },
+            {
+                "x": -1,
+                "y": -3
+            },
+            {
+                "x": 0,
+                "y": -3
+            },
+            {
+                "x": 1,
+                "y": -3
+            },
+            {
+                "x": 2,
+                "y": -3
+            },
+            {
+                "x": 3,
+                "y": -3
+            },
+            {
+                "x": 4,
+                "y": -3
+            },
+            {
+                "x": 5,
+                "y": -3
+            },
+            {
+                "x": 6,
+                "y": -3
+            },
+            {
+                "x": 7,
+                "y": -3
+            },
+            {
+                "x": -8,
+                "y": -2
+            },
+            {
+                "x": -7,
+                "y": -2
+            },
+            {
+                "x": -6,
+                "y": -2
+            },
+            {
+                "x": -5,
+                "y": -2
+            },
+            {
+                "x": -4,
+                "y": -2
+            },
+            {
+                "x": -3,
+                "y": -2
+            },
+            {
+                "x": -2,
+                "y": -2
+            },
+            {
+                "x": -1,
+                "y": -2
+            },
+            {
+                "x": 0,
+                "y": -2
+            },
+            {
+                "x": 1,
+                "y": -2
+            },
+            {
+                "x": 2,
+                "y": -2
+            },
+            {
+                "x": 3,
+                "y": -2
+            },
+            {
+                "x": 4,
+                "y": -2
+            },
+            {
+                "x": 5,
+                "y": -2
+            },
+            {
+                "x": 6,
+                "y": -2
+            },
+            {
+                "x": 7,
+                "y": -2
+            },
+            {
+                "x": -8,
+                "y": -1
+            },
+            {
+                "x": -7,
+                "y": -1
+            },
+            {
+                "x": -6,
+                "y": -1
+            },
+            {
+                "x": -5,
+                "y": -1
+            },
+            {
+                "x": -4,
+                "y": -1
+            },
+            {
+                "x": -3,
+                "y": -1
+            },
+            {
+                "x": -2,
+                "y": -1
+            },
+            {
+                "x": -1,
+                "y": -1
+            },
+            {
+                "x": 0,
+                "y": -1
+            },
+            {
+                "x": 1,
+                "y": -1
+            },
+            {
+                "x": 2,
+                "y": -1
+            },
+            {
+                "x": 3,
+                "y": -1
+            },
+            {
+                "x": 4,
+                "y": -1
+            },
+            {
+                "x": 5,
+                "y": -1
+            },
+            {
+                "x": 6,
+                "y": -1
+            },
+            {
+                "x": 7,
+                "y": -1
+            },
+            {
+                "x": -8,
+                "y": 0
+            },
+            {
+                "x": -7,
+                "y": 0
+            },
+            {
+                "x": -6,
+                "y": 0
+            },
+            {
+                "x": -5,
+                "y": 0
+            },
+            {
+                "x": -4,
+                "y": 0
+            },
+            {
+                "x": -3,
+                "y": 0
+            },
+            {
+                "x": -2,
+                "y": 0
+            },
+            {
+                "x": -1,
+                "y": 0
+            },
+            {
+                "x": 0,
+                "y": 0
+            },
+            {
+                "x": 1,
+                "y": 0
+            },
+            {
+                "x": 2,
+                "y": 0
+            },
+            {
+                "x": 3,
+                "y": 0
+            },
+            {
+                "x": 4,
+                "y": 0
+            },
+            {
+                "x": 5,
+                "y": 0
+            },
+            {
+                "x": 6,
+                "y": 0
+            },
+            {
+                "x": 7,
+                "y": 0
+            },
+            {
+                "x": -8,
+                "y": 1
+            },
+            {
+                "x": -7,
+                "y": 1
+            },
+            {
+                "x": -6,
+                "y": 1
+            },
+            {
+                "x": -5,
+                "y": 1
+            },
+            {
+                "x": -4,
+                "y": 1
+            },
+            {
+                "x": -3,
+                "y": 1
+            },
+            {
+                "x": -2,
+                "y": 1
+            },
+            {
+                "x": -1,
+                "y": 1
+            },
+            {
+                "x": 0,
+                "y": 1
+            },
+            {
+                "x": 1,
+                "y": 1
+            },
+            {
+                "x": 2,
+                "y": 1
+            },
+            {
+                "x": 3,
+                "y": 1
+            },
+            {
+                "x": 4,
+                "y": 1
+            },
+            {
+                "x": 5,
+                "y": 1
+            },
+            {
+                "x": 6,
+                "y": 1
+            },
+            {
+                "x": 7,
+                "y": 1
+            },
+            {
+                "x": -8,
+                "y": 2
+            },
+            {
+                "x": -7,
+                "y": 2
+            },
+            {
+                "x": -6,
+                "y": 2
+            },
+            {
+                "x": -5,
+                "y": 2
+            },
+            {
+                "x": -4,
+                "y": 2
+            },
+            {
+                "x": -3,
+                "y": 2
+            },
+            {
+                "x": -2,
+                "y": 2
+            },
+            {
+                "x": -1,
+                "y": 2
+            },
+            {
+                "x": 0,
+                "y": 2
+            },
+            {
+                "x": 1,
+                "y": 2
+            },
+            {
+                "x": 2,
+                "y": 2
+            },
+            {
+                "x": 3,
+                "y": 2
+            },
+            {
+                "x": 4,
+                "y": 2
+            },
+            {
+                "x": 5,
+                "y": 2
+            },
+            {
+                "x": 6,
+                "y": 2
+            },
+            {
+                "x": 7,
+                "y": 2
+            },
+            {
+                "x": -8,
+                "y": 3
+            },
+            {
+                "x": -7,
+                "y": 3
+            },
+            {
+                "x": -6,
+                "y": 3
+            },
+            {
+                "x": -5,
+                "y": 3
+            },
+            {
+                "x": -4,
+                "y": 3
+            },
+            {
+                "x": -3,
+                "y": 3
+            },
+            {
+                "x": -2,
+                "y": 3
+            },
+            {
+                "x": -1,
+                "y": 3
+            },
+            {
+                "x": 0,
+                "y": 3
+            },
+            {
+                "x": 1,
+                "y": 3
+            },
+            {
+                "x": 2,
+                "y": 3
+            },
+            {
+                "x": 3,
+                "y": 3
+            },
+            {
+                "x": 4,
+                "y": 3
+            },
+            {
+                "x": 5,
+                "y": 3
+            },
+            {
+                "x": 6,
+                "y": 3
+            },
+            {
+                "x": 7,
+                "y": 3
+            },
+            {
+                "x": -8,
+                "y": 4
+            },
+            {
+                "x": -7,
+                "y": 4
+            },
+            {
+                "x": -6,
+                "y": 4
+            },
+            {
+                "x": -5,
+                "y": 4
+            },
+            {
+                "x": -4,
+                "y": 4
+            },
+            {
+                "x": -3,
+                "y": 4
+            },
+            {
+                "x": -2,
+                "y": 4
+            },
+            {
+                "x": -1,
+                "y": 4
+            },
+            {
+                "x": 0,
+                "y": 4
+            },
+            {
+                "x": 1,
+                "y": 4
+            },
+            {
+                "x": 2,
+                "y": 4
+            },
+            {
+                "x": 3,
+                "y": 4
+            },
+            {
+                "x": 4,
+                "y": 4
+            },
+            {
+                "x": 5,
+                "y": 4
+            },
+            {
+                "x": 6,
+                "y": 4
+            },
+            {
+                "x": 7,
+                "y": 4
+            },
+            {
+                "x": -8,
+                "y": 5
+            },
+            {
+                "x": -7,
+                "y": 5
+            },
+            {
+                "x": -6,
+                "y": 5
+            },
+            {
+                "x": -5,
+                "y": 5
+            },
+            {
+                "x": -4,
+                "y": 5
+            },
+            {
+                "x": -3,
+                "y": 5
+            },
+            {
+                "x": -2,
+                "y": 5
+            },
+            {
+                "x": -1,
+                "y": 5
+            },
+            {
+                "x": 0,
+                "y": 5
+            },
+            {
+                "x": 1,
+                "y": 5
+            },
+            {
+                "x": 2,
+                "y": 5
+            },
+            {
+                "x": 3,
+                "y": 5
+            },
+            {
+                "x": 4,
+                "y": 5
+            },
+            {
+                "x": 5,
+                "y": 5
+            },
+            {
+                "x": 6,
+                "y": 5
+            },
+            {
+                "x": 7,
+                "y": 5
+            },
+            {
+                "x": -8,
+                "y": 6
+            },
+            {
+                "x": -7,
+                "y": 6
+            },
+            {
+                "x": -6,
+                "y": 6
+            },
+            {
+                "x": -5,
+                "y": 6
+            },
+            {
+                "x": -4,
+                "y": 6
+            },
+            {
+                "x": -3,
+                "y": 6
+            },
+            {
+                "x": -2,
+                "y": 6
+            },
+            {
+                "x": -1,
+                "y": 6
+            },
+            {
+                "x": 0,
+                "y": 6
+            },
+            {
+                "x": 1,
+                "y": 6
+            },
+            {
+                "x": 2,
+                "y": 6
+            },
+            {
+                "x": 3,
+                "y": 6
+            },
+            {
+                "x": 4,
+                "y": 6
+            },
+            {
+                "x": 5,
+                "y": 6
+            },
+            {
+                "x": 6,
+                "y": 6
+            },
+            {
+                "x": 7,
+                "y": 6
+            },
+            {
+                "x": -8,
+                "y": 7
+            },
+            {
+                "x": -7,
+                "y": 7
+            },
+            {
+                "x": -6,
+                "y": 7
+            },
+            {
+                "x": -5,
+                "y": 7
+            },
+            {
+                "x": -4,
+                "y": 7
+            },
+            {
+                "x": -3,
+                "y": 7
+            },
+            {
+                "x": -2,
+                "y": 7
+            },
+            {
+                "x": -1,
+                "y": 7
+            },
+            {
+                "x": 0,
+                "y": 7
+            },
+            {
+                "x": 1,
+                "y": 7
+            },
+            {
+                "x": 2,
+                "y": 7
+            },
+            {
+                "x": 3,
+                "y": 7
+            },
+            {
+                "x": 4,
+                "y": 7
+            },
+            {
+                "x": 5,
+                "y": 7
+            },
+            {
+                "x": 6,
+                "y": 7
+            },
+            {
+                "x": 7,
+                "y": 7
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -1024,
+            "y": -1024
+        },
+        "m_rectRightTop": {
+            "x": 1024,
+            "y": 1024
         },
         "m_waterStartAudio": "",
         "m_waterStopAudio": "",
@@ -62757,8 +66947,8 @@
             "x": -512,
             "y": 384
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv003": {
@@ -62847,8 +67037,8 @@
             "x": 512,
             "y": -512
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv005": {
@@ -62969,8 +67159,8 @@
             "x": 896,
             "y": 0
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv006": {
@@ -63119,8 +67309,8 @@
             "x": 896,
             "y": 768
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv007": {
@@ -63975,8 +68165,8 @@
             "x": 128,
             "y": -768
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map02_lv004": {
@@ -64141,8 +68331,8 @@
             "x": -1152,
             "y": -896
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map02_lv005": {
@@ -64251,8 +68441,8 @@
             "x": -128,
             "y": 0
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map02_lv006": {
@@ -64373,8 +68563,8 @@
             "x": 512,
             "y": -1536
         },
-        "m_waterStartAudio": "",
-        "m_waterStopAudio": "",
+        "m_waterStartAudio": null,
+        "m_waterStopAudio": null,
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map02_lv007": {
@@ -65072,6 +69262,148 @@
         "m_rectRightTop": {
             "x": 1664,
             "y": 1536
+        },
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
+        "m_enableFactoryBuildingSnowCoverage": false
+    },
+    "map02_lv011": {
+        "m_id": "map02_lv011",
+        "m_idNum": 422,
+        "m_scope": 1,
+        "m_isSeamless": true,
+        "m_mapIdStr": "map02",
+        "m_isDimensionLevel": false,
+        "m_dimensionSourceLevelId": "",
+        "m_startPos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_playerInitPos": {
+            "x": -1422.3399658203125,
+            "y": 279.3800048828125,
+            "z": -1713.1800537109375
+        },
+        "m_playerInitRot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "m_defaultState": {
+            "name": "default",
+            "sourceSceneName": "map02_lv011_art",
+            "exportedSceneConfigPath": "map02/map02_streaming.asset"
+        },
+        "m_levelGrids": [
+            {
+                "x": -16,
+                "y": -16
+            },
+            {
+                "x": -15,
+                "y": -16
+            },
+            {
+                "x": -14,
+                "y": -16
+            },
+            {
+                "x": -13,
+                "y": -16
+            },
+            {
+                "x": -12,
+                "y": -16
+            },
+            {
+                "x": -11,
+                "y": -16
+            },
+            {
+                "x": -16,
+                "y": -15
+            },
+            {
+                "x": -15,
+                "y": -15
+            },
+            {
+                "x": -14,
+                "y": -15
+            },
+            {
+                "x": -13,
+                "y": -15
+            },
+            {
+                "x": -12,
+                "y": -15
+            },
+            {
+                "x": -11,
+                "y": -15
+            },
+            {
+                "x": -16,
+                "y": -14
+            },
+            {
+                "x": -15,
+                "y": -14
+            },
+            {
+                "x": -14,
+                "y": -14
+            },
+            {
+                "x": -13,
+                "y": -14
+            },
+            {
+                "x": -12,
+                "y": -14
+            },
+            {
+                "x": -16,
+                "y": -13
+            },
+            {
+                "x": -15,
+                "y": -13
+            },
+            {
+                "x": -14,
+                "y": -13
+            },
+            {
+                "x": -13,
+                "y": -13
+            },
+            {
+                "x": -16,
+                "y": -12
+            },
+            {
+                "x": -15,
+                "y": -12
+            },
+            {
+                "x": -14,
+                "y": -12
+            },
+            {
+                "x": -16,
+                "y": -11
+            }
+        ],
+        "m_rectLeftBottom": {
+            "x": -2048,
+            "y": -2048
+        },
+        "m_rectRightTop": {
+            "x": -1280,
+            "y": -1280
         },
         "m_waterStartAudio": "",
         "m_waterStopAudio": "",

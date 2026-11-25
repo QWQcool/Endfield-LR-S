@@ -35,7 +35,7 @@ pub fn getRemoteGameConfig(io: Io, gpa: Allocator, request: *Request) routes.Err
 
     const content = switch (desired_config) {
         .game_config => try std.fmt.allocPrint(arena, "{f}", .{std.json.fmt(RemoteGameCfg{
-            .enableHotUpdate = false,
+            .enableHotUpdate = true,
             .mockLogin = true,
         }, .{})}),
         .network_config => try std.fmt.allocPrint(arena, "{f}", .{std.json.fmt(RemoteNetworkCfg{
