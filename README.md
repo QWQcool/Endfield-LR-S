@@ -29,7 +29,7 @@ zig build run-gamesv -Doptimize=ReleaseSmall
 ```
 
 ### Logging in
-Currently supported client version is `1.6.4`, you can get it from 3rd party sources.
+Currently supported client version is `1.7.2`, you can get it from 3rd party sources.
 
 Next, you have to apply the necessary [client patch](https://git.xeondev.com/LR/C). It allows you to connect to the local server.
 
