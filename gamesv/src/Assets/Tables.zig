@@ -6,6 +6,7 @@ const Io = std.Io;
 const Allocator = std.mem.Allocator;
 const ArenaAllocator = std.heap.ArenaAllocator;
 const StringArrayHashMap = std.StringArrayHashMapUnmanaged;
+const ArrayHashMap = std.AutoArrayHashMapUnmanaged;
 
 const log = std.log.scoped(.tables);
 
@@ -17,6 +18,7 @@ pub const DomainData = @import("Tables/DomainData.zig");
 pub const MapPointData = @import("Tables/MapPointData.zig");
 pub const EnemyAttributeTemplateData = @import("Tables/EnemyAttributeTemplateData.zig");
 pub const CharGrowthData = @import("Tables/CharGrowthData.zig");
+pub const CharBreakStageData = @import("Tables/CharBreakStageData.zig");
 
 pub const StrToNum = struct {
     pub const file = "StrIdNumTable.json";
@@ -38,6 +40,7 @@ domain_data: StringArrayHashMap(DomainData),
 track_map_point: StringArrayHashMap(MapPointData),
 enemy_attribute_template: StringArrayHashMap(EnemyAttributeTemplateData),
 char_growth: StringArrayHashMap(CharGrowthData),
+char_break_stage: ArrayHashMap(u32, CharBreakStageData),
 
 pub const LoadError = error{
     NotStarted,
@@ -119,13 +122,16 @@ pub fn load(io: Io, gpa: Allocator) (error{LoadFailed} || Io.Cancelable)!Owned {
 
 fn Loader(comptime Table: type) type {
     return struct {
+        const Key = @FieldType(Table.KV, "key");
+        const Value = @FieldType(Table.KV, "value");
+
+        const Wrapper = if (Key == []const u8) StringTable(Value) else IntTable(Key, Value);
+
         pub fn startLoading(
             result: *LoadError!Table,
             io: Io,
             arena: Allocator,
         ) Io.Cancelable!void {
-            const Value = @FieldType(Table.KV, "value");
-
             const file = Io.Dir.cwd().openFile(io, "assets/tables/" ++ Value.file, .{}) catch |err| switch (err) {
                 error.Canceled => return error.Canceled,
                 else => {
@@ -143,7 +149,7 @@ fn Loader(comptime Table: type) type {
             defer json_reader.deinit();
 
             if (json.parseFromTokenSourceLeaky(
-                StringTable(Value),
+                Wrapper,
                 arena,
                 &json_reader,
                 .{ .ignore_unknown_fields = true },
