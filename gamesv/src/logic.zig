@@ -7,3 +7,4 @@ pub const systems = @import("logic/systems.zig");
 pub const queries = @import("logic/queries.zig");
 pub const Level = @import("logic/Level.zig");
 pub const attrs = @import("logic/attrs.zig");
+pub const talents = @import("logic/talents.zig");

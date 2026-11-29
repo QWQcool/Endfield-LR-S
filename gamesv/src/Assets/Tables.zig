@@ -16,6 +16,7 @@ pub const CharWpnRecommendData = @import("Tables/CharWpnRecommendData.zig");
 pub const DomainData = @import("Tables/DomainData.zig");
 pub const MapPointData = @import("Tables/MapPointData.zig");
 pub const EnemyAttributeTemplateData = @import("Tables/EnemyAttributeTemplateData.zig");
+pub const CharGrowthData = @import("Tables/CharGrowthData.zig");
 
 pub const StrToNum = struct {
     pub const file = "StrIdNumTable.json";
@@ -36,6 +37,7 @@ char_wpn_recommend: StringArrayHashMap(CharWpnRecommendData),
 domain_data: StringArrayHashMap(DomainData),
 track_map_point: StringArrayHashMap(MapPointData),
 enemy_attribute_template: StringArrayHashMap(EnemyAttributeTemplateData),
+char_growth: StringArrayHashMap(CharGrowthData),
 
 pub const LoadError = error{
     NotStarted,
