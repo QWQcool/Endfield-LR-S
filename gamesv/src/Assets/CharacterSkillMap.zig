@@ -27,18 +27,23 @@ pub fn init(arena: Allocator, tables: *const Tables) !CharacterSkillMap {
         var attack_skill: ?[]const u8 = null;
         var ultimate_skill: ?[]const u8 = null;
 
-        for (tables.skill_patch.keys()) |skill_id| {
+        const growth_data = tables.char_growth.get(char_id) orelse {
+            log.err("no growth data for {s}", .{char_id});
+            return error.MalformedData;
+        };
+
+        for (growth_data.skillGroupMap) |pair| {
+            const skill_id = pair.Key;
+            const skill_type = pair.Value.skillGroupType;
+
             if (std.mem.startsWith(u8, skill_id, char_id)) {
                 try skill_ids.append(arena, skill_id);
 
-                if (std.mem.find(u8, skill_id, "normal_skill") != null or std.mem.find(u8, skill_id, "normalskill") != null) {
-                    normal_skill = skill_id;
-                } else if (std.mem.find(u8, skill_id, "combo_skill") != null or std.mem.find(u8, skill_id, "combo_") != null) {
-                    combo_skill = skill_id;
-                } else if (std.mem.find(u8, skill_id, "ultimate_skill") != null) {
-                    ultimate_skill = skill_id;
-                } else if (std.mem.find(u8, skill_id, "_attack1") != null) {
-                    attack_skill = skill_id;
+                switch (skill_type) {
+                    .normal_attack => attack_skill = skill_id,
+                    .normal_skill => normal_skill = skill_id,
+                    .combo_skill => combo_skill = skill_id,
+                    .ultimate_skill => ultimate_skill = skill_id,
                 }
             }
         }
