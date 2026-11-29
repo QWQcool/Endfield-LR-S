@@ -55,6 +55,10 @@ pub fn syncCharBag(
         const template_id = assets.numToStr(.char_id, chars.items(.template_id)[i]) orelse continue;
         const skills = assets.char_skill_map.map.getPtr(template_id).?;
 
+        const growth = assets.table(.char_growth).get(template_id) orelse continue;
+        const talents = chars.items(.talent_nodes)[i];
+        const nodes = try unlockedTalentNodes(arena.interface, growth, talents);
+
         var char_info: pb.CHAR_INFO = .{
             .objid = index.objectId(),
             .templateid = template_id,
@@ -74,7 +78,12 @@ pub fn syncCharBag(
                 .ultimate_skill = skills.ultimate_skill,
                 .disp_normal_attack_skill = skills.attack_skill,
             },
-            .talent = .{},
+            .talent = .{
+                .attr_nodes = nodes.attrs,
+                .latest_break_node = latestBreakNode(growth, talents.char_break),
+                .latest_factory_skill_nodes = nodes.factory_skills,
+                .latest_passive_skill_nodes = nodes.passive_skills,
+            },
             .battle_mgr_info = .{
                 .msg_generation = @truncate(index.objectId()),
                 .battle_inst_id = @truncate(index.objectId()),
@@ -97,4 +106,51 @@ pub fn syncCharBag(
     }
 
     try session.send(sync_char_bag);
+}
+
+fn latestBreakNode(growth: Assets.Tables.CharGrowthData, breakStage: u4) []const u8 {
+    var best: []const u8 = "";
+    var best_stage: u32 = 0;
+
+    for (growth.charBreakCostMap) |pair| {
+        const node = pair.Value;
+        if (node.nodeType != .char_break) continue;
+
+        const stage: u32 = @intCast(node.breakStage);
+        if (stage <= breakStage and stage > best_stage) {
+            best_stage = stage;
+            best = node.nodeId;
+        }
+    }
+
+    return best;
+}
+
+const UnlockedTalentNodes = struct {
+    attrs: std.ArrayList([]const u8) = .empty,
+    passive_skills: std.ArrayList([]const u8) = .empty,
+    factory_skills: std.ArrayList([]const u8) = .empty,
+};
+
+fn unlockedTalentNodes(
+    arena: std.mem.Allocator,
+    growth: Assets.Tables.CharGrowthData,
+    talent_nodes: Player.CharBag.Char.Talents,
+) !UnlockedTalentNodes {
+    var nodes: UnlockedTalentNodes = .{};
+
+    for (growth.talentNodeMap) |pair| {
+        const node = pair.Value;
+        switch (node.nodeType) {
+            .attr => if (node.attributeNodeInfo.breakStage <= talent_nodes.attr)
+                try nodes.attrs.append(arena, node.nodeId),
+            .passive_skill => if (node.passiveSkillNodeInfo.breakStage <= talent_nodes.passive_skill)
+                try nodes.passive_skills.append(arena, node.nodeId),
+            .factory_skill => if (node.factorySkillNodeInfo.breakStage <= talent_nodes.factory_skill)
+                try nodes.factory_skills.append(arena, node.nodeId),
+            else => {},
+        }
+    }
+
+    return nodes;
 }

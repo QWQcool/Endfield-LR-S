@@ -290,19 +290,25 @@ fn createDefaultCharBagComponent(
             @as(u64, @intCast(item_bag.weapon_depot.len - 1)),
         ));
 
-        const hp = for (char_data.attributes[0].Attribute.attrs) |attr| {
+        const level = 90;
+
+        if (level >= char_data.attributes.len) return error.MalformedCharAttributes;
+
+        const hp = for (char_data.attributes[level - 1].Attribute.attrs) |attr| {
             if (attr.attrType == .max_hp)
                 break attr.attrValue;
         } else 100;
 
-        const sp = for (char_data.attributes[0].Attribute.attrs) |attr| {
+        const sp = for (char_data.attributes[level - 1].Attribute.attrs) |attr| {
             if (attr.attrType == .max_ultimate_sp)
                 break attr.attrValue;
         } else 100;
 
+        const talent_nodes = createDefaultTalentNodes(assets, level);
+
         chars.appendAssumeCapacity(.{
             .template_id = char_id_num,
-            .level = 1,
+            .level = level,
             .exp = 0,
             .is_dead = false,
             .hp = hp,
@@ -311,6 +317,7 @@ fn createDefaultCharBagComponent(
             .own_time = 0,
             .equip_medicine_id = 0,
             .potential_level = 5,
+            .talent_nodes = talent_nodes,
         });
     }
 
@@ -345,6 +352,33 @@ fn createDefaultCharBagComponent(
     try fs.saveStruct(Player.CharBag.Meta, &result.meta, io, char_bag_dir, char_bag_meta_file);
 
     return result;
+}
+
+fn breakStageForLevel(assets: *const Assets, level: u32) u4 {
+    var best: ?i64 = null;
+    var highest: i64 = 0;
+
+    for (assets.table(.char_break_stage).values()) |stage| {
+        const s: i64 = @intCast(stage.breakStage);
+        highest = @max(highest, s);
+
+        if (stage.maxCharLevel >= level and (best == null or s < best.?))
+            best = s;
+    }
+
+    const result = best orelse highest;
+    return @intCast(@min(result, std.math.maxInt(u4)));
+}
+
+fn createDefaultTalentNodes(assets: *const Assets, level: u32) Player.CharBag.Char.Talents {
+    const stage = breakStageForLevel(assets, level);
+
+    return .{
+        .char_break = stage,
+        .attr = stage,
+        .passive_skill = stage,
+        .factory_skill = stage,
+    };
 }
 
 fn loadItemBagComponent(io: Io, gpa: Allocator, data_dir: Io.Dir) !Player.ItemBag {

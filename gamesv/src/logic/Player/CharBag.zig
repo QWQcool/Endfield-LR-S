@@ -99,4 +99,12 @@ pub const Char = struct {
     own_time: i64,
     equip_medicine_id: i32,
     potential_level: u32,
+    talent_nodes: Talents,
+
+    pub const Talents = packed struct(u16) {
+        char_break: u4,
+        attr: u4,
+        passive_skill: u4,
+        factory_skill: u4,
+    };
 };
