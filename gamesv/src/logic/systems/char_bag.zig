@@ -96,9 +96,10 @@ pub fn syncCharBag(
         for (skills.all_skills) |name| {
             char_info.skill_info.?.level_info.appendAssumeCapacity(.{
                 .skill_id = name,
-                .skill_level = 1,
-                .skill_max_level = 1,
-                .skill_enhanced_level = 1,
+                .skill_max_level = @min(3 + talents.char_break * 3, 12),
+
+                // TODO: Actually store this in save data instead of hardcoding the level
+                .skill_level = @min(3 + talents.char_break * 3, 12),
             });
         }
 
