@@ -277,12 +277,14 @@ fn createDefaultCharBagComponent(
             } else continue; // No suitable weapon, don't create this character because it'll be broken in-game.
         };
 
+        const weapon_level = 90;
+
         try item_bag.weapon_depot.append(gpa, .{
             .template_id = weapon_template_id,
             .exp = 0,
-            .weapon_lv = 1,
+            .weapon_lv = weapon_level,
             .refine_lv = 0,
-            .breakthrough_lv = 0,
+            .breakthrough_lv = breakStageForLevel(assets, weapon_level),
             .attach_gem_id = 0,
         });
 
@@ -354,6 +356,7 @@ fn createDefaultCharBagComponent(
     return result;
 }
 
+// Works for both character and weapon break stages
 fn breakStageForLevel(assets: *const Assets, level: u32) u4 {
     var best: ?i64 = null;
     var highest: i64 = 0;
