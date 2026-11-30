@@ -23,6 +23,7 @@ const namespaces = &.{
     @import("systems/scene.zig"),
     @import("systems/player_saves.zig"),
     @import("systems/mission.zig"),
+    @import("systems/spaceship.zig"),
 };
 
 pub const RunSystemsError = Io.Cancelable || Session.SendError || Allocator.Error;

@@ -38,10 +38,6 @@ pub fn loginSyncStub(
         .bp_track_mgr = .init,
         .bp_task_mgr = .init,
     });
-    try session.send(pb.SC_SPACESHIP_SYNC{
-        .assist_data = .init,
-        .expedition_data = .init,
-    });
 
     try session.send(pb.SC_ACHIEVE_SYNC{
         .achieve_display_info = .init,
