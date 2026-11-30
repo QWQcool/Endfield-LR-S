@@ -103,7 +103,7 @@ pub fn syncCharBag(
             });
         }
 
-        try sync_char_bag.char_info.append(arena.interface, char_info);
+        sync_char_bag.char_info.appendAssumeCapacity(char_info);
     }
 
     try session.send(sync_char_bag);
