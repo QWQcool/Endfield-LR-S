@@ -9092,10 +9092,10 @@ enum KITE_STATION_ENTRUST_TASK_STATUS {
 }
 
 message CS_LOGIN {
-    string a14 = 1;
+    string branch_version = 1;
     string client_res_version = 2;
     string client_version = 3;
-    string a13 = 4;
+    string reconnect_token = 4;
     string uid = 5;
     string token = 6;
     bytes client_public_key = 7;
@@ -9104,18 +9104,18 @@ message CS_LOGIN {
     int32 pay_platform = 10;
     uint64 last_recv_down_seqid = 11;
     ENV_TYPE env = 12;
-    int32 a21 = 13;
-    int32 a22 = 14;
+    int32 channel = 13;
+    int32 sub_channel = 14;
     int32 server_group = 15;
     int32 client_language = 16;
-    DEVICE_INFO a23 = 17;
-    bool a24 = 18;
-    string a25 = 19;
+    DEVICE_INFO device_info = 17;
+    bool is_cloud_game = 18;
+    string cloud_game_token = 19;
 }
 
 message SC_LOGIN {
     string uid = 1;
-    string f11 = 2;
+    string reconnect_token = 2;
     bytes server_public_key = 3;
     bytes server_encryp_nonce = 4;
     bool is_client_reconnect = 5;
@@ -9124,9 +9124,9 @@ message SC_LOGIN {
     int64 server_time = 8;
     uint64 last_recv_up_seqid = 9;
     int32 server_time_zone = 10;
-    string f12 = 11;
+    string role_id = 11;
     int32 server_area_type = 12;
-    string f14 = 13;
+    string branch_version = 13;
 }
 
 message SC_DEV_DATA_VERSION_NOTIFY {
