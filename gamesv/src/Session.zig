@@ -16,6 +16,7 @@ const net = Io.net;
 
 const first_request_timeout: Io.Duration = .fromSeconds(5);
 const subsequent_request_timeout: Io.Duration = .fromSeconds(30);
+const send_timeout: Io.Duration = .fromSeconds(5);
 
 pub const ConcurrencyAvailability = enum {
     undetermined,
@@ -29,6 +30,10 @@ pub const IoOptions = struct {
     // Specifies the preferred system clock.
     preferred_clock: Io.Clock,
 };
+
+io: Io,
+io_options: IoOptions,
+address: Io.net.IpAddress,
 
 writer: *Io.Writer,
 client_seq_id: u64 = 0,
@@ -54,6 +59,10 @@ pub fn process(
     var writer = stream.writer(io, &send_buffer);
 
     var session: Session = .{
+        .io = io,
+        .io_options = options,
+        .address = stream.socket.address,
+
         .writer = &writer.interface,
     };
 
@@ -146,6 +155,50 @@ pub fn process(
             .{ stream.socket.address, e },
         ),
     }
+}
+
+const SendWithTimeoutError = SendError || Io.Cancelable || error{Timeout};
+
+pub fn sendWithTimeout(session: *Session, message: anytype) SendWithTimeoutError!void {
+    if (session.io_options.concurrency == .undetermined)
+        unreachable;
+
+    if (session.io_options.concurrency != .available)
+        return session.send(message);
+
+    const prev = session.io.swapCancelProtection(.blocked);
+    defer _ = session.io.swapCancelProtection(prev);
+
+    const Event = union(enum) {
+        send: SendError!void,
+        sleep: Io.Cancelable!void,
+    };
+
+    var select: Io.Select(Event) = .init(session.io, &.{});
+    defer select.cancelDiscard();
+
+    const Message = @TypeOf(message);
+
+    const SendWrapper = struct {
+        fn send(s: *Session, m: Message) SendError!void {
+            return s.send(m);
+        }
+    };
+
+    select.concurrent(.send, SendWrapper.send, .{ session, message }) catch unreachable;
+    select.concurrent(.sleep, Io.sleep, .{
+        session.io,
+        send_timeout,
+        session.io_options.preferred_clock,
+    }) catch unreachable;
+
+    return switch (try select.await()) {
+        .send => |result| result,
+        .sleep => |result| {
+            try result;
+            return error.Timeout;
+        },
+    };
 }
 
 pub const SendError = Io.Writer.Error;
