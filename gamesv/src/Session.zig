@@ -97,9 +97,12 @@ pub fn process(
                 },
                 error.DecodeFailed => {
                     log.err(
-                        "received malformed login request from '{t}', disconnecting",
+                        "received malformed login request from '{f}', disconnecting",
                         .{stream.socket.address},
                     );
+                    session.sendWithTimeout(pb.SC_NTF_ERROR_CODE{
+                        .error_code = @backingInt(pb.CODE.ErrLoginMsgFormatInvalid),
+                    }) catch {};
                     return;
                 },
                 error.LoginFailed => {
@@ -107,6 +110,19 @@ pub fn process(
                         "session from '{f}' has failed to login, disconnecting",
                         .{stream.socket.address},
                     );
+                    session.sendWithTimeout(pb.SC_NTF_ERROR_CODE{
+                        .error_code = @backingInt(pb.CODE.ErrLoginFirstPackage),
+                    }) catch {};
+                    return;
+                },
+                error.InvalidVersion => {
+                    log.err(
+                        "session from '{f}' is using an invalid client version, disconnecting",
+                        .{stream.socket.address},
+                    );
+                    session.sendWithTimeout(pb.SC_NTF_ERROR_CODE{
+                        .error_code = @backingInt(pb.CODE.ErrCommonClientVersionNotEqual),
+                    }) catch {};
                     return;
                 },
                 // Regardless which one, the session is invalidated by now.

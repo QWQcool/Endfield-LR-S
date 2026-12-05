@@ -11,7 +11,7 @@ const Allocator = std.mem.Allocator;
 
 const log = std.log.scoped(.auth);
 
-pub const Error = error{LoginFailed} || Session.SendError || Allocator.Error || Io.Cancelable;
+pub const Error = error{ LoginFailed, InvalidVersion } || Session.SendError || Allocator.Error || Io.Cancelable;
 
 pub const Result = struct {
     uid: mem.LimitedString(PlayerId.max_length),
@@ -38,6 +38,8 @@ pub fn processLoginRequest(io: Io, session: *Session, request: *const pb.CS_LOGI
         log.err("invalid UID received: {t}", .{err});
         return error.LoginFailed;
     };
+
+    if (!std.mem.eql(u8, request.client_version, "1.7.2")) return error.InvalidVersion;
 
     try session.send(pb.SC_LOGIN{
         .uid = request.uid,
