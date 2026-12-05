@@ -15,18 +15,25 @@ event: Io.Event,
 var global_shutdown: Shutdown = undefined;
 var global_shutdown_initialized: std.atomic.Value(bool) = .init(false);
 
-/// Wait until application termination is requested.
-/// Arms SIGINT handler on POSIX and "console ctrl handler" on windows.
-///
-/// Asserts there's only one outstanding `wait`.
-pub fn wait(io: Io) Io.Cancelable!void {
+pub fn init(io: Io) void {
     assert(!global_shutdown_initialized.swap(true, .seq_cst));
 
     global_shutdown = .{
         .io = io,
         .event = .unset,
     };
+}
 
+pub fn getEvent() ?*Io.Event {
+    return if (global_shutdown_initialized.load(.acquire))
+        &global_shutdown.event
+    else
+        null;
+}
+
+/// Wait until application termination is requested.
+/// Arms SIGINT handler on POSIX and "console ctrl handler" on windows.
+pub fn wait(io: Io) Io.Cancelable!void {
     switch (native_os) {
         .windows => initWindows(),
         else => initPosix(),

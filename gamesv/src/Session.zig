@@ -45,6 +45,7 @@ pub fn process(
     assets: *const Assets,
     stream: net.Stream,
     options: IoOptions,
+    shutdown: ?*Io.Event,
 ) Io.Cancelable!void {
     const log = std.log.scoped(.net);
     defer stream.close(io);
@@ -71,7 +72,7 @@ pub fn process(
 
     var receive_timeout = first_request_timeout;
 
-    while (receiveNetRequest(io, &reader.interface, receive_timeout, options)) |request| {
+    while (receiveNetRequest(io, &reader.interface, receive_timeout, options, shutdown)) |request| {
         log.debug("received header: {any}", .{request.head});
         log.debug("received body: {X}", .{request.body});
 
@@ -159,6 +160,9 @@ pub fn process(
         error.ReadFailed,
         error.EndOfStream,
         => {},
+        error.ServerShutdown => session.sendWithTimeout(pb.SC_NTF_ERROR_CODE{
+            .error_code = @backingInt(pb.CODE.ErrServerClosed),
+        }) catch {},
         error.Timeout => log.warn(
             "client from '{f}' timed out",
             .{stream.socket.address},
@@ -261,13 +265,15 @@ fn processFirstRequest(io: Io, gpa: Allocator, session: *Session, request: *cons
     return try auth.processLoginRequest(io, session, &cs_login);
 }
 
-const ReceiveError = error{Timeout} || Io.Cancelable || Io.ConcurrentError || network.Request.ReadError;
+const ReceiveError = error{ Timeout, ServerShutdown } ||
+    Io.Cancelable || Io.ConcurrentError || network.Request.ReadError;
 
 fn receiveNetRequest(
     io: Io,
     reader: *Io.Reader,
     timeout: Io.Duration,
     options: IoOptions,
+    shutdown: ?*Io.Event,
 ) ReceiveError!network.Request {
     return switch (options.concurrency) {
         .undetermined => unreachable,
@@ -276,6 +282,7 @@ fn receiveNetRequest(
             const Event = union(enum) {
                 receive: ReceiveError!network.Request,
                 sleep: Io.Cancelable!void,
+                shutdown: Io.Cancelable!void,
             };
 
             var select: Io.Select(Event) = .init(io, &.{});
@@ -283,12 +290,19 @@ fn receiveNetRequest(
 
             try select.concurrent(.receive, network.Request.read, .{reader});
             try select.concurrent(.sleep, Io.sleep, .{ io, timeout, options.preferred_clock });
+            if (shutdown) |_| {
+                try select.concurrent(.shutdown, Io.Event.wait, .{ shutdown.?, io });
+            }
 
             return switch (try select.await()) {
                 .receive => |result| try result,
                 .sleep => |result| {
                     try result;
                     return error.Timeout;
+                },
+                .shutdown => |result| {
+                    try result;
+                    return error.ServerShutdown;
                 },
             };
         },

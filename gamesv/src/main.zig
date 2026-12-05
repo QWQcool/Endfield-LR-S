@@ -91,7 +91,9 @@ fn start(init: Init.Minimal, io: Io, gpa: Allocator) void {
             .concurrency = .available,
         };
 
-        if (sessions.concurrent(io, Session.process, .{ io, gpa, &assets, stream, io_options })) {
+        const shutdown_event = common.Shutdown.getEvent();
+
+        if (sessions.concurrent(io, Session.process, .{ io, gpa, &assets, stream, io_options, shutdown_event })) {
             concurrency_availability = .available;
         } else |err| switch (err) {
             error.ConcurrencyUnavailable => switch (concurrency_availability) {
@@ -103,7 +105,7 @@ fn start(init: Init.Minimal, io: Io, gpa: Allocator) void {
 
                     concurrency_availability = .unavailable;
                     io_options.concurrency = .unavailable;
-                    sessions.async(io, Session.process, .{ io, gpa, &assets, stream, io_options });
+                    sessions.async(io, Session.process, .{ io, gpa, &assets, stream, io_options, shutdown_event });
                 },
             },
         }
@@ -127,6 +129,8 @@ pub fn main(init: Init.Minimal) void {
     var threaded: Io.Threaded = .init(gpa, .{});
     defer threaded.deinit();
     const io = threaded.io();
+
+    common.Shutdown.init(io);
 
     var app_future = io.concurrent(start, .{ init, io, gpa }) catch |err| switch (err) {
         error.ConcurrencyUnavailable => {
