@@ -488,6 +488,12 @@ fn createDefaultBitsetComponent(io: Io, data_dir: Io.Dir, assets: *const Assets)
         bitset.set(.read_level, @intCast(config.m_idNum)) catch unreachable;
     }
 
+    for (assets.short_entity_id.values()) |short_entity_id_config| {
+        for (short_entity_id_config.ids.map.values()) |id| {
+            bitset.set(.interactive_active, id) catch unreachable;
+        }
+    }
+
     for (assets.map_mark_table.values()) |config| {
         bitset.set(.mist_map_mv_watched, @intCast(config.basicData.mistMap)) catch unreachable;
         bitset.set(.mist_map_unlocked, @intCast(config.basicData.mistMap)) catch unreachable;
