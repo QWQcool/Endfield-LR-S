@@ -28,6 +28,7 @@ map_mark_table: StringHashMap(*const configs.ClientSingleMapMarkData),
 teleport_validation_table: configs.TeleportValidationDataTable,
 world_entity_registry: configs.WorldEntityRegistry,
 activity_const: configs.ActivityConst,
+short_entity_id: StringHashMap(configs.ShortEntityIdConfig),
 
 pub const IdGroup = enum {
     char_id,
@@ -116,6 +117,13 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
     );
     try activity_const.loadSyncAllMission(arena.allocator());
 
+    const short_entity_id = (try configs.loadJsonConfig(
+        std.json.ArrayHashMap(configs.ShortEntityIdConfig),
+        io,
+        arena.allocator(),
+        "ShortEntityIdTable.json",
+    )).map;
+
     return .{
         .arena = arena,
         .owned_tables = owned_tables,
@@ -130,6 +138,7 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         .teleport_validation_table = teleport_validation_table,
         .world_entity_registry = world_entity_registry,
         .activity_const = activity_const,
+        .short_entity_id = short_entity_id,
     };
 }
 

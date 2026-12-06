@@ -7,6 +7,7 @@ pub const ClientSingleMapMarkData = @import("configs/ClientSingleMapMarkData.zig
 pub const TeleportValidationDataTable = @import("configs/TeleportValidationDataTable.zig");
 pub const WorldEntityRegistry = @import("configs/WorldEntityRegistry.zig");
 pub const ActivityConst = @import("configs/ActivityConst.zig");
+pub const ShortEntityIdConfig = @import("configs/ShortEntityIdConfig.zig");
 
 const Io = std.Io;
 const Allocator = std.mem.Allocator;
