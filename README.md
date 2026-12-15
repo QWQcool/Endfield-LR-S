@@ -12,7 +12,7 @@
 ### Building from sources
 #### Linux
 ```sh
-git clone https://git.xeondev.com/adri/LR-S.git
+git clone https://git.xeondev.com/LR/S.git
 cd S
 . ./envrc # In case you don't have zig installed, `envrc` can do this for you.
 zig build run-confsv &
@@ -21,7 +21,7 @@ zig build run-gamesv
 #### Windows
 ```bat
 # Assuming you have git and zig installed.
-git clone https://git.xeondev.com/adri/LR-S.git
+git clone https://git.xeondev.com/LR/S.git
 cd S
 zig build run-confsv -Doptimize=ReleaseSmall
 # Open another instance of cmd.exe in this directory, then run:
