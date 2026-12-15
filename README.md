@@ -31,7 +31,7 @@ zig build run-gamesv -Doptimize=ReleaseSmall
 ### Logging in
 Currently supported client version is `1.7.2`, you can get it from 3rd party sources.
 
-Next, you have to apply the necessary [client patch](https://git.xeondev.com/adri/LR-C). It allows you to connect to the local server.
+Next, you have to apply the necessary [client patch](https://git.xeondev.com/LR/C). It allows you to connect to the local server.
 
 Once the patched game is running, you'll see a debug login window with a bunch of random characters. You should replace these with some numeric UID (digits only). After that, you can login normally.
 
