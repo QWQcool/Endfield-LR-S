@@ -1467,6 +1467,29 @@
     }
   },
   {
+    "Key": "wpn_pistol_0013",
+    "Value": {
+      "breakthroughTemplateId": "weapon_breakthrough_456star_F_3",
+      "engName": "Star of Tomorrow",
+      "isStoryWeapon": false,
+      "levelTemplateId": "weapon_upgrade_curve_5star_1",
+      "maxLv": 90,
+      "modelPath": "Gameplay/Prefabs/Weapons/wpn_pistol_0013.prefab",
+      "potentialUpItemList": [],
+      "rarity": 5,
+      "talentTemplateId": "wpn_potential_456star",
+      "weaponDesc": "Greetings, Valley IV! \nI'm totally surprised! The Security Bureau and the Workers' Guards just defused three bombs! \nThanks to the Landbreakers who willingly sacrificed themselves for my great enterprise, all other bombs remain armed and ready! \nSince you worked so hard for this, I'm rewarding you with a Q&A event! QUESTION: What is the sun shining above our heads? \nWAIT! I just realized I couldn't hear any of your answers! I'll give it to you then! The sun — is a massive and constantly exploding ball of fire! \nTA-DUMP, TA-DUMP?! Wait. Who's there? Who's knocking on the door? \nHOLD IT! No one's knocking on the door! It's the sound of heartbeats! Not mine, and definitely not yours. It's the beat of the sun! Powerful and filled with energy! \nBut you never heard of it before. \nNot even you. \nWait. You heard it. Oh Mimino, my dear Mimino, you heard it! YOU TOTALLY HEARD IT! \nYet you did nothing. \nYou even refused to believe in my words, my old friend... \nDon't you think the sun is a little too lonely up there? Aren't you aware of the sheer tyranny it represents! \nIt is a tyrant that decides when it is day or night! When the four seasons change! When it is warm and when things get cold. \nIt even dictates the time when we can live in the sun or when we must cower in concrete. \nYou! The lot of you! All of you treat me as a maniac, Rayvan the Mad! \nBut have you even once seriously considered ... if we had two suns? \nTwo suns! Two to purge all shadow from Talos-II! Shadow that allows things to hide in! \nWithout their hiding places, sin will be no more! Conflicts will end! The Aggeloi will cease to exist...! \nEven my foolish \"companions\" will be gone! There will be no Landbreakers! \nARE YOU LISTENING TO ME? \nOf course you are! You're always listening, but you're just like them. \nYou hide in that massive nomadic city called Simonch ... you hide behind the laws and provisions of the Band Accord... \nBUT SO MANY WARS HAVE BEEN FOUGHT! SO MANY HAVE DIED — \nYet you! The lot of you! Not a single soul amongst you believes it! Only the sun can bring us light! \nLight that is warm ... beautiful ... and capable of purging it all! \nTHIS MUST END! THIS WILL DEFINITELY END! \nThis shall be the last dark night before dawn. \nI shall create a world without darkness! Without shadow! Without blind corners! Without so-called saviors scampering about in the unseen! \nAHHHH... I see it! I SEE IT NOW! A new sun! Brighter! Warmer! \nYou! All of you! You will thank me! YOU WILL BE GRATEFUL! \nSay good bye, Civilization Band. Say your farewell, Talos T... \n— An unfinished speech for broadcasting, submitted to the UWST Security Bureau Archives by Magdaline Kryukova",
+      "weaponId": "wpn_pistol_0013",
+      "weaponPotentialSkill": "sk_wpn_pistol_0013",
+      "weaponSkillList": [
+        "wpn_attr_str_mid",
+        "wpn_sp_attr_usgs_mid",
+        "sk_wpn_pistol_0013"
+      ],
+      "weaponType": 6
+    }
+  },
+  {
     "Key": "wpn_sword_0003",
     "Value": {
       "breakthroughTemplateId": "weapon_breakthrough_3star_B_2",

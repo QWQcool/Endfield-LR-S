@@ -20900,6 +20900,39 @@
             }
         }
     ],
+    "9800410000": [
+        {
+            "basicData": {
+                "templateId": "mark_activity_card_game",
+                "defaultVisible": false,
+                "markInstId": "9800410000",
+                "pos": {
+                    "x": -8.70199966430664,
+                    "y": 0.9200000166893005,
+                    "z": 50.35200119018555
+                },
+                "serverMarkIndex": 4389,
+                "mistMap": 0,
+                "tierMap": 0,
+                "tierIndex": 0,
+                "jumpToCampFireGlobalId": 0
+            },
+            "detailedData": null,
+            "visibilityData": {
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mapId": null,
+                "distToPosThreshold": 0,
+                "dynamicVisibility": false,
+                "activityId": "activity_cardgame_v1d7",
+                "activityStageId": "activity_cardgame_v1d7_stage_blackjack",
+                "disappearStageId": ""
+            }
+        }
+    ],
     "10100010000": [
         {
             "basicData": {

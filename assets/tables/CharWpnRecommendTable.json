@@ -518,6 +518,20 @@
     }
   },
   {
+    "Key": "chr_0039_mimino",
+    "Value": {
+      "charId": "chr_0039_mimino",
+      "weaponIds1": [
+        "wpn_pistol_0013"
+      ],
+      "weaponIds2": [
+        "wpn_pistol_0012",
+        "wpn_pistol_0008"
+      ],
+      "weaponIds3": []
+    }
+  },
+  {
     "Key": "chr_0040_sweetpie",
     "Value": {
       "charId": "chr_0040_sweetpie",

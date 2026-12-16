@@ -39,19 +39,25 @@ pub fn getLatestResources(io: Io, gpa: Allocator, request: *Request) routes.Erro
         .resources = &.{
             .{
                 .name = "main",
-                .version = "12026241-3",
-                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/main/12026241-3_JkMXfSGAgGbCb0xz/files",
+                .version = "12641590-7",
+                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/main/12641590-7_SMWgruhF0pO8icdh/files",
             },
             .{
                 .name = "initial",
-                .version = "12026241-3",
-                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/initial/12026241-3_Esxirx0Gs64jnLVR/files",
+                .version = "12641590-7",
+                .path = "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/initial/12641590-7_CcKRBZdQqk4r23Qy/files",
             },
         },
         .configs = "{\"kick_flag\":true}",
-        .res_version = "initial_12026241-3_main_12026241-3",
+        .res_version = "initial_12641590-7_main_12641590-7",
         .patch_index_path = "",
         .domain = "https://beyond.hg-cdn.com",
+        .resource_keys = &.{
+            .{
+                .key = "1d7d4",
+                .value = "QSLKaO4JKybtTLYr95d1Qj6K/Tp0Dcue666TF9lUSmd8lEWFZIj/EK3ZTS3Ex0l3PwG5Sr83gf+nHCKmAf1ENw==",
+            },
+        },
     }, .{});
 }
 
@@ -85,4 +91,8 @@ const ResVersionData = struct {
     res_version: []const u8,
     patch_index_path: []const u8,
     domain: []const u8,
+    resource_keys: []const struct {
+        key: []const u8,
+        value: []const u8,
+    },
 };

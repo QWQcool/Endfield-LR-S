@@ -66947,8 +66947,8 @@
             "x": -512,
             "y": 384
         },
-        "m_waterStartAudio": null,
-        "m_waterStopAudio": null,
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv003": {
@@ -67037,8 +67037,8 @@
             "x": 512,
             "y": -512
         },
-        "m_waterStartAudio": null,
-        "m_waterStopAudio": null,
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv005": {
@@ -67159,8 +67159,8 @@
             "x": 896,
             "y": 0
         },
-        "m_waterStartAudio": null,
-        "m_waterStopAudio": null,
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv006": {
@@ -67309,8 +67309,8 @@
             "x": 896,
             "y": 768
         },
-        "m_waterStartAudio": null,
-        "m_waterStopAudio": null,
+        "m_waterStartAudio": "",
+        "m_waterStopAudio": "",
         "m_enableFactoryBuildingSnowCoverage": false
     },
     "map01_lv007": {

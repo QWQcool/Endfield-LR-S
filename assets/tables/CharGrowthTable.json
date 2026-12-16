@@ -62840,6 +62840,1812 @@
     }
   },
   {
+    "Key": "chr_0039_mimino",
+    "Value": {
+      "charBreakCostMap": [
+        {
+          "Key": "charBreak60",
+          "Value": {
+            "breakStage": 3,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to raise operator level cap to 80",
+            "equipTierLimit": 4,
+            "name": "Promotion III",
+            "nodeId": "charBreak60",
+            "nodeType": 1,
+            "requiredItem": [
+              {
+                "count": 24,
+                "id": "item_char_break_stage_3_4"
+              },
+              {
+                "count": 5,
+                "id": "item_plant_mushroom_1_3"
+              },
+              {
+                "count": 18000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak70",
+          "Value": {
+            "breakStage": 4,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to raise operator level cap to 90",
+            "equipTierLimit": 5,
+            "name": "Promotion IV",
+            "nodeId": "charBreak70",
+            "nodeType": 1,
+            "requiredItem": [
+              {
+                "count": 36,
+                "id": "item_char_break_stage_3_4"
+              },
+              {
+                "count": 20,
+                "id": "item_char_skill_specialize_6"
+              },
+              {
+                "count": 8,
+                "id": "item_plant_mushroom_2_3"
+              },
+              {
+                "count": 100000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak40",
+          "Value": {
+            "breakStage": 2,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to raise operator level cap to 60",
+            "equipTierLimit": 3,
+            "name": "Promotion II",
+            "nodeId": "charBreak40",
+            "nodeType": 1,
+            "requiredItem": [
+              {
+                "count": 25,
+                "id": "item_char_break_stage_1_2"
+              },
+              {
+                "count": 5,
+                "id": "item_plant_mushroom_1_2"
+              },
+              {
+                "count": 6500,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "equipBreakT3",
+          "Value": {
+            "breakStage": 2,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to let the operator equip purple quality gear",
+            "equipTierLimit": 4,
+            "name": "Outfitting II",
+            "nodeId": "equipBreakT3",
+            "nodeType": 2,
+            "requiredItem": [
+              {
+                "count": 6500,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "equipBreakT2",
+          "Value": {
+            "breakStage": 1,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to let the operator equip blue quality gear",
+            "equipTierLimit": 3,
+            "name": "Outfitting I",
+            "nodeId": "equipBreakT2",
+            "nodeType": 2,
+            "requiredItem": [
+              {
+                "count": 1600,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "equipBreakT4",
+          "Value": {
+            "breakStage": 3,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to let the operator equip gold quality gear",
+            "equipTierLimit": 5,
+            "name": "Outfitting III",
+            "nodeId": "equipBreakT4",
+            "nodeType": 2,
+            "requiredItem": [
+              {
+                "count": 18000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak20",
+          "Value": {
+            "breakStage": 1,
+            "charId": "chr_0039_mimino",
+            "description": "Activate this to raise operator level cap to 40",
+            "equipTierLimit": 2,
+            "name": "Promotion I",
+            "nodeId": "charBreak20",
+            "nodeType": 1,
+            "requiredItem": [
+              {
+                "count": 8,
+                "id": "item_char_break_stage_1_2"
+              },
+              {
+                "count": 3,
+                "id": "item_plant_mushroom_1_1"
+              },
+              {
+                "count": 1600,
+                "id": "item_gold"
+              }
+            ]
+          }
+        }
+      ],
+      "charId": "chr_0039_mimino",
+      "charTypeId": "Physical",
+      "defaultWeaponId": "wpn_pistol_0001",
+      "engName": "Mimino",
+      "mainAttrType": 39,
+      "name": "Mimino",
+      "profession": 4,
+      "rarity": 5,
+      "skillGroupMap": [
+        {
+          "Key": "chr_0039_mimino_NormalSkill",
+          "Value": {
+            "conditionDesc1": "",
+            "conditionDesc2": "",
+            "conditionDescInactive1": "",
+            "conditionDescInactive2": "",
+            "conditionIcon1": "",
+            "conditionIcon2": "",
+            "conditionId1": "",
+            "conditionId2": "",
+            "conditionName1": "",
+            "conditionName2": "",
+            "conditionPostDesc1": "",
+            "conditionPostDesc2": "",
+            "desc": "The battle skill has 2 different moves when cast consecutively. Battle Skill MOVE 1 is <@ba.key>Zone Marking</>.\n<@ba.key>MOVE 1 - Zone Marking</>: Costs <@ba.vup>100</> SP. Mimino throws a <@ba.key>Portable Defender</> that temporarily sticks to the target. Casting this skill <#ba.return>returns</> <@ba.vup>50</> SP and temporarily changes the battle skill to <@ba.key>MOVE 2 - Zone Purging</>.\nWhen the <@ba.key>Portable Defender</> sticks to a target, casting the combo skill <@ba.key>Concentrating Fusillade</> can enhance and set off the <@ba.key>Portable Defender</>. The enhanced <@ba.key>Portable Defender</> then explodes after a 1.5s delay to create an <@ba.key>Armed DEF-Zone</> and deals massive <@ba.pd>Physical DMG</> and applies 1 stack of <#ba.noguard>Vulnerability</> on enemies in a large area of effect (AOE).\n<@ba.key>MOVE 2 - Zone Purging</>: Costs <@ba.vup>50</> SP. Mimino detonates the <@ba.key>Portable Defender</> to create a <@ba.key>Temp DEF-Zone</>, and deals <@ba.pd>Physical DMG</> and applies 1 stack of <#ba.noguard>Vulnerability</> on enemies in a small AOE.\nOperators entering a <@ba.key>Temp DEF-Zone</> or <@ba.key>Armed DEF-Zone</> gain <#ba.guard>Protection</> and <#ba.physicalenhance>Physical Amp</>.\n<@ba.info>If the Portable Defender fails to hit an enemy, it will detonate quickly to deal Physical DMG and apply 1 stack of Vulnerability on enemies in a small AOE, and create a Temp DEF-Zone.</>",
+            "icon": "icon_skill_mimino_01",
+            "name": "Counter-Assault Tactic",
+            "skillGroupId": "chr_0039_mimino_NormalSkill",
+            "skillGroupType": 1,
+            "skillIdList": [
+              "chr_0039_mimino_normal_skill",
+              "chr_0039_mimino_normal_skillcombo"
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_ComboSkill",
+          "Value": {
+            "conditionDesc1": "",
+            "conditionDesc2": "",
+            "conditionDescInactive1": "",
+            "conditionDescInactive2": "",
+            "conditionIcon1": "",
+            "conditionIcon2": "",
+            "conditionId1": "",
+            "conditionId2": "",
+            "conditionName1": "",
+            "conditionName2": "",
+            "conditionPostDesc1": "",
+            "conditionPostDesc2": "",
+            "desc": "COMBO TRIGGER: When applying <#ba.airborne>Lift</>, <#ba.knockdown>Knock Down</>, <#ba.frozen>Solidification</>, or <#ba.static>Immobilization</> on an enemy with a <@ba.key>Portable Defender</> sticking on them.\nMimino lays down a continuous barrage with her <@ba.key>\"Peacekeeper\" Rotary Guns</> to deal <@ba.pd>Physical DMG</>, then enhances and shoots down the <@ba.key>Portable Defender</> sticking to the enemy.",
+            "icon": "icon_combo_skill_mimino_01",
+            "name": "Concentrating Fusillade",
+            "skillGroupId": "chr_0039_mimino_ComboSkill",
+            "skillGroupType": 3,
+            "skillIdList": [
+              "chr_0039_mimino_combo_skill"
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_NormalAttack",
+          "Value": {
+            "conditionDesc1": "",
+            "conditionDesc2": "",
+            "conditionDescInactive1": "",
+            "conditionDescInactive2": "",
+            "conditionIcon1": "",
+            "conditionIcon2": "",
+            "conditionId1": "",
+            "conditionId2": "",
+            "conditionName1": "",
+            "conditionName2": "",
+            "conditionPostDesc1": "",
+            "conditionPostDesc2": "",
+            "desc": "BASIC ATTACK: \nAn attack with up to 5 sequences that deals <@ba.pd>Physical DMG</>. As the controlled operator, <#ba.lastcombo>Final Strike</> also deals <@ba.poise>{poise:0}</> Stagger. \n\nDIVE ATTACK: \nBasic attack performed in mid-air becomes a dive attack that deals <@ba.pd>Physical DMG</> to nearby enemies. \n\nFINISHER: \nBasic attack performed near a Staggered enemy becomes a finisher attack that deals massive <@ba.pd>Physical DMG</> and recovers some SP.",
+            "icon": "icon_attack_pistol",
+            "name": "CQB Tactics",
+            "skillGroupId": "chr_0039_mimino_NormalAttack",
+            "skillGroupType": 0,
+            "skillIdList": [
+              "chr_0039_mimino_attack1",
+              "chr_0039_mimino_attack2",
+              "chr_0039_mimino_attack3",
+              "chr_0039_mimino_attack4",
+              "chr_0039_mimino_attack5",
+              "chr_0039_mimino_power_attack",
+              "chr_0039_mimino_plunging_attack_end"
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_UltimateSkill",
+          "Value": {
+            "conditionDesc1": "",
+            "conditionDesc2": "",
+            "conditionDescInactive1": "",
+            "conditionDescInactive2": "",
+            "conditionIcon1": "",
+            "conditionIcon2": "",
+            "conditionId1": "",
+            "conditionId2": "",
+            "conditionName1": "",
+            "conditionName2": "",
+            "conditionPostDesc1": "",
+            "conditionPostDesc2": "",
+            "desc": "Mimino charges forward and applies Force <#ba.airborne>Lift</> and temporary <#ba.physicalvul>Physical Susceptibility</> to targets in front of her. She then lays down a continuous barrage with her <@ba.key>\"Peacekeeper\" Rotary Guns</> to deal <@ba.pd>Physical DMG</>. The attribute of Will increases the effect of the said <#ba.physicalvul>Physical Susceptibility</>.",
+            "icon": "icon_ultimate_skill_mimino_01",
+            "name": "Direct LoS Firing",
+            "skillGroupId": "chr_0039_mimino_UltimateSkill",
+            "skillGroupType": 2,
+            "skillIdList": [
+              "chr_0039_mimino_ultimate_skill"
+            ]
+          }
+        }
+      ],
+      "skillLevelUp": [
+        {
+          "goldCost": 1000,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 2,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 2700,
+          "itemBundle": [
+            {
+              "count": 12,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 3,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 3200,
+          "itemBundle": [
+            {
+              "count": 16,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 4,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 4200,
+          "itemBundle": [
+            {
+              "count": 21,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 5,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 5400,
+          "itemBundle": [
+            {
+              "count": 27,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 6,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 8200,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 7,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 10500,
+          "itemBundle": [
+            {
+              "count": 8,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 8,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 18000,
+          "itemBundle": [
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 9,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 24000,
+          "itemBundle": [
+            {
+              "count": 1,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 6,
+              "id": "item_char_skill_specialize_4"
+            },
+            {
+              "count": 3,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 10,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 30000,
+          "itemBundle": [
+            {
+              "count": 2,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 24,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 16,
+              "id": "item_char_skill_specialize_4"
+            },
+            {
+              "count": 6,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 11,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 65000,
+          "itemBundle": [
+            {
+              "count": 3,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 50,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 36,
+              "id": "item_char_skill_specialize_4"
+            },
+            {
+              "count": 12,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 12,
+          "skillGroupId": "chr_0039_mimino_NormalSkill"
+        },
+        {
+          "goldCost": 1000,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 2,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 2700,
+          "itemBundle": [
+            {
+              "count": 12,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 3,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 3200,
+          "itemBundle": [
+            {
+              "count": 16,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 4,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 4200,
+          "itemBundle": [
+            {
+              "count": 21,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 5,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 5400,
+          "itemBundle": [
+            {
+              "count": 27,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 6,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 8200,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 7,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 10500,
+          "itemBundle": [
+            {
+              "count": 8,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 8,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 18000,
+          "itemBundle": [
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 9,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 24000,
+          "itemBundle": [
+            {
+              "count": 1,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 6,
+              "id": "item_char_skill_specialize_4"
+            },
+            {
+              "count": 3,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 10,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 30000,
+          "itemBundle": [
+            {
+              "count": 2,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 24,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 16,
+              "id": "item_char_skill_specialize_4"
+            },
+            {
+              "count": 6,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 11,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 65000,
+          "itemBundle": [
+            {
+              "count": 3,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 50,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 36,
+              "id": "item_char_skill_specialize_4"
+            },
+            {
+              "count": 12,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 12,
+          "skillGroupId": "chr_0039_mimino_UltimateSkill"
+        },
+        {
+          "goldCost": 1000,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 2,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 2700,
+          "itemBundle": [
+            {
+              "count": 12,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 3,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 3200,
+          "itemBundle": [
+            {
+              "count": 16,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 4,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 4200,
+          "itemBundle": [
+            {
+              "count": 21,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 5,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 5400,
+          "itemBundle": [
+            {
+              "count": 27,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 6,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 8200,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 7,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 10500,
+          "itemBundle": [
+            {
+              "count": 8,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 8,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 18000,
+          "itemBundle": [
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 9,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 24000,
+          "itemBundle": [
+            {
+              "count": 1,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 6,
+              "id": "item_char_skill_specialize_3"
+            },
+            {
+              "count": 3,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 10,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 30000,
+          "itemBundle": [
+            {
+              "count": 2,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 24,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 16,
+              "id": "item_char_skill_specialize_3"
+            },
+            {
+              "count": 6,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 11,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 65000,
+          "itemBundle": [
+            {
+              "count": 3,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 50,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 36,
+              "id": "item_char_skill_specialize_3"
+            },
+            {
+              "count": 12,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 12,
+          "skillGroupId": "chr_0039_mimino_ComboSkill"
+        },
+        {
+          "goldCost": 1000,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 2,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 2700,
+          "itemBundle": [
+            {
+              "count": 12,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_1"
+            }
+          ],
+          "level": 3,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 3200,
+          "itemBundle": [
+            {
+              "count": 16,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 4,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 4200,
+          "itemBundle": [
+            {
+              "count": 21,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 5,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 5400,
+          "itemBundle": [
+            {
+              "count": 27,
+              "id": "item_char_skill_level_1_6"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_2"
+            }
+          ],
+          "level": 6,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 8200,
+          "itemBundle": [
+            {
+              "count": 6,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 7,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 10500,
+          "itemBundle": [
+            {
+              "count": 8,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 1,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 8,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 18000,
+          "itemBundle": [
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 2,
+              "id": "item_plant_crylplant_1_3"
+            }
+          ],
+          "level": 9,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 24000,
+          "itemBundle": [
+            {
+              "count": 1,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 15,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 6,
+              "id": "item_char_skill_specialize_3"
+            },
+            {
+              "count": 3,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 10,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 30000,
+          "itemBundle": [
+            {
+              "count": 2,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 24,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 16,
+              "id": "item_char_skill_specialize_3"
+            },
+            {
+              "count": 6,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 11,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        },
+        {
+          "goldCost": 65000,
+          "itemBundle": [
+            {
+              "count": 3,
+              "id": "item_char_skill_crown"
+            },
+            {
+              "count": 50,
+              "id": "item_char_skill_level_7_12"
+            },
+            {
+              "count": 36,
+              "id": "item_char_skill_specialize_3"
+            },
+            {
+              "count": 12,
+              "id": "item_plant_crylplant_2_3"
+            }
+          ],
+          "level": 12,
+          "skillGroupId": "chr_0039_mimino_NormalAttack"
+        }
+      ],
+      "subAttrType": 42,
+      "talentNodeMap": [
+        {
+          "Key": "chr_0039_mimino_7",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [
+                {
+                  "attrType": 39,
+                  "attrValue": 20.0,
+                  "modifierType": 5,
+                  "modifyAttributeType": 0
+                }
+              ],
+              "breakStage": 4,
+              "customIcon": "",
+              "desc": "Operator Strength +20.",
+              "favorability": 300,
+              "title": "Forged"
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_7",
+            "nodeType": 3,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 20,
+                "id": "item_char_skill_level_7_12"
+              },
+              {
+                "count": 12000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "equipBreakT3",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "equipBreakT3",
+            "nodeType": 2,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 6500,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "fac_chr_0039_mimino_0_1",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 1,
+              "index": 0,
+              "level": 1
+            },
+            "nodeId": "fac_chr_0039_mimino_0_1",
+            "nodeType": 5,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 6,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 1600,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "fac_chr_0039_mimino_1_1",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 2,
+              "index": 1,
+              "level": 1
+            },
+            "nodeId": "fac_chr_0039_mimino_1_1",
+            "nodeType": 5,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 12,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 3000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_passive_skill_0_2",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_passive_skill_0_2",
+            "nodeType": 4,
+            "passiveSkillNodeInfo": {
+              "breakStage": 2,
+              "iconId": "icon_talent_mimino_01",
+              "index": 0,
+              "level": 2,
+              "name": "Pre-Ops Mobilization",
+              "talentEffectId": "chr_0039_mimino_talent_1_2"
+            },
+            "requiredItem": [
+              {
+                "count": 40,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 8600,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "fac_chr_0039_mimino_1_2",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 4,
+              "index": 1,
+              "level": 2
+            },
+            "nodeId": "fac_chr_0039_mimino_1_2",
+            "nodeType": 5,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 20,
+                "id": "item_char_skill_level_7_12"
+              },
+              {
+                "count": 20000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak40",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "charBreak40",
+            "nodeType": 1,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 25,
+                "id": "item_char_break_stage_1_2"
+              },
+              {
+                "count": 5,
+                "id": "item_plant_mushroom_1_2"
+              },
+              {
+                "count": 6500,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "fac_chr_0039_mimino_0_2",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 3,
+              "index": 0,
+              "level": 2
+            },
+            "nodeId": "fac_chr_0039_mimino_0_2",
+            "nodeType": 5,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 12,
+                "id": "item_char_skill_level_7_12"
+              },
+              {
+                "count": 8000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_passive_skill_0_1",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_passive_skill_0_1",
+            "nodeType": 4,
+            "passiveSkillNodeInfo": {
+              "breakStage": 1,
+              "iconId": "icon_talent_mimino_01",
+              "index": 0,
+              "level": 1,
+              "name": "Pre-Ops Mobilization",
+              "talentEffectId": "chr_0039_mimino_talent_1_1"
+            },
+            "requiredItem": [
+              {
+                "count": 12,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 2400,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak20",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "charBreak20",
+            "nodeType": 1,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 8,
+                "id": "item_char_break_stage_1_2"
+              },
+              {
+                "count": 3,
+                "id": "item_plant_mushroom_1_1"
+              },
+              {
+                "count": 1600,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "equipBreakT2",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "equipBreakT2",
+            "nodeType": 2,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 1600,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_passive_skill_1_2",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_passive_skill_1_2",
+            "nodeType": 4,
+            "passiveSkillNodeInfo": {
+              "breakStage": 3,
+              "iconId": "icon_talent_mimino_02",
+              "index": 1,
+              "level": 2,
+              "name": "Expertise Honing",
+              "talentEffectId": "chr_0039_mimino_talent_2_2"
+            },
+            "requiredItem": [
+              {
+                "count": 28,
+                "id": "item_char_skill_level_7_12"
+              },
+              {
+                "count": 24000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_1",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [
+                {
+                  "attrType": 39,
+                  "attrValue": 10.0,
+                  "modifierType": 5,
+                  "modifyAttributeType": 0
+                }
+              ],
+              "breakStage": 1,
+              "customIcon": "",
+              "desc": "Operator Strength +10.",
+              "favorability": 60,
+              "title": "Forged"
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_1",
+            "nodeType": 3,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 5,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 1000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_passive_skill_1_1",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_passive_skill_1_1",
+            "nodeType": 4,
+            "passiveSkillNodeInfo": {
+              "breakStage": 2,
+              "iconId": "icon_talent_mimino_02",
+              "index": 1,
+              "level": 1,
+              "name": "Expertise Honing",
+              "talentEffectId": "chr_0039_mimino_talent_2_1"
+            },
+            "requiredItem": [
+              {
+                "count": 48,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 10000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "equipBreakT4",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "equipBreakT4",
+            "nodeType": 2,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 18000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak60",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "charBreak60",
+            "nodeType": 1,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 24,
+                "id": "item_char_break_stage_3_4"
+              },
+              {
+                "count": 5,
+                "id": "item_plant_mushroom_1_3"
+              },
+              {
+                "count": 18000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_3",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [
+                {
+                  "attrType": 39,
+                  "attrValue": 15.0,
+                  "modifierType": 5,
+                  "modifyAttributeType": 0
+                }
+              ],
+              "breakStage": 2,
+              "customIcon": "",
+              "desc": "Operator Strength +15.",
+              "favorability": 150,
+              "title": "Forged"
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_3",
+            "nodeType": 3,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 10,
+                "id": "item_char_skill_level_1_6"
+              },
+              {
+                "count": 1800,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "charBreak70",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [],
+              "breakStage": 0,
+              "customIcon": "",
+              "desc": "",
+              "favorability": 0,
+              "title": ""
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "charBreak70",
+            "nodeType": 1,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 36,
+                "id": "item_char_break_stage_3_4"
+              },
+              {
+                "count": 20,
+                "id": "item_char_skill_specialize_6"
+              },
+              {
+                "count": 8,
+                "id": "item_plant_mushroom_2_3"
+              },
+              {
+                "count": 100000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        },
+        {
+          "Key": "chr_0039_mimino_5",
+          "Value": {
+            "attributeNodeInfo": {
+              "attributeModifiers": [
+                {
+                  "attrType": 39,
+                  "attrValue": 15.0,
+                  "modifierType": 5,
+                  "modifyAttributeType": 0
+                }
+              ],
+              "breakStage": 3,
+              "customIcon": "",
+              "desc": "Operator Strength +15.",
+              "favorability": 300,
+              "title": "Forged"
+            },
+            "factorySkillNodeInfo": {
+              "breakStage": 0,
+              "index": 0,
+              "level": 0
+            },
+            "nodeId": "chr_0039_mimino_5",
+            "nodeType": 3,
+            "passiveSkillNodeInfo": {
+              "breakStage": 0,
+              "iconId": "",
+              "index": 0,
+              "level": 0,
+              "name": "",
+              "talentEffectId": ""
+            },
+            "requiredItem": [
+              {
+                "count": 10,
+                "id": "item_char_skill_level_7_12"
+              },
+              {
+                "count": 6000,
+                "id": "item_gold"
+              }
+            ]
+          }
+        }
+      ],
+      "weaponType": 6
+    }
+  },
+  {
     "Key": "chr_0040_sweetpie",
     "Value": {
       "charBreakCostMap": [

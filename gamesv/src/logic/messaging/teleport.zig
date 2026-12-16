@@ -32,6 +32,6 @@ pub fn onSceneTeleport(
 
     log.info(
         "transitioning to scene '{s}', position: {any}",
-        .{ teleport_validation_data.sceneId, scene.data.current.position },
+        .{ teleport_validation_data.sceneId orelse "invalid", scene.data.current.position },
     );
 }
