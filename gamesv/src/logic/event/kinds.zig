@@ -9,6 +9,7 @@ pub const CharBagTeamModified = struct {
     modification: enum {
         set_leader,
         set_char_team,
+        set_name,
     },
 };
 

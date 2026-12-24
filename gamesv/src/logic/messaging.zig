@@ -28,6 +28,7 @@ pub fn Request(comptime CSType: type) type {
 }
 
 const MsgID = blk: {
+    @setEvalBranchQuota(10000);
     var msg_types: []const type = &.{};
 
     for (namespaces) |namespace| {

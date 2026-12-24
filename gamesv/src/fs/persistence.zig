@@ -1,4 +1,5 @@
 const std = @import("std");
+const common = @import("common");
 const fs = @import("../fs.zig");
 const logic = @import("../logic.zig");
 const Assets = @import("../Assets.zig");
@@ -203,6 +204,20 @@ fn loadCharBagComponent(io: Io, gpa: Allocator, data_dir: Io.Dir, uid: []const u
 
     if (teams.len == 0) return error.NeedsReset;
 
+    while (teams.len < Player.CharBag.default_team_count) {
+        const team_num = teams.len + 1;
+        var name_buf: [16]u8 = undefined;
+        const name_slice = std.fmt.bufPrint(&name_buf, "Team {d}", .{team_num}) catch "Team";
+        var t_name: common.mem.LimitedString(15) = .empty;
+        t_name.set(name_slice) catch {};
+
+        try teams.append(gpa, .{
+            .name = t_name,
+            .char_team = @splat(.empty),
+            .leader_index = teams.items(.leader_index)[0],
+        });
+    }
+
     const meta = fs.loadStruct(Player.CharBag.Meta, io, char_bag_dir, char_bag_meta_file) catch |err| switch (err) {
         inline error.FileNotFound, error.ChecksumMismatch, error.ReprSizeMismatch => |e| reset: {
             if (e == error.ChecksumMismatch) {
@@ -220,7 +235,7 @@ fn loadCharBagComponent(io: Io, gpa: Allocator, data_dir: Io.Dir, uid: []const u
             }
 
             const defaults: Player.CharBag.Meta = .{ .curr_team_index = 0 };
-            try fs.saveStruct(Player.CharBag.Meta, &defaults, io, data_dir, base_component_file);
+            try fs.saveStruct(Player.CharBag.Meta, &defaults, io, char_bag_dir, char_bag_meta_file);
 
             break :reset defaults;
         },
@@ -323,7 +338,7 @@ fn createDefaultCharBagComponent(
         });
     }
 
-    var teams = try std.MultiArrayList(Player.CharBag.Team).initCapacity(gpa, 1);
+    var teams = try std.MultiArrayList(Player.CharBag.Team).initCapacity(gpa, Player.CharBag.default_team_count);
     errdefer teams.deinit(gpa);
 
     var result: Player.CharBag = .{
@@ -340,11 +355,25 @@ fn createDefaultCharBagComponent(
         team[i] = .fromCharIndex(char_index);
     }
 
+    const default_leader = team[0].charIndex().?;
     result.teams.appendAssumeCapacity(.{
-        .name = .constant("reversedrooms"),
+        .name = .constant("Team 1"),
         .char_team = team,
-        .leader_index = team[0].charIndex().?,
+        .leader_index = default_leader,
     });
+
+    for (2..Player.CharBag.default_team_count + 1) |team_num| {
+        var name_buf: [16]u8 = undefined;
+        const name_slice = std.fmt.bufPrint(&name_buf, "Team {d}", .{team_num}) catch "Team";
+        var t_name: common.mem.LimitedString(15) = .empty;
+        t_name.set(name_slice) catch {};
+
+        result.teams.appendAssumeCapacity(.{
+            .name = t_name,
+            .char_team = @splat(.empty),
+            .leader_index = default_leader,
+        });
+    }
 
     try saveItemBagComponent(io, data_dir, item_bag);
 
@@ -425,7 +454,7 @@ pub fn saveCharBagComponent(
     io: Io,
     data_dir: Io.Dir,
     component: *const Player.CharBag,
-    comptime what: union(enum) { all, chars, teams, meta },
+    comptime what: union(enum) { all, chars, teams, meta, teams_and_meta },
 ) !void {
     const char_bag_dir = data_dir.createDirPathOpen(io, char_bag_path, .{}) catch |err| switch (err) {
         error.Canceled => |e| return e,
@@ -438,11 +467,11 @@ pub fn saveCharBagComponent(
         try fs.saveMultiArrayList(Player.CharBag.Char, &component.chars, io, char_bag_dir, char_bag_chars_file);
     }
 
-    if (what == .all or what == .teams) {
+    if (what == .all or what == .teams or what == .teams_and_meta) {
         try fs.saveMultiArrayList(Player.CharBag.Team, &component.teams, io, char_bag_dir, char_bag_teams_file);
     }
 
-    if (what == .all or what == .meta) {
+    if (what == .all or what == .meta or what == .teams_and_meta) {
         try fs.saveStruct(Player.CharBag.Meta, &component.meta, io, char_bag_dir, char_bag_meta_file);
     }
 }
