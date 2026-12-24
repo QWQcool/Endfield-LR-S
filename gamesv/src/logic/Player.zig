@@ -11,6 +11,7 @@ pub const CharBag = @import("Player/CharBag.zig");
 pub const ItemBag = @import("Player/ItemBag.zig");
 pub const Bitset = @import("Player/Bitset.zig");
 pub const Scene = @import("Player/Scene.zig");
+pub const Gacha = @import("Player/Gacha.zig");
 
 base: Base,
 game_vars: GameVars,
@@ -19,12 +20,14 @@ char_bag: CharBag,
 item_bag: ItemBag,
 bitset: Bitset,
 scene: Scene,
+gacha: Gacha,
 
 pub fn deinit(player: *Player, gpa: Allocator) void {
     player.game_vars.deinit(gpa);
     player.unlock.deinit(gpa);
     player.char_bag.deinit(gpa);
     player.item_bag.deinit(gpa);
+    player.gacha.deinit(gpa);
 }
 
 // Describes the dependency on an individual player component.

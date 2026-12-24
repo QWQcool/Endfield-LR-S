@@ -24,6 +24,7 @@ const namespaces = &.{
     @import("systems/player_saves.zig"),
     @import("systems/mission.zig"),
     @import("systems/spaceship.zig"),
+    @import("systems/gacha.zig"),
 };
 
 pub const RunSystemsError = Io.Cancelable || Session.SendError || Allocator.Error;

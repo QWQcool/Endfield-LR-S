@@ -23,6 +23,7 @@ const item_bag_path = "item_bag";
 const item_bag_weapon_depot_file = "weapon_depot";
 const scene_path = "scene";
 const scene_current_file = "current";
+const gacha_file = "gacha";
 const default_level = "map01_lv001";
 const default_position: [3]f32 = .{ -384.91837, 107.49891, -399.27106 };
 
@@ -95,7 +96,47 @@ pub fn loadPlayer(io: Io, gpa: Allocator, assets: *const Assets, uid: []const u8
         else => |e| return e,
     };
 
+    result.gacha = loadGachaComponent(io, data_dir, uid) catch |err| switch (err) {
+        error.NeedsReset => try createDefaultGachaComponent(io, data_dir),
+        else => |e| return e,
+    };
+
     return result;
+}
+
+fn loadGachaComponent(io: Io, data_dir: Io.Dir, uid: []const u8) !Player.Gacha {
+    const data = fs.loadStruct(Player.Gacha.Data, io, data_dir, gacha_file) catch |err| switch (err) {
+        inline error.FileNotFound, error.ChecksumMismatch, error.ReprSizeMismatch => |e| {
+            if (e == error.ChecksumMismatch) {
+                log.err("checksum mismatched for gacha of player {s}, resetting to defaults.", .{uid});
+            }
+            if (e == error.ReprSizeMismatch) {
+                log.err("struct layout mismatched for gacha of player {s}, resetting to defaults.", .{uid});
+            }
+            return error.NeedsReset;
+        },
+        error.Canceled => |e| return e,
+        else => return error.InputOutput,
+    };
+    return .{ .data = data };
+}
+
+fn createDefaultGachaComponent(io: Io, data_dir: Io.Dir) !Player.Gacha {
+    const result: Player.Gacha = .{};
+    try saveGachaComponent(io, data_dir, &result);
+    return result;
+}
+
+pub fn saveGachaComponent(io: Io, data_dir: Io.Dir, component: *const Player.Gacha) !void {
+    try fs.saveStruct(Player.Gacha.Data, &component.data, io, data_dir, gacha_file);
+}
+
+fn isStarterChar(id: []const u8, starter_ids: []const []const u8) bool {
+    const list = if (starter_ids.len > 0) starter_ids else default_team;
+    for (list) |s| {
+        if (std.mem.eql(u8, s, id)) return true;
+    }
+    return false;
 }
 
 fn loadBaseComponent(
@@ -280,6 +321,9 @@ fn createDefaultCharBagComponent(
         if (!assets.char_skill_map.map.contains(id))
             continue; // Dummy Character
 
+        if (!assets.gacha_config.unlock_all_chars and !isStarterChar(id, assets.gacha_config.starter_char_ids))
+            continue;
+
         const weapon_template_id: i32 = blk: {
             if (assets.table(.char_wpn_recommend).getPtr(id)) |recommend| {
                 if (recommend.weaponIds1.len > 0)
@@ -348,11 +392,23 @@ fn createDefaultCharBagComponent(
     };
 
     var team: Player.CharBag.Team.SlotArray = @splat(.empty);
+    var filled: usize = 0;
 
-    for (default_team, 0..) |char_template_id, i| {
-        const id_num = assets.strToNum(.char_id, char_template_id).?;
-        const char_index = result.charIndexById(id_num).?;
-        team[i] = .fromCharIndex(char_index);
+    const starter_list = if (assets.gacha_config.starter_char_ids.len > 0)
+        assets.gacha_config.starter_char_ids
+    else
+        default_team;
+
+    for (starter_list) |char_template_id| {
+        if (filled >= Player.CharBag.Team.slots_count) break;
+        const id_num = assets.strToNum(.char_id, char_template_id) orelse continue;
+        const char_index = result.charIndexById(id_num) orelse continue;
+        team[filled] = .fromCharIndex(char_index);
+        filled += 1;
+    }
+
+    if (filled == 0 and result.chars.len > 0) {
+        team[0] = .fromCharIndex(@fromBackingInt(@as(u64, 0)));
     }
 
     const default_leader = team[0].charIndex().?;

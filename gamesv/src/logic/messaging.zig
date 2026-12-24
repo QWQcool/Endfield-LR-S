@@ -16,6 +16,7 @@ const namespaces = &.{
     @import("messaging/char_bag.zig"),
     @import("messaging/friend_chat.zig"),
     @import("messaging/teleport.zig"),
+    @import("messaging/gacha.zig"),
 };
 
 pub fn Request(comptime CSType: type) type {
@@ -28,7 +29,7 @@ pub fn Request(comptime CSType: type) type {
 }
 
 const MsgID = blk: {
-    @setEvalBranchQuota(10000);
+    @setEvalBranchQuota(20000);
     var msg_types: []const type = &.{};
 
     for (namespaces) |namespace| {

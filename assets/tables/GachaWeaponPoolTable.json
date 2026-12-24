@@ -1,0 +1,327 @@
+[
+  {
+    "Key": "rerun_wpn_aglina",
+    "Value": {
+      "id": "rerun_wpn_aglina",
+      "type": 1,
+      "gachaPoolVersion": 1,
+      "sortId": 19,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_funnel_0011"
+      ]
+    }
+  },
+  {
+    "Key": "rerun_wpn_tangtang",
+    "Value": {
+      "id": "rerun_wpn_tangtang",
+      "type": 1,
+      "gachaPoolVersion": 1,
+      "sortId": 15,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_pistol_0011"
+      ]
+    }
+  },
+  {
+    "Key": "rerun_wpn_wulfa",
+    "Value": {
+      "id": "rerun_wpn_wulfa",
+      "type": 1,
+      "gachaPoolVersion": 1,
+      "sortId": 20,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_sword_0022"
+      ]
+    }
+  },
+  {
+    "Key": "rerun_wpn_yvonne",
+    "Value": {
+      "id": "rerun_wpn_yvonne",
+      "type": 1,
+      "gachaPoolVersion": 1,
+      "sortId": 14,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_pistol_0010"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_1_6_1",
+    "Value": {
+      "id": "weaponbox_1_6_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 16,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_claym_0018"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_1_6_2",
+    "Value": {
+      "id": "weaponbox_1_6_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 17,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_sword_0025"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_1_7_1",
+    "Value": {
+      "id": "weaponbox_1_7_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 18,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_lance_0017"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_constant_1",
+    "Value": {
+      "id": "weaponbox_constant_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 0,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_claym_0013"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_constant_2",
+    "Value": {
+      "id": "weaponbox_constant_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 0,
+      "ticketGachaTenLt": "item_ticketgacha_weaponbox_constant_2",
+      "upWeaponIds": [
+        "wpn_funnel_0013"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_constant_3",
+    "Value": {
+      "id": "weaponbox_constant_3",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 0,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_sword_0016"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_constant_4",
+    "Value": {
+      "id": "weaponbox_constant_4",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 0,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_lance_0012"
+      ]
+    }
+  },
+  {
+    "Key": "weaponbox_constant_5",
+    "Value": {
+      "id": "weaponbox_constant_5",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 0,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_claym_0007"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_0_1",
+    "Value": {
+      "id": "weponbox_1_0_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 1,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_sword_0006"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_0_2",
+    "Value": {
+      "id": "weponbox_1_0_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 3,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_pistol_0010"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_0_3",
+    "Value": {
+      "id": "weponbox_1_0_3",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 2,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_funnel_0011"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_1_1",
+    "Value": {
+      "id": "weponbox_1_1_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 4,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_pistol_0011"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_1_2",
+    "Value": {
+      "id": "weponbox_1_1_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 5,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_sword_0022"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_2_1",
+    "Value": {
+      "id": "weponbox_1_2_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 6,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_funnel_0015"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_2_2",
+    "Value": {
+      "id": "weponbox_1_2_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 7,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_sword_0006"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_2_3",
+    "Value": {
+      "id": "weponbox_1_2_3",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 8,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_funnel_0011"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_3_1",
+    "Value": {
+      "id": "weponbox_1_3_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 9,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_claym_0017"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_3_2",
+    "Value": {
+      "id": "weponbox_1_3_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 10,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_lance_0015"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_4_1",
+    "Value": {
+      "id": "weponbox_1_4_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 11,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_funnel_0016"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_4_2",
+    "Value": {
+      "id": "weponbox_1_4_2",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 12,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_lance_0014"
+      ]
+    }
+  },
+  {
+    "Key": "weponbox_1_5_1",
+    "Value": {
+      "id": "weponbox_1_5_1",
+      "type": 0,
+      "gachaPoolVersion": 0,
+      "sortId": 13,
+      "ticketGachaTenLt": "",
+      "upWeaponIds": [
+        "wpn_funnel_0019"
+      ]
+    }
+  }
+]
