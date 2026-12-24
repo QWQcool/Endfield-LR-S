@@ -8,6 +8,7 @@ pub const TeleportValidationDataTable = @import("configs/TeleportValidationDataT
 pub const WorldEntityRegistry = @import("configs/WorldEntityRegistry.zig");
 pub const ActivityConst = @import("configs/ActivityConst.zig");
 pub const ShortEntityIdConfig = @import("configs/ShortEntityIdConfig.zig");
+pub const GachaConfig = @import("configs/GachaConfig.zig");
 
 const Io = std.Io;
 const Allocator = std.mem.Allocator;

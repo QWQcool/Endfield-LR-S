@@ -29,6 +29,7 @@ teleport_validation_table: configs.TeleportValidationDataTable,
 world_entity_registry: configs.WorldEntityRegistry,
 activity_const: configs.ActivityConst,
 short_entity_id: StringHashMap(configs.ShortEntityIdConfig),
+gacha_config: configs.GachaConfig,
 
 pub const IdGroup = enum {
     char_id,
@@ -124,6 +125,18 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         "ShortEntityIdTable.json",
     )).map;
 
+    var gacha_config = try configs.loadJsonConfig(
+        configs.GachaConfig,
+        io,
+        arena.allocator(),
+        configs.GachaConfig.file,
+    );
+    var skill_chars: std.StringArrayHashMapUnmanaged(void) = .empty;
+    for (char_skill_map.map.keys()) |cid| {
+        try skill_chars.put(arena.allocator(), cid, {});
+    }
+    try gacha_config.populateFromTables(arena.allocator(), &owned_tables.tables, &skill_chars);
+
     return .{
         .arena = arena,
         .owned_tables = owned_tables,
@@ -139,6 +152,7 @@ pub fn load(io: Io, gpa: Allocator) !Assets {
         .world_entity_registry = world_entity_registry,
         .activity_const = activity_const,
         .short_entity_id = short_entity_id,
+        .gacha_config = gacha_config,
     };
 }
 

@@ -27,6 +27,11 @@ pub fn deinit(bag: *CharBag, gpa: Allocator) void {
     bag.chars.deinit(gpa);
 }
 
+pub fn addChar(bag: *CharBag, gpa: Allocator, char: Char) Allocator.Error!CharIndex {
+    try bag.chars.append(gpa, char);
+    return @fromBackingInt(@as(u64, @intCast(bag.chars.len - 1)));
+}
+
 pub fn charIndexById(bag: *const CharBag, template_id: i32) ?CharIndex {
     const idx: u64 = @intCast(
         std.mem.findScalar(i32, bag.chars.items(.template_id), template_id) orelse

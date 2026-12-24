@@ -10,6 +10,11 @@ pub fn deinit(bag: *ItemBag, gpa: Allocator) void {
     bag.weapon_depot.deinit(gpa);
 }
 
+pub fn addWeapon(bag: *ItemBag, gpa: Allocator, weapon: Weapon) Allocator.Error!WeaponIndex {
+    try bag.weapon_depot.append(gpa, weapon);
+    return @fromBackingInt(@as(u64, @intCast(bag.weapon_depot.len - 1)));
+}
+
 pub const WeaponIndex = enum(u64) {
     _,
 

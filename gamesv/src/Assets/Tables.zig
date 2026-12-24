@@ -19,6 +19,10 @@ pub const MapPointData = @import("Tables/MapPointData.zig");
 pub const EnemyAttributeTemplateData = @import("Tables/EnemyAttributeTemplateData.zig");
 pub const CharGrowthData = @import("Tables/CharGrowthData.zig");
 pub const CharBreakStageData = @import("Tables/CharBreakStageData.zig");
+pub const GachaCharPoolData = @import("Tables/GachaCharPoolData.zig");
+pub const GachaCharPoolContentData = @import("Tables/GachaCharPoolContentData.zig");
+pub const GachaWeaponPoolData = @import("Tables/GachaWeaponPoolData.zig");
+pub const GachaWeaponPoolContentData = @import("Tables/GachaWeaponPoolContentData.zig");
 
 pub const StrToNum = struct {
     pub const file = "StrIdNumTable.json";
@@ -41,6 +45,10 @@ track_map_point: StringArrayHashMap(MapPointData),
 enemy_attribute_template: StringArrayHashMap(EnemyAttributeTemplateData),
 char_growth: StringArrayHashMap(CharGrowthData),
 char_break_stage: ArrayHashMap(u32, CharBreakStageData),
+gacha_char_pool: StringArrayHashMap(GachaCharPoolData),
+gacha_char_pool_content: StringArrayHashMap(GachaCharPoolContentData),
+gacha_weapon_pool: StringArrayHashMap(GachaWeaponPoolData),
+gacha_weapon_pool_content: StringArrayHashMap(GachaWeaponPoolContentData),
 
 pub const LoadError = error{
     NotStarted,
