@@ -42,7 +42,7 @@ pub fn syncCharBag(
         sync_char_bag.team_info.appendAssumeCapacity(.{
             .team_name = name.view(),
             .char_team = char_team,
-            .leaderid = leader_index.objectId(),
+            .leaderid = if (char_team.items.len > 0) leader_index.objectId() else 0,
         });
     }
 

@@ -28,7 +28,7 @@ pub fn saveCharBagTeams(
 
     defer data_dir.close(io);
 
-    fs.persistence.saveCharBagComponent(io, data_dir, char_bag.data, .teams) catch |err| switch (err) {
+    fs.persistence.saveCharBagComponent(io, data_dir, char_bag.data, .teams_and_meta) catch |err| switch (err) {
         error.Canceled => |e| return e,
         else => |e| {
             log.err("save failed: {t}", .{e});

@@ -45,6 +45,8 @@ pub fn charIndexWithWeapon(bag: *const CharBag, weapon: Player.ItemBag.WeaponInd
     return @fromBackingInt(@intCast(idx));
 }
 
+pub const default_team_count: usize = 7;
+
 // Checks:
 // 1. Existence of the team.
 // 2. Existence of the specified character index in the team.
@@ -52,14 +54,24 @@ pub fn ensureTeamMember(bag: *const CharBag, team_index: usize, char_index: Char
     InvalidTeamIndex,
     NotTeamMember,
 }!void {
-    if (team_index < 0 or team_index >= bag.teams.len) {
+    if (team_index >= bag.teams.len) {
         return error.InvalidTeamIndex;
     }
 
     const char_team = &bag.teams.items(.char_team)[team_index];
+    const target_slot = Team.Slot.fromCharIndex(char_index);
 
-    _ = std.mem.findScalar(u64, @ptrCast(char_team), @backingInt(char_index)) orelse
+    if (std.mem.findScalar(Team.Slot, char_team, target_slot) == null) {
         return error.NotTeamMember;
+    }
+}
+
+pub fn teamHasMembers(bag: *const CharBag, team_index: usize) bool {
+    if (team_index >= bag.teams.len) return false;
+    for (bag.teams.items(.char_team)[team_index]) |slot| {
+        if (slot != .empty) return true;
+    }
+    return false;
 }
 
 pub const Meta = struct {

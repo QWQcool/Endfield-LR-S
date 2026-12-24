@@ -113,7 +113,10 @@ pub fn refreshCharTeam(
     sync_tx: logic.event.Sender(.sync_self_scene),
 ) !void {
     switch (rx.payload.modification) {
-        .set_leader => return, // Doesn't require any action from server.
+        .set_name => return,
+        .set_leader => if (rx.payload.team_index == char_bag.data.meta.curr_team_index) {
+            try sync_tx.send(.{ .reason = .team_modified });
+        },
         .set_char_team => if (rx.payload.team_index == char_bag.data.meta.curr_team_index) {
             // If the current active team has been modified, it has to be re-spawned.
             try respawnCharTeam(gpa.interface, char_bag.data, &scene.data.current, level);
