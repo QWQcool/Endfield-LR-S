@@ -89,7 +89,7 @@ pub fn syncGacha(
             .gacha_pool_version_confirmed = rec.version_confirmed,
         });
 
-        const cat = gacha.data.getOrAddCategoryRecord(pool.pool_type);
+        const cat = gacha.data.getOrAddCategoryRecord(pool.gacha_type, pool.pool_type);
         var has_cat = false;
         for (mgr.gacha_pool_category_role_datas.items) |c| {
             if (c.gacha_pool_type == cat.gacha_pool_type) {
