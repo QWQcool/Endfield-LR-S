@@ -55,9 +55,6 @@ fn rollRarity(
     if (rec.star5_soft_guarantee_progress + 1 >= rates.star5_hard_pity) return 5;
     if (roll < star6_rate +| rates.star5_base_rate) return 5;
 
-    if (pool.gacha_type == 1 and pool.star3_candidates.len > 0) {
-        return 4;
-    }
     return 4;
 }
 
@@ -81,6 +78,29 @@ fn chooseItem(
                 rec.guaranteed_up_star6 = false;
                 const idx = rand.intRangeLessThan(usize, 0, pool.featured_ids.len);
                 return pool.featured_ids[idx];
+            }
+            var non_featured_count: usize = 0;
+            for (pool.star6_candidates) |cid| {
+                if (!isFeatured(pool, cid)) non_featured_count += 1;
+            }
+            if (non_featured_count > 0) {
+                const target = rand.intRangeLessThan(usize, 0, non_featured_count);
+                var seen: usize = 0;
+                for (pool.star6_candidates) |cid| {
+                    if (!isFeatured(pool, cid)) {
+                        if (seen == target) {
+                            rec.guaranteed_up_star6 = true;
+                            return cid;
+                        }
+                        seen += 1;
+                    }
+                }
+            }
+            if (pool.star6_candidates.len > 0) {
+                const idx = rand.intRangeLessThan(usize, 0, pool.star6_candidates.len);
+                const chosen = pool.star6_candidates[idx];
+                rec.guaranteed_up_star6 = !isFeatured(pool, chosen);
+                return chosen;
             }
             rec.guaranteed_up_star6 = true;
         }
@@ -178,7 +198,7 @@ fn executePulls(
 
     const rates = assets.gacha_config.ratesFor(pool.gacha_type);
     const rec = gacha.data.getOrAddPoolRecord(pool.id);
-    const cat = gacha.data.getOrAddCategoryRecord(pool.pool_type);
+    const cat = gacha.data.getOrAddCategoryRecord(pool.gacha_type, pool.pool_type);
 
     var pull_up_count: i32 = 0;
     var pull_star6_count: i32 = 0;
@@ -509,7 +529,7 @@ pub fn onCsGachaConfirmGachaPoolVersionReq(
 ) !void {
     const pool = assets.gacha_config.findPool(request.message.gacha_pool_id) orelse return;
     const rec = gacha.data.getOrAddPoolRecord(pool.id);
-    const cat = gacha.data.getOrAddCategoryRecord(pool.pool_type);
+    const cat = gacha.data.getOrAddCategoryRecord(pool.gacha_type, pool.pool_type);
     rec.version = pool.version;
     rec.version_confirmed = true;
 

@@ -34,6 +34,7 @@ pub const PoolRecord = extern struct {
 };
 
 pub const CategoryRecord = extern struct {
+    gacha_type: i32 = 0,
     gacha_pool_type: i32 = 0,
     total_pull_count: i32 = 0,
     soft_guarantee_progress: i32 = 0,
@@ -73,22 +74,22 @@ pub fn getOrAddPoolRecord(self: *Gacha, pool_id: []const u8) *PoolRecord {
     return &self.data.pools[0];
 }
 
-pub fn getCategoryRecord(self: *const Gacha, cat_type: i32) ?*const CategoryRecord {
+pub fn getCategoryRecord(self: *const Gacha, gacha_type: i32, cat_type: i32) ?*const CategoryRecord {
     const count = @min(self.data.category_count, max_categories);
     for (self.data.categories[0..count]) |*rec| {
-        if (rec.gacha_pool_type == cat_type) return rec;
+        if (rec.gacha_type == gacha_type and rec.gacha_pool_type == cat_type) return rec;
     }
     return null;
 }
 
-pub fn getOrAddCategoryRecord(self: *Gacha, cat_type: i32) *CategoryRecord {
+pub fn getOrAddCategoryRecord(self: *Gacha, gacha_type: i32, cat_type: i32) *CategoryRecord {
     const count = @min(self.data.category_count, max_categories);
     for (self.data.categories[0..count]) |*rec| {
-        if (rec.gacha_pool_type == cat_type) return rec;
+        if (rec.gacha_type == gacha_type and rec.gacha_pool_type == cat_type) return rec;
     }
     if (count < max_categories) {
         const rec = &self.data.categories[count];
-        rec.* = .{ .gacha_pool_type = cat_type };
+        rec.* = .{ .gacha_type = gacha_type, .gacha_pool_type = cat_type };
         self.data.category_count = count + 1;
         return rec;
     }
