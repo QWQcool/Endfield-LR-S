@@ -29,10 +29,9 @@ pub fn syncCharBag(
 
     for (
         0..,
-        teams.items(.name),
         teams.items(.char_team),
         teams.items(.leader_index),
-    ) |i, name, slots, leader_index| {
+    ) |i, slots, leader_index| {
         var char_team: std.ArrayList(u64) = .initBuffer(&all_team_slots[i]);
 
         for (slots) |slot| if (slot != .empty) {
@@ -40,7 +39,7 @@ pub fn syncCharBag(
         };
 
         sync_char_bag.team_info.appendAssumeCapacity(.{
-            .team_name = name.view(),
+            .team_name = teams.items(.name)[i].view(),
             .char_team = char_team,
             .leaderid = if (char_team.items.len > 0) leader_index.objectId() else 0,
         });
