@@ -29,6 +29,11 @@ pub fn onCharBagSetTeamLeader(
         return;
     };
 
+    if (request.message.leaderid == 0) {
+        log.err("invalid leader character object id: 0", .{});
+        return;
+    }
+
     const char_index: Player.CharBag.CharIndex = .fromObjectId(
         request.message.leaderid,
     );
